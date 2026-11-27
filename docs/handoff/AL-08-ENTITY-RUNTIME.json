@@ -1,0 +1,310 @@
+{
+  "schema": "AL-08-ENTITY-RUNTIME/v1",
+  "generated": "2026-11-27T17:58:11",
+  "map_id": 110200011,
+  "player": {
+    "x": 10,
+    "y": 56,
+    "dir_raw": 4.32,
+    "dir_unit": "radians",
+    "unity_y_degrees": 247.518
+  },
+  "monsters": {
+    "100101001": {
+      "entity_id": 100101001,
+      "doc_name": "Взрослая морская черепаха",
+      "model_id": 880210014,
+      "prefab_rel": "Animation/monster/monster_014/monster_014_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\monster\\monster_014\\monster_014_pre.prefab",
+      "animation_path_rel": "Animation/monster/monster_013",
+      "hit_sound_id": "100020",
+      "hit_sound_key": "",
+      "death_sound_id": "0",
+      "death_sound_key": "",
+      "original": {
+        "level": "1",
+        "hp": "354",
+        "att": "1",
+        "def": "17",
+        "warning_radius": "5",
+        "chase_dis": "6",
+        "chase_speed": "0",
+        "patrol_speed": "1",
+        "back_speed": "4",
+        "rebirth_type": "1",
+        "rebirth_pram": "\"100,100\"",
+        "refresh_pram": "\"3,2#5,3#7,3.5#10,7\"",
+        "base_exp": "12",
+        "money_drop": "\"50000,100,200\"",
+        "last_drop_1": "\"200001,100000\"",
+        "default_skill_id": "6000001",
+        "att_type": "2",
+        "move_param": "\"1,3000,5000\"",
+        "name_server": "\"Rùa Biển Trưởng Thành\""
+      },
+      "spawn_points": [
+        {
+          "x": 42.78302,
+          "y": 33.86,
+          "dir_raw": 0.0,
+          "role": "coast_trash_near_birth"
+        },
+        {
+          "x": 43.54958,
+          "y": 31.9011,
+          "dir_raw": 0.0,
+          "role": "coast_trash_near_birth"
+        },
+        {
+          "x": 40.72,
+          "y": 31.98,
+          "dir_raw": 0.0,
+          "role": "coast_trash_near_birth"
+        },
+        {
+          "x": 43.85,
+          "y": 29.45,
+          "dir_raw": 0.0,
+          "role": "coast_trash_near_birth"
+        }
+      ],
+      "is_spider": false
+    },
+    "100101005": {
+      "entity_id": 100101005,
+      "doc_name": "遺跡蜘蛛",
+      "model_id": 880210037,
+      "prefab_rel": "Animation/monster/monster_037/monster_037_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\monster\\monster_037\\monster_037_pre.prefab",
+      "animation_path_rel": "Animation/monster/monster_037",
+      "hit_sound_id": "100020",
+      "hit_sound_key": "",
+      "death_sound_id": "0",
+      "death_sound_key": "",
+      "original": {
+        "level": "13",
+        "hp": "638",
+        "att": "2",
+        "def": "217",
+        "warning_radius": "5",
+        "chase_dis": "6",
+        "chase_speed": "0",
+        "patrol_speed": "2",
+        "back_speed": "5",
+        "rebirth_type": "1",
+        "rebirth_pram": "\"100,100\"",
+        "refresh_pram": "\"3,2#5,3#7,3.5#10,7\"",
+        "base_exp": "39",
+        "money_drop": "\"50000,200,300\"",
+        "last_drop_1": "\"200002,100000\"",
+        "default_skill_id": "6000001",
+        "att_type": "2",
+        "move_param": "\"1,3000,5000\"",
+        "name_server": "\"Nhện Di Tích\""
+      },
+      "spawn_points": [
+        {
+          "x": 85.51936,
+          "y": 77.6898,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 83.32491,
+          "y": 75.54788,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 84.26,
+          "y": 74.23,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 76.8318,
+          "y": 74.26981,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 81.04116,
+          "y": 76.85129,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 82.0818,
+          "y": 73.0798,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 88.30633,
+          "y": 77.31631,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 86.94872,
+          "y": 73.55946,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 84.99021,
+          "y": 72.01559,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 79.81403,
+          "y": 74.09557,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        }
+      ],
+      "is_spider": true
+    }
+  },
+  "npcs": {
+    "201001001": {
+      "entity_id": 201001001,
+      "doc_name": "Тиас",
+      "look_model_id": 890101034,
+      "prefab_rel": "Animation/npc/NPC_034/NPC_034_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_034\\NPC_034_pre.prefab",
+      "animation_path_rel": "Animation/angel/angel_002",
+      "talk_id": "1001",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "0.8",
+      "spawn_points": [
+        {
+          "x": 16.0,
+          "y": 44.0,
+          "dir_raw": 3.46200741803326,
+          "role": "harbor_greeting_near_birth"
+        }
+      ]
+    },
+    "201001002": {
+      "entity_id": 201001002,
+      "doc_name": "Грейт",
+      "look_model_id": 890101027,
+      "prefab_rel": "Animation/npc/NPC_027/NPC_027_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_027\\NPC_027_pre.prefab",
+      "animation_path_rel": "Animation/player/zhanshi/ZS_M_01",
+      "talk_id": "1002",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "1.2",
+      "spawn_points": [
+        {
+          "x": 57.374,
+          "y": 46.74,
+          "dir_raw": 3.61486886986217,
+          "role": "harbor_mid_path"
+        }
+      ]
+    },
+    "201001003": {
+      "entity_id": 201001003,
+      "doc_name": "Прадо",
+      "look_model_id": 890101028,
+      "prefab_rel": "Animation/npc/NPC_028/NPC_028_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_028\\NPC_028_pre.prefab",
+      "animation_path_rel": "",
+      "talk_id": "1003",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "1.2",
+      "spawn_points": [
+        {
+          "x": 73.25,
+          "y": 37.1,
+          "dir_raw": 3.50000007414433,
+          "role": "harbor_toward_pier_route"
+        }
+      ]
+    },
+    "201001008": {
+      "entity_id": 201001008,
+      "doc_name": "Элвин",
+      "look_model_id": 890101015,
+      "prefab_rel": "Animation/npc/NPC_015/NPC_015_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_015\\NPC_015_pre.prefab",
+      "animation_path_rel": "",
+      "talk_id": "1008",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "1.2",
+      "spawn_points": [
+        {
+          "x": 93.0,
+          "y": 64.0,
+          "dir_raw": 0.0,
+          "role": "near_spider_path"
+        }
+      ]
+    },
+    "201001009": {
+      "entity_id": 201001009,
+      "doc_name": "Фермер",
+      "look_model_id": 890101024,
+      "prefab_rel": "Animation/npc/NPC_024/NPC_024_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_024\\NPC_024_pre.prefab",
+      "animation_path_rel": "",
+      "talk_id": "1009",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "1.2",
+      "spawn_points": [
+        {
+          "x": 95.0,
+          "y": 79.0,
+          "dir_raw": 3.39999997310851,
+          "role": "near_spider_path_alt"
+        }
+      ]
+    },
+    "201001014": {
+      "entity_id": 201001014,
+      "doc_name": "Пророчица Анджела",
+      "look_model_id": 890101029,
+      "prefab_rel": "Animation/npc/NPC_029/NPC_029_pre",
+      "prefab_path": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Animation\\npc\\NPC_029\\NPC_029_pre.prefab",
+      "animation_path_rel": "",
+      "talk_id": "1014",
+      "open_dis": "3",
+      "close_dis": "5",
+      "scale": "1.2",
+      "spawn_points": [
+        {
+          "x": 115.38,
+          "y": 184.61,
+          "dir_raw": 5.30461688464211,
+          "role": "inland_tower_approach"
+        }
+      ]
+    }
+  },
+  "proposed_gameplay_overrides": {
+    "note": "Separate from originals — Lunex alpha tuning suggestions",
+    "spider_pack": {
+      "aggro_radius": 5,
+      "chase_distance": 8,
+      "patrol_speed": 2.2,
+      "chase_speed": 3.5,
+      "hp_multiplier": 1.0,
+      "respawn_seconds": 45,
+      "leash_distance": 12
+    },
+    "near_birth_trash": {
+      "aggro_radius": 4,
+      "chase_distance": 6,
+      "hp_multiplier": 0.85,
+      "respawn_seconds": 30
+    }
+  }
+}

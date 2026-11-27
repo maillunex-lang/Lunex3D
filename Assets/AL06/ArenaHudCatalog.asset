@@ -1,0 +1,744 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 806adfa9ac8e4b44bad7586ef39ec9ed, type: 3}
+  m_Name: ArenaHudCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Lunex.AL05.SkillCatalog
+  entries:
+  - id: 1000001
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 1
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000002
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 1
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000003
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 1
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000004
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 1
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000011
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 2
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000012
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 2
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000013
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 2
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000014
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 2
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000021
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 3
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000022
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 3
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000023
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 3
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1000024
+    classId: 1
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 3
+    family: 1:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 6e94f17260d792c488af7b484181bc01, type: 3}
+  - id: 1001001
+    classId: 1
+    name: "\u041B\u0435\u0434\u044F\u043D\u043E\u0435 \u043A\u043E\u043F\u044C\u0451"
+    condition: Rank 1
+    family: 1:active:1001001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 1a28de8938c5b144a8104c49db46c60b, type: 3}
+  - id: 1002001
+    classId: 1
+    name: "\u041B\u0435\u0434\u044F\u043D\u043E\u0439 \u0440\u0430\u0437\u043B\u043E\u043C"
+    condition: Rank 1
+    family: 1:active:1002001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: dbdff3ee3b3730848865b4e2cb21765f, type: 3}
+  - id: 1003001
+    classId: 1
+    name: "\u041A\u043E\u043B\u044C\u0446\u043E \u043C\u043E\u043B\u043D\u0438\u0439"
+    condition: Rank 1
+    family: 1:active:1003001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 8d07d55076dee1a4e8ab99848edcd413, type: 3}
+  - id: 1004001
+    classId: 1
+    name: "\u0422\u0430\u043D\u0435\u0446 \u0438\u043D\u0435\u044F"
+    condition: Rank 1
+    family: 1:active:1004001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 21a339e855c62c4408b14e554efe2021, type: 3}
+  - id: 1024260001
+    classId: 1
+    name: "\u041C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+    condition: Promotion passive
+    family: passive:1024260001
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260002
+    classId: 1
+    name: "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u043D\u044B\u0439 \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260002
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260003
+    classId: 1
+    name: "\u0417\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u0449\u0438\u0442"
+    condition: Promotion passive
+    family: passive:1024260003
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260004
+    classId: 1
+    name: "\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+      \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260004
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260005
+    classId: 1
+    name: "\u0421\u0432\u0435\u0442\u043E\u0432\u043E\u0439 \u043E\u0440\u0435\u043E\u043B"
+    condition: Promotion passive
+    family: passive:1024260005
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 2000001
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 1
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000002
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 1
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000003
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 1
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000004
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 1
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000011
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 2
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000012
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 2
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000013
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 2
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000014
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 2
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000021
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 3
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000022
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 3
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000023
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 3
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2000024
+    classId: 2
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 3
+    family: 2:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 775e05142e7338d4ca37e2552f1d9438, type: 3}
+  - id: 2001001
+    classId: 2
+    name: "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+    condition: Rank 1
+    family: 2:active:2001001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 6f94bc145d6ec6e43a257fddef0a7127, type: 3}
+  - id: 2002001
+    classId: 2
+    name: "\u041C\u043E\u043B\u043D\u0438\u0435\u043D\u043E\u0441\u043D\u044B\u0439
+      \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+    condition: Rank 1
+    family: 2:active:2002001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 2d4c2f1069c5af144ae0ad37c2d32d13, type: 3}
+  - id: 2003001
+    classId: 2
+    name: "\u0412\u0440\u0430\u0449\u0430\u044E\u0449\u0438\u0439\u0441\u044F \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+    condition: Rank 1
+    family: 2:active:2003001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 18200f1573622bc47a2dd108f2070261, type: 3}
+  - id: 2004001
+    classId: 2
+    name: "\u0428\u043A\u0432\u0430\u043B \u0441\u0442\u0440\u0435\u043B"
+    condition: Rank 1
+    family: 2:active:2004001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 449fb65c7c2724b4d9e114ddeb8503df, type: 3}
+  - id: 1024260001
+    classId: 2
+    name: "\u041C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+    condition: Promotion passive
+    family: passive:1024260001
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260002
+    classId: 2
+    name: "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u043D\u044B\u0439 \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260002
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260003
+    classId: 2
+    name: "\u0417\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u0449\u0438\u0442"
+    condition: Promotion passive
+    family: passive:1024260003
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260004
+    classId: 2
+    name: "\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+      \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260004
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260005
+    classId: 2
+    name: "\u0421\u0432\u0435\u0442\u043E\u0432\u043E\u0439 \u043E\u0440\u0435\u043E\u043B"
+    condition: Promotion passive
+    family: passive:1024260005
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 3000001
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 1
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000002
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 1
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000003
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 1
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000004
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 1
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000011
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 2
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000012
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 2
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000013
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 2
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000014
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 2
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000021
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 3
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000022
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 3
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000023
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 3
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3000024
+    classId: 3
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 3
+    family: 3:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: 9494197e49a816e489afd067430ef2a4, type: 3}
+  - id: 3001001
+    classId: 3
+    name: "\u041F\u043B\u0430\u043C\u0435\u043D\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0435\u0437"
+    condition: Rank 1
+    family: 3:active:3001001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 9ca89abf549606b4f9079fe7985df0cd, type: 3}
+  - id: 3002001
+    classId: 3
+    name: "\u0421\u0442\u0440\u0435\u043C\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+      \u0432\u044B\u043F\u0430\u0434"
+    condition: Rank 1
+    family: 3:active:3002001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: e3396e6194310614caa80b1a304ed666, type: 3}
+  - id: 3005001
+    classId: 3
+    name: "\u0412\u0438\u0445\u0440\u044C \u0441\u043E\u043B\u043D\u0435\u0447\u043D\u043E\u0433\u043E
+      \u043A\u043B\u0438\u043D\u043A\u0430"
+    condition: Rank 1
+    family: 3:active:3005001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 881da45f33c3b1147b598a52713a9bd5, type: 3}
+  - id: 3006001
+    classId: 3
+    name: "\u041E\u0433\u043D\u0435\u043D\u043D\u0430\u044F \u0442\u044E\u0440\u044C\u043C\u0430
+      \u043C\u0435\u0447\u0435\u0439"
+    condition: Rank 1
+    family: 3:active:3006001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: a71378d9d204eb1498123da31a892e2b, type: 3}
+  - id: 1024260001
+    classId: 3
+    name: "\u041C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+    condition: Promotion passive
+    family: passive:1024260001
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260002
+    classId: 3
+    name: "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u043D\u044B\u0439 \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260002
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260003
+    classId: 3
+    name: "\u0417\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u0449\u0438\u0442"
+    condition: Promotion passive
+    family: passive:1024260003
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260004
+    classId: 3
+    name: "\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+      \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260004
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260005
+    classId: 3
+    name: "\u0421\u0432\u0435\u0442\u043E\u0432\u043E\u0439 \u043E\u0440\u0435\u043E\u043B"
+    condition: Promotion passive
+    family: passive:1024260005
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 4000001
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 1
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000002
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 1
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000003
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 1
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000004
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 1
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000011
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 2
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000012
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 2
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000013
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 2
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000014
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 2
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000021
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 1"
+    condition: Rank 3
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000022
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 2"
+    condition: Rank 3
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000023
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 3"
+    condition: Rank 3
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4000024
+    classId: 4
+    name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+      \u0443\u0434\u0430\u0440 4"
+    condition: Rank 3
+    family: 4:basic_attack
+    passive: 0
+    hotbar: 0
+    icon: {fileID: 21300000, guid: b5c96eed0f59c4a4c91784deb54d2b8a, type: 3}
+  - id: 4001001
+    classId: 4
+    name: "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+    condition: Rank 1
+    family: 4:active:4001001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 96219ccec9a56f740a44eb32c9bf2a8e, type: 3}
+  - id: 4002001
+    classId: 4
+    name: "\u041C\u043E\u043B\u043D\u0438\u0435\u043D\u043E\u0441\u043D\u044B\u0439
+      \u0443\u0434\u0430\u0440"
+    condition: Rank 1
+    family: 4:active:4002001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 1cfe1cd27c3d5944297fab59392e7f2d, type: 3}
+  - id: 4003001
+    classId: 4
+    name: "\u0423\u0434\u0430\u0440 \u043B\u0435\u0442\u044F\u0449\u0438\u043C \u0434\u0438\u0441\u043A\u043E\u043C"
+    condition: Rank 1
+    family: 4:active:4003001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: 083aaf2ad0fce98468e92d635166028b, type: 3}
+  - id: 4004001
+    classId: 4
+    name: "\u0422\u044B\u0441\u044F\u0447\u0430 \u043A\u043B\u0438\u043D\u043A\u043E\u0432"
+    condition: Rank 1
+    family: 4:active:4004001
+    passive: 0
+    hotbar: 1
+    icon: {fileID: 21300000, guid: aac179c6c8a285d40b4a1c1abdc39d14, type: 3}
+  - id: 1024260001
+    classId: 4
+    name: "\u041C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+    condition: Promotion passive
+    family: passive:1024260001
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260002
+    classId: 4
+    name: "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u043D\u044B\u0439 \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260002
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260003
+    classId: 4
+    name: "\u0417\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u0449\u0438\u0442"
+    condition: Promotion passive
+    family: passive:1024260003
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260004
+    classId: 4
+    name: "\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+      \u0443\u0440\u043E\u043D"
+    condition: Promotion passive
+    family: passive:1024260004
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}
+  - id: 1024260005
+    classId: 4
+    name: "\u0421\u0432\u0435\u0442\u043E\u0432\u043E\u0439 \u043E\u0440\u0435\u043E\u043B"
+    condition: Promotion passive
+    family: passive:1024260005
+    passive: 1
+    hotbar: 0
+    icon: {fileID: 0}

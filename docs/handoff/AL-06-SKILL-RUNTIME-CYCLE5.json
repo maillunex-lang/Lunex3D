@@ -1,0 +1,36 @@
+{
+    "schema_version":  1,
+    "type":  "cycle5_evidence_overlay",
+    "inherits":  "AL-06-SKILL-RUNTIME.json",
+    "original_skill_count":  69,
+    "new_class_skills":  [
+
+                         ],
+    "runtime_mutations":  [
+
+                          ],
+    "confirmed":  [
+                      "Archer sound IDs 601001,601002,601003 have empty path in t_AudioDesc.lua.txt lines 41-43",
+                      "Archer 601004 maps to Sound/skill/SS_Skill_04 on line 44",
+                      "BingHun switching changes class-indexed skills: TitanBingHunComponent.cpp:289-345",
+                      "RidewarConfig has ten rows with skill=0 and skill_passive=0; the conditional grant is in TitanRideWarComponent.cpp:63-69 and 225-241"
+                  ],
+    "unresolved":  {
+                       "combo_reset_timer_ms":  null,
+                       "combo_reset_movement":  null,
+                       "combo_reset_target_change":  null,
+                       "attack_speed_tick_schedule":  null,
+                       "channel_start_end_order":  null,
+                       "same_tick_priority":  null,
+                       "power_strike_debuff_alt_route":  null,
+                       "aura_reload_restore":  null,
+                       "revive_delay_price_protection":  null,
+                       "late_damage_rounding":  null,
+                       "ridewar_variant_selector":  null
+                   },
+    "codex_notes":  [
+                        "Do not replace missing Archer cast sound with ordinary attack as an original behaviour",
+                        "Voice and hit impact sounds may be shared by original",
+                        "Do not change runtime without director acceptance"
+                    ]
+}

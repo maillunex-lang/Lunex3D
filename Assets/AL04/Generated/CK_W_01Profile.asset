@@ -1,0 +1,737 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb29a79e91352524591e4727412909ef, type: 3}
+  m_Name: CK_W_01Profile
+  m_EditorClassIdentifier: Assembly-CSharp::Lunex.AL04.VisualProfile
+  classId: 4
+  modelName: CK_W_01
+  bodySource: {fileID: 100098, guid: 4f6ae8f1a127a2c4fa275bebc196ab59, type: 3}
+  prefab: {fileID: 4454086842501449830, guid: e90778fc46d54ad4b9e3f334f0a495a7, type: 3}
+  animator: {fileID: 9100000, guid: 9121faa008c16b24fa279e4ec5187696, type: 2}
+  scale: 1
+  rightHand: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand
+  leftHand: DM_mount/Bip001/Bip001 Prop2/DM_L_Hand
+  receivedHitAudio: {fileID: 8300000, guid: b11efc9bbaf97184d96458a23dafa25a, type: 3}
+  runtimeImpactAudio: {fileID: 0}
+  deathAudio: {fileID: 0}
+  weapons:
+  - socketPath: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_wuqi/CK_W_wuqi_01_a/CK_W_wuqi_01_a_pre.prefab
+    prefab: {fileID: 1465417898433984, guid: 3294675c14981134b989fe8fee87e6af, type: 3}
+    mountedPath: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand/DM_R_wuqi01
+    replacement: {fileID: 0}
+  - socketPath: DM_mount/Bip001/Bip001 Prop2/DM_L_Hand
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_wuqi/CK_W_wuqi_01_b/CK_W_wuqi_01_b_pre.prefab
+    prefab: {fileID: 1465417898433984, guid: 5bad664b3ee282b45a2ee4c0f337c58e, type: 3}
+    mountedPath: DM_mount/Bip001/Bip001 Prop2/DM_L_Hand/DM_L_wuqi01
+    replacement: {fileID: 0}
+  clips:
+  - label: attack_run
+    state: clip_0
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/attack_run.anim
+    clip: {fileID: 7400000, guid: b04134141b749434da8958e3770a54e7, type: 2}
+    controllerClip: {fileID: 7400000, guid: b04134141b749434da8958e3770a54e7, type: 2}
+  - label: attack_stand
+    state: clip_1
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/attack_stand.anim
+    clip: {fileID: 7400000, guid: 08164b06837513246a075d9b783a8d79, type: 2}
+    controllerClip: {fileID: 7400000, guid: 08164b06837513246a075d9b783a8d79, type: 2}
+  - label: hunli_idle
+    state: clip_2
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/hunli_idle.anim
+    clip: {fileID: 7400000, guid: 8172fae3b7f463f47aefb69dcde03895, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8172fae3b7f463f47aefb69dcde03895, type: 2}
+  - label: skill004
+    state: clip_3
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/skill004.anim
+    clip: {fileID: 7400000, guid: bce774ea81d47a5488546f931799fea3, type: 2}
+    controllerClip: {fileID: 7400000, guid: bce774ea81d47a5488546f931799fea3, type: 2}
+  - label: stand
+    state: clip_4
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/stand.anim
+    clip: {fileID: 7400000, guid: 5527fa03967e76349bb04845ce1a25ac, type: 2}
+    controllerClip: {fileID: 7400000, guid: 5527fa03967e76349bb04845ce1a25ac, type: 2}
+  - label: attack004_path
+    state: clip_5
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/ClipCurve/attack004_path.anim
+    clip: {fileID: 7400000, guid: d25342a74eb4dc345b1183f1df75f117, type: 2}
+    controllerClip: {fileID: 7400000, guid: d25342a74eb4dc345b1183f1df75f117, type: 2}
+  - label: chongfeng_path
+    state: clip_6
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/ClipCurve/chongfeng_path.anim
+    clip: {fileID: 7400000, guid: ff651f83abd6208468b29d1c7265643f, type: 2}
+    controllerClip: {fileID: 7400000, guid: ff651f83abd6208468b29d1c7265643f, type: 2}
+  - label: skill003_path
+    state: clip_7
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/ClipCurve/skill003_path.anim
+    clip: {fileID: 7400000, guid: e7f112c60a94de9438c52b9427de2870, type: 2}
+    controllerClip: {fileID: 7400000, guid: e7f112c60a94de9438c52b9427de2870, type: 2}
+  - label: skill004_path
+    state: clip_8
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/ClipCurve/skill004_path.anim
+    clip: {fileID: 7400000, guid: 96f4c6cfcf5361d4aa28fded4ecaa4c3, type: 2}
+    controllerClip: {fileID: 7400000, guid: 96f4c6cfcf5361d4aa28fded4ecaa4c3, type: 2}
+  - label: attack001
+    state: clip_9
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack001.anim
+    clip: {fileID: 7400000, guid: 56bdf43b5ca7deb448a6b5eeecac7ce9, type: 2}
+    controllerClip: {fileID: 7400000, guid: 56bdf43b5ca7deb448a6b5eeecac7ce9, type: 2}
+  - label: attack002
+    state: clip_10
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack002.anim
+    clip: {fileID: 7400000, guid: ebfcc874ec80a2941b161d22f8ec0c14, type: 2}
+    controllerClip: {fileID: 7400000, guid: ebfcc874ec80a2941b161d22f8ec0c14, type: 2}
+  - label: attack003
+    state: clip_11
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack003.anim
+    clip: {fileID: 7400000, guid: a021f1cf2f67c8944ab132b95b3315ce, type: 2}
+    controllerClip: {fileID: 7400000, guid: a021f1cf2f67c8944ab132b95b3315ce, type: 2}
+  - label: attack004
+    state: clip_12
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack004.anim
+    clip: {fileID: 7400000, guid: 5d2e78cbd1af8704187d2698abafd893, type: 2}
+    controllerClip: {fileID: 7400000, guid: 5d2e78cbd1af8704187d2698abafd893, type: 2}
+  - label: attack_run
+    state: clip_13
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack_run.anim
+    clip: {fileID: 7400000, guid: f132a07eb7c5470499b4272b8af3ab79, type: 2}
+    controllerClip: {fileID: 7400000, guid: f132a07eb7c5470499b4272b8af3ab79, type: 2}
+  - label: attack_stand
+    state: clip_14
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/attack_stand.anim
+    clip: {fileID: 7400000, guid: 767082deef1b2244abf8a62ecfb57c0e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 767082deef1b2244abf8a62ecfb57c0e, type: 2}
+  - label: chongfeng
+    state: clip_15
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/chongfeng.anim
+    clip: {fileID: 7400000, guid: 84805a37b5e484941900de9588f8a90e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 84805a37b5e484941900de9588f8a90e, type: 2}
+  - label: die001
+    state: clip_16
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/die001.anim
+    clip: {fileID: 7400000, guid: a1ab3785d5bbcf947aed09c1b0b9d31f, type: 2}
+    controllerClip: {fileID: 7400000, guid: a1ab3785d5bbcf947aed09c1b0b9d31f, type: 2}
+  - label: enter001
+    state: clip_17
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/enter001.anim
+    clip: {fileID: 7400000, guid: 4f4794b82ce98644ab25e4376c1d868b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 4f4794b82ce98644ab25e4376c1d868b, type: 2}
+  - label: enter001_idle
+    state: clip_18
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/enter001_idle.anim
+    clip: {fileID: 7400000, guid: 8e954ba2fbab1b94497a42efd8d3cb30, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8e954ba2fbab1b94497a42efd8d3cb30, type: 2}
+  - label: enter001_standby
+    state: clip_19
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/enter001_standby.anim
+    clip: {fileID: 7400000, guid: 9f8f3023d3f802443bcc31826a3a0dc4, type: 2}
+    controllerClip: {fileID: 7400000, guid: 9f8f3023d3f802443bcc31826a3a0dc4, type: 2}
+  - label: fit
+    state: clip_20
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/fit.anim
+    clip: {fileID: 7400000, guid: cf251d99128de75459340d4c9fdb9b25, type: 2}
+    controllerClip: {fileID: 7400000, guid: cf251d99128de75459340d4c9fdb9b25, type: 2}
+  - label: fly_run
+    state: clip_21
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/fly_run.anim
+    clip: {fileID: 7400000, guid: 3791c9a6830bbd341ba855d44238d4ab, type: 2}
+    controllerClip: {fileID: 7400000, guid: 3791c9a6830bbd341ba855d44238d4ab, type: 2}
+  - label: fly_stand
+    state: clip_22
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/fly_stand.anim
+    clip: {fileID: 7400000, guid: a68828fefc8178643a1a57fcbd758b7a, type: 2}
+    controllerClip: {fileID: 7400000, guid: a68828fefc8178643a1a57fcbd758b7a, type: 2}
+  - label: hit001
+    state: clip_23
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/hit001.anim
+    clip: {fileID: 7400000, guid: 822e8b8edf8c2714cbb13381e941743b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 822e8b8edf8c2714cbb13381e941743b, type: 2}
+  - label: hit014
+    state: clip_24
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/hit014.anim
+    clip: {fileID: 7400000, guid: 2b5bd7009a2c10a41854b1a0a31127fa, type: 2}
+    controllerClip: {fileID: 7400000, guid: 2b5bd7009a2c10a41854b1a0a31127fa, type: 2}
+  - label: hunli_idle
+    state: clip_25
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/hunli_idle.anim
+    clip: {fileID: 7400000, guid: 97b0387bcd5229f49b52e95e7f8e0045, type: 2}
+    controllerClip: {fileID: 7400000, guid: 97b0387bcd5229f49b52e95e7f8e0045, type: 2}
+  - label: idle
+    state: clip_26
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/idle.anim
+    clip: {fileID: 7400000, guid: 98ddc72eb6742b145ac31cf39587389a, type: 2}
+    controllerClip: {fileID: 7400000, guid: 98ddc72eb6742b145ac31cf39587389a, type: 2}
+  - label: mount_run
+    state: clip_27
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/mount_run.anim
+    clip: {fileID: 7400000, guid: 503d24729dc7cd544a06946a6d02302d, type: 2}
+    controllerClip: {fileID: 7400000, guid: 503d24729dc7cd544a06946a6d02302d, type: 2}
+  - label: mount_stand
+    state: clip_28
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/mount_stand.anim
+    clip: {fileID: 7400000, guid: f26c07a1ca95dd14fbd7c5c598e06d16, type: 2}
+    controllerClip: {fileID: 7400000, guid: f26c07a1ca95dd14fbd7c5c598e06d16, type: 2}
+  - label: open
+    state: clip_29
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/open.anim
+    clip: {fileID: 7400000, guid: f805adcf597182145b0b7b13db592853, type: 2}
+    controllerClip: {fileID: 7400000, guid: f805adcf597182145b0b7b13db592853, type: 2}
+  - label: rebirth
+    state: clip_30
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/rebirth.anim
+    clip: {fileID: 7400000, guid: f27f4cdc7aee32c40810622a3623375f, type: 2}
+    controllerClip: {fileID: 7400000, guid: f27f4cdc7aee32c40810622a3623375f, type: 2}
+  - label: run
+    state: clip_31
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/run.anim
+    clip: {fileID: 7400000, guid: a3057fc7f51bb014bacd1d8e1cee6da4, type: 2}
+    controllerClip: {fileID: 7400000, guid: a3057fc7f51bb014bacd1d8e1cee6da4, type: 2}
+  - label: show
+    state: clip_32
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/show.anim
+    clip: {fileID: 7400000, guid: 5f175d410671d0a4f8e4baa6586f4c85, type: 2}
+    controllerClip: {fileID: 7400000, guid: 5f175d410671d0a4f8e4baa6586f4c85, type: 2}
+  - label: skill001
+    state: clip_33
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/skill001.anim
+    clip: {fileID: 7400000, guid: ee21991b6a4b9a948a938e339ff7e502, type: 2}
+    controllerClip: {fileID: 7400000, guid: ee21991b6a4b9a948a938e339ff7e502, type: 2}
+  - label: skill002
+    state: clip_34
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/skill002.anim
+    clip: {fileID: 7400000, guid: 729d8fab166ed6244947c2247a96d781, type: 2}
+    controllerClip: {fileID: 7400000, guid: 729d8fab166ed6244947c2247a96d781, type: 2}
+  - label: skill003
+    state: clip_35
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/skill003.anim
+    clip: {fileID: 7400000, guid: caee08cec2cc43e4ab4b16888d754241, type: 2}
+    controllerClip: {fileID: 7400000, guid: caee08cec2cc43e4ab4b16888d754241, type: 2}
+  - label: skill004
+    state: clip_36
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/skill004.anim
+    clip: {fileID: 7400000, guid: 2bab3a24841aab049b82a046c32eaa88, type: 2}
+    controllerClip: {fileID: 7400000, guid: 2bab3a24841aab049b82a046c32eaa88, type: 2}
+  - label: stand
+    state: clip_37
+    source: Assets/AL04/Original/SourceResources/Animation/player/cike/CK_W_01/stand.anim
+    clip: {fileID: 7400000, guid: 7235ac3b7ccab134594ffe29be255d0d, type: 2}
+    controllerClip: {fileID: 7400000, guid: 7235ac3b7ccab134594ffe29be255d0d, type: 2}
+  - label: attack001
+    state: clip_38
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack001.FBX
+    clip: {fileID: 7400000, guid: e3b4e2b1b59f79e478009932038ed9fc, type: 2}
+    controllerClip: {fileID: 7400000, guid: e3b4e2b1b59f79e478009932038ed9fc, type: 2}
+  - label: attack002
+    state: clip_39
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack002.FBX
+    clip: {fileID: 7400000, guid: d734ac2857d12964794a7f20a993dda3, type: 2}
+    controllerClip: {fileID: 7400000, guid: d734ac2857d12964794a7f20a993dda3, type: 2}
+  - label: attack003
+    state: clip_40
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack003.FBX
+    clip: {fileID: 7400000, guid: 87345ea3b20f7c64db799273b0c198fa, type: 2}
+    controllerClip: {fileID: 7400000, guid: 87345ea3b20f7c64db799273b0c198fa, type: 2}
+  - label: attack004
+    state: clip_41
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack004.FBX
+    clip: {fileID: 7400000, guid: e7af2558895fc4f40901c65dd4fa637f, type: 2}
+    controllerClip: {fileID: 7400000, guid: e7af2558895fc4f40901c65dd4fa637f, type: 2}
+  - label: attack_run
+    state: clip_42
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack_run.FBX
+    clip: {fileID: 7400000, guid: de2482a11fc076c4cbe62a298b1b39eb, type: 2}
+    controllerClip: {fileID: 7400000, guid: de2482a11fc076c4cbe62a298b1b39eb, type: 2}
+  - label: attack_stand
+    state: clip_43
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@attack_stand.FBX
+    clip: {fileID: 7400000, guid: daa0573c92f12144d864f951028c0198, type: 2}
+    controllerClip: {fileID: 7400000, guid: daa0573c92f12144d864f951028c0198, type: 2}
+  - label: chongfeng
+    state: clip_44
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@chongfeng.FBX
+    clip: {fileID: 7400000, guid: b229381129e58404d87b53ddbe1e5e84, type: 2}
+    controllerClip: {fileID: 7400000, guid: b229381129e58404d87b53ddbe1e5e84, type: 2}
+  - label: die001
+    state: clip_45
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@die001.FBX
+    clip: {fileID: 7400000, guid: cc24cef93254e68489ad000b5a441fe0, type: 2}
+    controllerClip: {fileID: 7400000, guid: cc24cef93254e68489ad000b5a441fe0, type: 2}
+  - label: enter001
+    state: clip_46
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@enter001.FBX
+    clip: {fileID: 7400000, guid: 025fe7252a43bed4baa0b05804cfb599, type: 2}
+    controllerClip: {fileID: 7400000, guid: 025fe7252a43bed4baa0b05804cfb599, type: 2}
+  - label: enter001_idle
+    state: clip_47
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@enter001_idle.FBX
+    clip: {fileID: 7400000, guid: 6ad7cd83db04c5745bcf15aa5b0a0c62, type: 2}
+    controllerClip: {fileID: 7400000, guid: 6ad7cd83db04c5745bcf15aa5b0a0c62, type: 2}
+  - label: enter001_standby
+    state: clip_48
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@enter001_standby.FBX
+    clip: {fileID: 7400000, guid: d81b930350598ba4682e4d43cd8bdf92, type: 2}
+    controllerClip: {fileID: 7400000, guid: d81b930350598ba4682e4d43cd8bdf92, type: 2}
+  - label: fit
+    state: clip_49
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@fit.FBX
+    clip: {fileID: 7400000, guid: 90fb46ff71e00274da4abefd6f7618d0, type: 2}
+    controllerClip: {fileID: 7400000, guid: 90fb46ff71e00274da4abefd6f7618d0, type: 2}
+  - label: fly_run
+    state: clip_50
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@fly_run.FBX
+    clip: {fileID: 7400000, guid: 9b1ab3f2134ac8c499d191deb48387bd, type: 2}
+    controllerClip: {fileID: 7400000, guid: 9b1ab3f2134ac8c499d191deb48387bd, type: 2}
+  - label: fly_stand
+    state: clip_51
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@fly_stand.FBX
+    clip: {fileID: 7400000, guid: 466cb3bb6c771664cb2e1a1ef0fac6c4, type: 2}
+    controllerClip: {fileID: 7400000, guid: 466cb3bb6c771664cb2e1a1ef0fac6c4, type: 2}
+  - label: hit014
+    state: clip_52
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@hit014.FBX
+    clip: {fileID: 7400000, guid: 36a3ff6cad7393a479396baf3a42fd29, type: 2}
+    controllerClip: {fileID: 7400000, guid: 36a3ff6cad7393a479396baf3a42fd29, type: 2}
+  - label: hunli_idle
+    state: clip_53
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@hunli_idle.FBX
+    clip: {fileID: 7400000, guid: 4cd8fe74aa1a8364495e834361865eb8, type: 2}
+    controllerClip: {fileID: 7400000, guid: 4cd8fe74aa1a8364495e834361865eb8, type: 2}
+  - label: idle
+    state: clip_54
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@idle.FBX
+    clip: {fileID: 7400000, guid: 8210c9618dae1aa47a7d04a98aad84ef, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8210c9618dae1aa47a7d04a98aad84ef, type: 2}
+  - label: mount_run
+    state: clip_55
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@mount_run.FBX
+    clip: {fileID: 7400000, guid: 846ef92d98f237243a27a9a342224972, type: 2}
+    controllerClip: {fileID: 7400000, guid: 846ef92d98f237243a27a9a342224972, type: 2}
+  - label: mount_stand
+    state: clip_56
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@mount_stand.FBX
+    clip: {fileID: 7400000, guid: bd0dbf020f517504aab9989b89a3f144, type: 2}
+    controllerClip: {fileID: 7400000, guid: bd0dbf020f517504aab9989b89a3f144, type: 2}
+  - label: open
+    state: clip_57
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@open.FBX
+    clip: {fileID: 7400000, guid: fb233cdb665128d4998a5dcb99c2a7bd, type: 2}
+    controllerClip: {fileID: 7400000, guid: fb233cdb665128d4998a5dcb99c2a7bd, type: 2}
+  - label: rebirth
+    state: clip_58
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@rebirth.FBX
+    clip: {fileID: 7400000, guid: b15c89cf8655a084fab132d273466dd9, type: 2}
+    controllerClip: {fileID: 7400000, guid: b15c89cf8655a084fab132d273466dd9, type: 2}
+  - label: run
+    state: clip_59
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@run.FBX
+    clip: {fileID: 7400000, guid: b11a9bb1d6680b24f84ceba4a7671d50, type: 2}
+    controllerClip: {fileID: 7400000, guid: b11a9bb1d6680b24f84ceba4a7671d50, type: 2}
+  - label: show
+    state: clip_60
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@show.FBX
+    clip: {fileID: 7400000, guid: 920c13fe259c0c4469b07c885129055e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 920c13fe259c0c4469b07c885129055e, type: 2}
+  - label: skill001
+    state: clip_61
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@skill001.FBX
+    clip: {fileID: 7400000, guid: 195406fcd14d6b44489ec70bb0cddcce, type: 2}
+    controllerClip: {fileID: 7400000, guid: 195406fcd14d6b44489ec70bb0cddcce, type: 2}
+  - label: skill002
+    state: clip_62
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@skill002.FBX
+    clip: {fileID: 7400000, guid: 8123236ad738c5c49ae16bcbea47ba2e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8123236ad738c5c49ae16bcbea47ba2e, type: 2}
+  - label: skill003
+    state: clip_63
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@skill003.FBX
+    clip: {fileID: 7400000, guid: eed73a1a2c35b154f9b106f362aecea2, type: 2}
+    controllerClip: {fileID: 7400000, guid: eed73a1a2c35b154f9b106f362aecea2, type: 2}
+  - label: skill004
+    state: clip_64
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@skill004.FBX
+    clip: {fileID: 7400000, guid: 3af080cb7c81eeb41ac0f76201be3248, type: 2}
+    controllerClip: {fileID: 7400000, guid: 3af080cb7c81eeb41ac0f76201be3248, type: 2}
+  - label: stand
+    state: clip_65
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01@stand.FBX
+    clip: {fileID: 7400000, guid: ce437275dfa550d45af60c0c3e55a6b8, type: 2}
+    controllerClip: {fileID: 7400000, guid: ce437275dfa550d45af60c0c3e55a6b8, type: 2}
+  - label: attack004_path
+    state: clip_66
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/path/CK_W_01@attack004_path.FBX
+    clip: {fileID: 7400000, guid: 022ef124a7c85654fbc101b01945d984, type: 2}
+    controllerClip: {fileID: 7400000, guid: 022ef124a7c85654fbc101b01945d984, type: 2}
+  - label: chongfeng_path
+    state: clip_67
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/path/CK_W_01@chongfeng_path.FBX
+    clip: {fileID: 7400000, guid: b1332d0036b9f914c9061a0aa865502d, type: 2}
+    controllerClip: {fileID: 7400000, guid: b1332d0036b9f914c9061a0aa865502d, type: 2}
+  - label: skill003_path
+    state: clip_68
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/path/CK_W_01@skill003_path.FBX
+    clip: {fileID: 7400000, guid: 987b82f0c88a48c48a380f2ac2d58362, type: 2}
+    controllerClip: {fileID: 7400000, guid: 987b82f0c88a48c48a380f2ac2d58362, type: 2}
+  - label: skill004_path
+    state: clip_69
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/cike/CK_W_01/path/CK_W_01@skill004_path.FBX
+    clip: {fileID: 7400000, guid: ef7be14d1b5c9194e858a6407fabb50d, type: 2}
+    controllerClip: {fileID: 7400000, guid: ef7be14d1b5c9194e858a6407fabb50d, type: 2}
+  skills:
+  - originalSkillId: 4000001
+    actionId: 401
+    skillId: darklord:a:4000001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 56bdf43b5ca7deb448a6b5eeecac7ce9, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 8856069412392545297, guid: 4a035de21a8c0924da5178b6350ad504, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 3b82488888fbcbc4b89bdcd4008837e8, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000002
+    actionId: 402
+    skillId: darklord:a:4000002
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: ebfcc874ec80a2941b161d22f8ec0c14, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 2658559430499491137, guid: ec85b1529a9ae6b4b82deaae484f7ff9, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9062ea059fc934e4389e136ca89040eb, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000003
+    actionId: 403
+    skillId: darklord:a:4000003
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: a021f1cf2f67c8944ab132b95b3315ce, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1.6
+    castEffects:
+    - {fileID: 1157039875350715348, guid: 6ce5a76561097054dba92a84c4f6abfc, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: d5cfe162fc9486c41b4973168371d16d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000004
+    actionId: 404
+    skillId: darklord:a:4000004
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 5d2e78cbd1af8704187d2698abafd893, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2
+    castEffects:
+    - {fileID: 8174785792341243654, guid: d0caf564ce232b64c961a317fd2911f1, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio: []
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000011
+    actionId: 421
+    skillId: darklord:a:4000011
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 56bdf43b5ca7deb448a6b5eeecac7ce9, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 6294149405633664152, guid: 5f4a4fbb1f785844383d12133388266a, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 3b82488888fbcbc4b89bdcd4008837e8, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000012
+    actionId: 422
+    skillId: darklord:a:4000012
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: ebfcc874ec80a2941b161d22f8ec0c14, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 962144861156874898, guid: 791b16664c9616a4ebb2eda55c97adde, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9062ea059fc934e4389e136ca89040eb, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000013
+    actionId: 423
+    skillId: darklord:a:4000013
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: a021f1cf2f67c8944ab132b95b3315ce, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1.6
+    castEffects:
+    - {fileID: 7277378596742897818, guid: a2f343ec8c444fc449656c00cfeb41f4, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: d5cfe162fc9486c41b4973168371d16d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000014
+    actionId: 424
+    skillId: darklord:a:4000014
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 5d2e78cbd1af8704187d2698abafd893, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2
+    castEffects:
+    - {fileID: 1372784856186752019, guid: 21e109ad482e55a428478623305bcab0, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio: []
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000021
+    actionId: 421
+    skillId: darklord:a:4000021
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 56bdf43b5ca7deb448a6b5eeecac7ce9, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 6294149405633664152, guid: 5f4a4fbb1f785844383d12133388266a, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 3b82488888fbcbc4b89bdcd4008837e8, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000022
+    actionId: 422
+    skillId: darklord:a:4000022
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: ebfcc874ec80a2941b161d22f8ec0c14, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1
+    castEffects:
+    - {fileID: 962144861156874898, guid: 791b16664c9616a4ebb2eda55c97adde, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9062ea059fc934e4389e136ca89040eb, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000023
+    actionId: 423
+    skillId: darklord:a:4000023
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: a021f1cf2f67c8944ab132b95b3315ce, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1.6
+    castEffects:
+    - {fileID: 7277378596742897818, guid: a2f343ec8c444fc449656c00cfeb41f4, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: d5cfe162fc9486c41b4973168371d16d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4000024
+    actionId: 424
+    skillId: darklord:a:4000024
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 5d2e78cbd1af8704187d2698abafd893, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2
+    castEffects:
+    - {fileID: 1372784856186752019, guid: 21e109ad482e55a428478623305bcab0, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio: []
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4001001
+    actionId: 411
+    skillId: darklord:a:4001001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: caee08cec2cc43e4ab4b16888d754241, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2.8
+    castEffects:
+    - {fileID: 4119007710514193989, guid: b5530423f90fdef4b82f8a9131a95ed0, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: c552f2e0cbd10ee4b8217966268ee833, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4002001
+    actionId: 412
+    skillId: darklord:a:4002001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: bce774ea81d47a5488546f931799fea3, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2.5
+    castEffects:
+    - {fileID: 6780092095775418272, guid: 5ef2a10779194fc4cb5356984aceae0f, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: e2fcf93e2dc95df4ab54729c0e07fd91, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4003001
+    actionId: 413
+    skillId: darklord:a:4003001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 729d8fab166ed6244947c2247a96d781, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 3
+    castEffects:
+    - {fileID: 8615494747313312804, guid: d3efe68e17c35584f82666788dc042ec, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 6cbc800aafe1a5c4b955d0369badba96, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}
+  - originalSkillId: 4004001
+    actionId: 414
+    skillId: darklord:a:4004001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: ee21991b6a4b9a948a938e339ff7e502, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 10
+    castEffects:
+    - {fileID: 528036888902697714, guid: c7ba8dde6b8727b4abb53d039fcd9b53, type: 3}
+    hurtEffects:
+    - {fileID: 4927177577604409653, guid: 1018df46f92f3b9499d8f00ee86b8143, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 77fc3b3c86f10704191e942140a29314, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 731c0face1be92f4b9bd6c64e384837b, type: 3}
+    voiceAudio:
+    - {fileID: 8300000, guid: 2ce633d5b8c2a9a4181b27440927613d, type: 3}

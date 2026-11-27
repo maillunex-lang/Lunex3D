@@ -1,0 +1,50 @@
+{
+  "cycle": 5,
+  "status": "in_progress",
+  "scene": "Assets/AL06/CombatArena.unity",
+  "catalog": {
+    "total": 69,
+    "active": 16,
+    "basic": 48,
+    "passive": 5,
+    "compose": 42
+  },
+  "runtime": {
+    "core": "pure C#",
+    "clock": "absolute integer milliseconds",
+    "rng": "xorshift32 journaled",
+    "temporary": {
+      "castStepMs": 10,
+      "initialChannelTickMs": 10,
+      "comboResetMs": 3500,
+      "resetComboOnMove": false
+    }
+  },
+  "tests": {
+    "vectors": 55,
+    "pass": 46,
+    "partial": 8,
+    "fail": 1,
+    "editorPlayPass": 4,
+    "physical": "NOT_RUN",
+    "matrix": "docs/handoff/AL-06-CYCLE5-TESTS.csv"
+  },
+  "remaining": [
+    "SHIELD-THRESHOLD contradicts original integer truncation",
+    "motion slot 32999",
+    "original Detour motion and special damage branches",
+    "35 visual clips and three mage chongfeng",
+    "full class catalog",
+    "physical C5 QA"
+  ],
+  "apk": {
+    "path": "Builds/AL-06-C5/Lunex-AL-06-C5.apk",
+    "bytes": 60810979,
+    "sha256": "E1DB9F18260D4256F4480FCDE2B28B9EC00238910F80313D7CA9E1D6DAE1234B",
+    "unityExit": 0,
+    "abi": "arm64-v8a",
+    "backend": "IL2CPP",
+    "orientation": "userLandscape",
+    "log": "Builds/AL-06-C5/build.log"
+  }
+}

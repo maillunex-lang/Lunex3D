@@ -1,0 +1,71 @@
+﻿{
+    "source":  "Darklord-Final/Client/Assets/Resources/Lua/Data",
+    "status":  "starter-seeds-only",
+    "clientUniqueSkillRows":  1108,
+    "profiles":  [
+                     {
+                         "classId":  1,
+                         "starterSkillIds":  [
+                                                 1000001,
+                                                 1000002,
+                                                 1000003,
+                                                 1000004,
+                                                 1001001,
+                                                 1002001,
+                                                 1003001,
+                                                 1004001
+                                             ],
+                         "missingFromClientSkillTable":  [
+
+                                                         ]
+                     },
+                     {
+                         "classId":  2,
+                         "starterSkillIds":  [
+                                                 2000001,
+                                                 2000002,
+                                                 2000003,
+                                                 2000004,
+                                                 2001001,
+                                                 2002001,
+                                                 2003001,
+                                                 2004001
+                                             ],
+                         "missingFromClientSkillTable":  [
+
+                                                         ]
+                     },
+                     {
+                         "classId":  3,
+                         "starterSkillIds":  [
+                                                 3000001,
+                                                 3000002,
+                                                 3000003,
+                                                 3000004,
+                                                 3001001,
+                                                 3002001,
+                                                 3005001,
+                                                 3006001
+                                             ],
+                         "missingFromClientSkillTable":  [
+
+                                                         ]
+                     },
+                     {
+                         "classId":  4,
+                         "starterSkillIds":  [
+                                                 4000001,
+                                                 4000002,
+                                                 4000003,
+                                                 4000004,
+                                                 4001001,
+                                                 4002001,
+                                                 4003001,
+                                                 4004001
+                                             ],
+                         "missingFromClientSkillTable":  [
+
+                                                         ]
+                     }
+                 ]
+}

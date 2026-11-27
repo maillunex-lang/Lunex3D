@@ -1,0 +1,47 @@
+$ErrorActionPreference = 'Stop'
+Set-Location C:\LunexMMORPG
+$source = 'C:\Source\Darklord-Final\Client\Assets'
+$dest = (New-Item -ItemType Directory -Force Assets\AL05\Art).FullName
+$rows = Import-Csv docs\handoff\AL-03-SKILLS.csv
+$active = @($rows | Where-Object { $_.type -eq 'active' -and $_.class_id -match '^[1-4]$' })
+$wanted = @('back_ico','back_skill','back_skilllock','back_skillcd','back_btn','back_role','back_name','bar_hp','bar_hp_slot','joystick_back','joystick_thumb','main_zhunxing','ico_auto_attack','ico_auto_attack2','back_map','back_map_name','icon_zhanshi','btn_switch','btn_arrowdown','ico_red_mark') | ForEach-Object { "UIMain:$_" }
+$wanted = @($wanted + @($active.icon) | Where-Object {$_} | Sort-Object -Unique)
+Add-Type -AssemblyName System.Drawing
+$manifest = @()
+foreach ($group in $wanted | Group-Object { ($_ -split ':')[0] }) {
+    $atlas = Join-Path $source "Atlas\$($group.Name).png"
+    if (!(Test-Path $atlas)) {
+        foreach ($item in $group.Group) { $manifest += [pscustomobject]@{Key=$item;Source=$atlas;Guid='';Rect='';State='missing atlas'} }
+        continue
+    }
+    $meta = Get-Content "$atlas.meta" -Raw
+    $guid = [regex]::Match($meta,'(?m)^guid: (\w+)').Groups[1].Value
+    $bitmap = [Drawing.Bitmap]::new($atlas)
+    try {
+        foreach ($key in $group.Group) {
+            $spriteName = ($key -split ':',2)[1]
+            $regex = '(?m)^\s{6}name: "?'+[regex]::Escape($spriteName)+'(?:\.png)?"?\s*\r?\n\s+rect:\s*\r?\n\s+serializedVersion: \d+\s*\r?\n\s+x: (\d+)\s*\r?\n\s+y: (\d+)\s*\r?\n\s+width: (\d+)\s*\r?\n\s+height: (\d+)'
+            $match = [regex]::Match($meta,$regex)
+            if (!$match.Success) {
+                $manifest += [pscustomobject]@{Key=$key;Source=$atlas;Guid=$guid;Rect='';State='missing sprite'}
+                continue
+            }
+            $x,$y,$w,$h = foreach ($i in 1..4) {[int]$match.Groups[$i].Value}
+            $rect = [Drawing.Rectangle]::new($x,$bitmap.Height-$y-$h,$w,$h)
+            $image = $bitmap.Clone($rect,[Drawing.Imaging.PixelFormat]::Format32bppArgb)
+            try { $image.Save((Join-Path $dest ($key.Replace(':','_')+'.png')),[Drawing.Imaging.ImageFormat]::Png) }
+            finally { $image.Dispose() }
+            $manifest += [pscustomobject]@{Key=$key;Source=$atlas;Guid=$guid;Rect="$x $y $w $h";State='copied'}
+        }
+    } finally { $bitmap.Dispose() }
+}
+$map = Join-Path $source 'Atlas\Map\013.png'
+Copy-Item $map (Join-Path $dest 'Map_013.png')
+$manifest += [pscustomobject]@{Key='Map:013';Source=$map;Guid=([regex]::Match((Get-Content "$map.meta" -Raw),'(?m)^guid: (\w+)').Groups[1].Value);Rect='entire image';State='copied'}
+$manifest | Export-Csv Builds\AL-05\sprite-sources.csv -NoTypeInformation -Encoding UTF8
+$profile = @($active | ForEach-Object {
+    [pscustomobject]@{id=[int]$_.ID;classId=[int]$_.class_id;name="ID $($_.ID)";condition=$_.unlock_condition;family=$_.family;passive=$false;hotbar=($_.family -notlike '*:basic_attack');iconKey=$_.icon}
+})
+@{entries=$profile} | ConvertTo-Json -Depth 4 | Set-Content Builds\AL-05\skills-input.json -Encoding UTF8
+$manifest | Group-Object State | Format-Table Count,Name
+$manifest | Where-Object State -ne 'copied' | Format-Table Key,State

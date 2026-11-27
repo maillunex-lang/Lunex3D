@@ -1,0 +1,559 @@
+fileFormatVersion: 2
+guid: 4f6ae8f1a127a2c4fa275bebc196ab59
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Bip001
+  - first:
+      1: 100002
+    second: Bip001 Head
+  - first:
+      1: 100004
+    second: Bip001 L Calf
+  - first:
+      1: 100006
+    second: Bip001 L Clavicle
+  - first:
+      1: 100008
+    second: Bip001 L Finger0
+  - first:
+      1: 100010
+    second: Bip001 L Foot
+  - first:
+      1: 100012
+    second: Bip001 L Forearm
+  - first:
+      1: 100014
+    second: Bip001 L Hand
+  - first:
+      1: 100016
+    second: Bip001 L Thigh
+  - first:
+      1: 100018
+    second: Bip001 L Toe0
+  - first:
+      1: 100020
+    second: Bip001 L UpperArm
+  - first:
+      1: 100022
+    second: Bip001 Neck
+  - first:
+      1: 100024
+    second: Bip001 Pelvis
+  - first:
+      1: 100026
+    second: Bip001 Prop1
+  - first:
+      1: 100028
+    second: Bip001 Prop2
+  - first:
+      1: 100030
+    second: Bip001 R Calf
+  - first:
+      1: 100032
+    second: Bip001 R Clavicle
+  - first:
+      1: 100034
+    second: Bip001 R Finger0
+  - first:
+      1: 100036
+    second: Bip001 R Foot
+  - first:
+      1: 100038
+    second: Bip001 R Forearm
+  - first:
+      1: 100040
+    second: Bip001 R Hand
+  - first:
+      1: 100042
+    second: Bip001 R Thigh
+  - first:
+      1: 100044
+    second: Bip001 R Toe0
+  - first:
+      1: 100046
+    second: Bip001 R UpperArm
+  - first:
+      1: 100048
+    second: Bip001 Spine
+  - first:
+      1: 100050
+    second: Bip001 Spine1
+  - first:
+      1: 100052
+    second: body
+  - first:
+      1: 100054
+    second: Bone001
+  - first:
+      1: 100056
+    second: Bone002
+  - first:
+      1: 100058
+    second: Bone003
+  - first:
+      1: 100060
+    second: Bone004
+  - first:
+      1: 100062
+    second: Bone028
+  - first:
+      1: 100064
+    second: Bone029
+  - first:
+      1: 100066
+    second: Bone030
+  - first:
+      1: 100068
+    second: Bone031
+  - first:
+      1: 100070
+    second: Bone032
+  - first:
+      1: 100072
+    second: Bone033
+  - first:
+      1: 100074
+    second: Bone034
+  - first:
+      1: 100076
+    second: Bone035
+  - first:
+      1: 100078
+    second: Bone036
+  - first:
+      1: 100080
+    second: Bone037
+  - first:
+      1: 100082
+    second: Bone038
+  - first:
+      1: 100084
+    second: Bone039
+  - first:
+      1: 100086
+    second: Bone040
+  - first:
+      1: 100088
+    second: Bone041
+  - first:
+      1: 100090
+    second: Bone042
+  - first:
+      1: 100092
+    second: Bone043
+  - first:
+      1: 100094
+    second: Bone044
+  - first:
+      1: 100096
+    second: Bone045
+  - first:
+      1: 100098
+    second: //RootNode
+  - first:
+      1: 100100
+    second: DM_L_Hand
+  - first:
+      1: 100102
+    second: DM_mount
+  - first:
+      1: 100104
+    second: DM_R_Hand
+  - first:
+      1: 100106
+    second: Dummy001
+  - first:
+      1: 100108
+    second: Dummy002
+  - first:
+      1: 100110
+    second: Dummy003
+  - first:
+      1: 100112
+    second: Dummy004
+  - first:
+      1: 100114
+    second: E_back
+  - first:
+      1: 100116
+    second: E_Hand_L
+  - first:
+      1: 100118
+    second: E_Hand_R
+  - first:
+      1: 100120
+    second: E_Root
+  - first:
+      1: 100122
+    second: E_Shoulder_L
+  - first:
+      1: 100124
+    second: E_Shoulder_R
+  - first:
+      1: 100126
+    second: E_Spine
+  - first:
+      1: 100128
+    second: E_top
+  - first:
+      1: 100130
+    second: E_wq
+  - first:
+      1: 100132
+    second: E_wq1
+  - first:
+      1: 100134
+    second: Wing_E_top
+  - first:
+      4: 400000
+    second: Bip001
+  - first:
+      4: 400002
+    second: Bip001 Head
+  - first:
+      4: 400004
+    second: Bip001 L Calf
+  - first:
+      4: 400006
+    second: Bip001 L Clavicle
+  - first:
+      4: 400008
+    second: Bip001 L Finger0
+  - first:
+      4: 400010
+    second: Bip001 L Foot
+  - first:
+      4: 400012
+    second: Bip001 L Forearm
+  - first:
+      4: 400014
+    second: Bip001 L Hand
+  - first:
+      4: 400016
+    second: Bip001 L Thigh
+  - first:
+      4: 400018
+    second: Bip001 L Toe0
+  - first:
+      4: 400020
+    second: Bip001 L UpperArm
+  - first:
+      4: 400022
+    second: Bip001 Neck
+  - first:
+      4: 400024
+    second: Bip001 Pelvis
+  - first:
+      4: 400026
+    second: Bip001 Prop1
+  - first:
+      4: 400028
+    second: Bip001 Prop2
+  - first:
+      4: 400030
+    second: Bip001 R Calf
+  - first:
+      4: 400032
+    second: Bip001 R Clavicle
+  - first:
+      4: 400034
+    second: Bip001 R Finger0
+  - first:
+      4: 400036
+    second: Bip001 R Foot
+  - first:
+      4: 400038
+    second: Bip001 R Forearm
+  - first:
+      4: 400040
+    second: Bip001 R Hand
+  - first:
+      4: 400042
+    second: Bip001 R Thigh
+  - first:
+      4: 400044
+    second: Bip001 R Toe0
+  - first:
+      4: 400046
+    second: Bip001 R UpperArm
+  - first:
+      4: 400048
+    second: Bip001 Spine
+  - first:
+      4: 400050
+    second: Bip001 Spine1
+  - first:
+      4: 400052
+    second: body
+  - first:
+      4: 400054
+    second: Bone001
+  - first:
+      4: 400056
+    second: Bone002
+  - first:
+      4: 400058
+    second: Bone003
+  - first:
+      4: 400060
+    second: Bone004
+  - first:
+      4: 400062
+    second: Bone028
+  - first:
+      4: 400064
+    second: Bone029
+  - first:
+      4: 400066
+    second: Bone030
+  - first:
+      4: 400068
+    second: Bone031
+  - first:
+      4: 400070
+    second: Bone032
+  - first:
+      4: 400072
+    second: Bone033
+  - first:
+      4: 400074
+    second: Bone034
+  - first:
+      4: 400076
+    second: Bone035
+  - first:
+      4: 400078
+    second: Bone036
+  - first:
+      4: 400080
+    second: Bone037
+  - first:
+      4: 400082
+    second: Bone038
+  - first:
+      4: 400084
+    second: Bone039
+  - first:
+      4: 400086
+    second: Bone040
+  - first:
+      4: 400088
+    second: Bone041
+  - first:
+      4: 400090
+    second: Bone042
+  - first:
+      4: 400092
+    second: Bone043
+  - first:
+      4: 400094
+    second: Bone044
+  - first:
+      4: 400096
+    second: Bone045
+  - first:
+      4: 400098
+    second: //RootNode
+  - first:
+      4: 400100
+    second: DM_L_Hand
+  - first:
+      4: 400102
+    second: DM_mount
+  - first:
+      4: 400104
+    second: DM_R_Hand
+  - first:
+      4: 400106
+    second: Dummy001
+  - first:
+      4: 400108
+    second: Dummy002
+  - first:
+      4: 400110
+    second: Dummy003
+  - first:
+      4: 400112
+    second: Dummy004
+  - first:
+      4: 400114
+    second: E_back
+  - first:
+      4: 400116
+    second: E_Hand_L
+  - first:
+      4: 400118
+    second: E_Hand_R
+  - first:
+      4: 400120
+    second: E_Root
+  - first:
+      4: 400122
+    second: E_Shoulder_L
+  - first:
+      4: 400124
+    second: E_Shoulder_R
+  - first:
+      4: 400126
+    second: E_Spine
+  - first:
+      4: 400128
+    second: E_top
+  - first:
+      4: 400130
+    second: E_wq
+  - first:
+      4: 400132
+    second: E_wq1
+  - first:
+      4: 400134
+    second: Wing_E_top
+  - first:
+      43: 4300000
+    second: body
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      111: 11100000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: body
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+    searchTexturesGlobally: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 0
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 1
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips:
+  - 61ee2a6337902ec4b92d544f9d9f75d9
+  - 4d2cf7616b3f80849a30903c43d0ca9f
+  - af336e4ba7e533d43be326248a84d2d3
+  - 466280378ad5c8943bf6ec1cdd7bf84f
+  - 8fc6e663d61c21a4a8da326755bb8560
+  - 8343dd9a253cf244e917e7f602f112ff
+  - bf29f2f69bbcdf8439ec667a0f640992
+  - ded27ea28fc268b4fa7b91a07df2a28a
+  - 962566907a93fb14fb7b7e812207d8e6
+  - a3b55f546c31ec54ebc80f0157ed67ad
+  - 7f61e1cb30f011f4e85fec0f2b890596
+  - 793c36f906ab99841bf8537e8c74d708
+  - 381f296e375fa3b49bf8b40482c7e507
+  - 513cdf310a75e0240bd2a0ca91c954ab
+  - 2fefdf6f2bedbe94199db7c37ea3b99f
+  - 600545f563ac76d46827e4fe2f05e3ac
+  - 428a794e902ceee42aa2e35a00ea9fc0
+  - 029d3608021a13842b78131ef7d9e385
+  - c72dcf1340f0ebc4ca475a514224b8e4
+  - e0f553d9bfe48494bbc5d3f77dc1d543
+  - bd3a71c21ad96a348be65d7e977c00ea
+  - 521fd58619dae4a48ae207a06b88920d
+  - 2a1994bba2820714e88296079a4ab40d
+  - a7ac866189cee084d87f948c9c1b7ebb
+  - 865427c9c02245d4094b11b92021805a
+  - 073515eaea273b14fb17b1b218df6164
+  - 133d7b4f8eac24d45857d5ecc7ab1401
+  - 21131690fd43deb4e845f22597cbecbf
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 1
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

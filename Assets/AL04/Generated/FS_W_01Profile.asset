@@ -1,0 +1,608 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb29a79e91352524591e4727412909ef, type: 3}
+  m_Name: FS_W_01Profile
+  m_EditorClassIdentifier: Assembly-CSharp::Lunex.AL04.VisualProfile
+  classId: 1
+  modelName: FS_W_01
+  bodySource: {fileID: 100112, guid: 657b2315e69437d449da39ce0a316163, type: 3}
+  prefab: {fileID: 6149807915122777686, guid: ee727b6979d68804bbd76784ee25e1ea, type: 3}
+  animator: {fileID: 9100000, guid: 8dc7e17854310584dac620ed73fe370e, type: 2}
+  scale: 1
+  rightHand: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand
+  leftHand: 
+  receivedHitAudio: {fileID: 8300000, guid: b11efc9bbaf97184d96458a23dafa25a, type: 3}
+  runtimeImpactAudio: {fileID: 8300000, guid: b9f800663738cd8409a174cd490b36e5, type: 3}
+  deathAudio: {fileID: 8300000, guid: 9136848e2d75f794dbebb56e9fa9fe7e, type: 3}
+  weapons:
+  - socketPath: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_wuqi/FS_W_wuqi_01/FS_W_wuqi_01_pre.prefab
+    prefab: {fileID: 1978714624070144, guid: 97c823eb440d55941be4c22d82cd21fe, type: 3}
+    mountedPath: DM_mount/Bip001/Bip001 Prop1/DM_R_Hand/FS_W_wuqi_01_pre(Clone)
+    replacement: {fileID: 0}
+  clips:
+  - label: skill002_path
+    state: clip_0
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/ClipCurve/skill002_path.anim
+    clip: {fileID: 7400000, guid: f1a06f1fa853cbf4a890fee77a1fe732, type: 2}
+    controllerClip: {fileID: 7400000, guid: f1a06f1fa853cbf4a890fee77a1fe732, type: 2}
+  - label: attack001
+    state: clip_1
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/attack001.anim
+    clip: {fileID: 7400000, guid: e8f18b3f2c200134c98c0a611f0a15ff, type: 2}
+    controllerClip: {fileID: 7400000, guid: e8f18b3f2c200134c98c0a611f0a15ff, type: 2}
+  - label: attack002
+    state: clip_2
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/attack002.anim
+    clip: {fileID: 7400000, guid: 557d0bad59db3624ab34cae2c4fdbe1b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 557d0bad59db3624ab34cae2c4fdbe1b, type: 2}
+  - label: attack003
+    state: clip_3
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/attack003.anim
+    clip: {fileID: 7400000, guid: 67e7577c3f2347740a972f40e9dcf926, type: 2}
+    controllerClip: {fileID: 7400000, guid: 67e7577c3f2347740a972f40e9dcf926, type: 2}
+  - label: attack_run
+    state: clip_4
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/attack_run.anim
+    clip: {fileID: 7400000, guid: 726f28c5079079549af65413ff678604, type: 2}
+    controllerClip: {fileID: 7400000, guid: 726f28c5079079549af65413ff678604, type: 2}
+  - label: attack_stand
+    state: clip_5
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/attack_stand.anim
+    clip: {fileID: 7400000, guid: 9eacaad5aaf6baf499591a7adf68ce4b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 9eacaad5aaf6baf499591a7adf68ce4b, type: 2}
+  - label: die001
+    state: clip_6
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/die001.anim
+    clip: {fileID: 7400000, guid: ce23b42139cfca24b98b33b7f393298e, type: 2}
+    controllerClip: {fileID: 7400000, guid: ce23b42139cfca24b98b33b7f393298e, type: 2}
+  - label: enter001
+    state: clip_7
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/enter001.anim
+    clip: {fileID: 7400000, guid: 5622f1fe1c90a9b40a7c1616cc0eab14, type: 2}
+    controllerClip: {fileID: 7400000, guid: 5622f1fe1c90a9b40a7c1616cc0eab14, type: 2}
+  - label: enter001_standby
+    state: clip_8
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/enter001_standby.anim
+    clip: {fileID: 7400000, guid: 43d276a795b1187459fea47279eb9c03, type: 2}
+    controllerClip: {fileID: 7400000, guid: 43d276a795b1187459fea47279eb9c03, type: 2}
+  - label: fly_run
+    state: clip_9
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/fly_run.anim
+    clip: {fileID: 7400000, guid: 26dc333c1d96c2d49ad2f5411d197450, type: 2}
+    controllerClip: {fileID: 7400000, guid: 26dc333c1d96c2d49ad2f5411d197450, type: 2}
+  - label: fly_stand
+    state: clip_10
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/fly_stand.anim
+    clip: {fileID: 7400000, guid: a9b3d9bb108ef3440a4121dd3ba5b7b0, type: 2}
+    controllerClip: {fileID: 7400000, guid: a9b3d9bb108ef3440a4121dd3ba5b7b0, type: 2}
+  - label: hit001
+    state: clip_11
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/hit001.anim
+    clip: {fileID: 7400000, guid: c171cf34f3c84994a9870b2b4f92b103, type: 2}
+    controllerClip: {fileID: 7400000, guid: c171cf34f3c84994a9870b2b4f92b103, type: 2}
+  - label: hit014
+    state: clip_12
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/hit014.anim
+    clip: {fileID: 7400000, guid: 6c60741ea7093ff4d89cf6c8c861f678, type: 2}
+    controllerClip: {fileID: 7400000, guid: 6c60741ea7093ff4d89cf6c8c861f678, type: 2}
+  - label: hunli_idle
+    state: clip_13
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/hunli_idle.anim
+    clip: {fileID: 7400000, guid: 422d95ac6ab45fd4fba753d40f5111cb, type: 2}
+    controllerClip: {fileID: 7400000, guid: 422d95ac6ab45fd4fba753d40f5111cb, type: 2}
+  - label: idle
+    state: clip_14
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/idle.anim
+    clip: {fileID: 7400000, guid: 695f171ee46a50b44b070cb87baafec1, type: 2}
+    controllerClip: {fileID: 7400000, guid: 695f171ee46a50b44b070cb87baafec1, type: 2}
+  - label: mount_run
+    state: clip_15
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/mount_run.anim
+    clip: {fileID: 7400000, guid: a1f393bba0895f448a2b36146100f6b4, type: 2}
+    controllerClip: {fileID: 7400000, guid: a1f393bba0895f448a2b36146100f6b4, type: 2}
+  - label: mount_stand
+    state: clip_16
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/mount_stand.anim
+    clip: {fileID: 7400000, guid: bde849c4eefc6834b9ee3a1c5233b9ac, type: 2}
+    controllerClip: {fileID: 7400000, guid: bde849c4eefc6834b9ee3a1c5233b9ac, type: 2}
+  - label: open
+    state: clip_17
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/open.anim
+    clip: {fileID: 7400000, guid: c6d19f5ae343a9a4685a9543acd0eaa3, type: 2}
+    controllerClip: {fileID: 7400000, guid: c6d19f5ae343a9a4685a9543acd0eaa3, type: 2}
+  - label: run
+    state: clip_18
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/run.anim
+    clip: {fileID: 7400000, guid: 447b6d8388be88c4eb28bc164321436b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 447b6d8388be88c4eb28bc164321436b, type: 2}
+  - label: show
+    state: clip_19
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/show.anim
+    clip: {fileID: 7400000, guid: bc3d5965bea2b274f9b0b6ae6e4fd323, type: 2}
+    controllerClip: {fileID: 7400000, guid: bc3d5965bea2b274f9b0b6ae6e4fd323, type: 2}
+  - label: skill001
+    state: clip_20
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/skill001.anim
+    clip: {fileID: 7400000, guid: 1410471ae5db922458b8768a56f6dce3, type: 2}
+    controllerClip: {fileID: 7400000, guid: 1410471ae5db922458b8768a56f6dce3, type: 2}
+  - label: skill002
+    state: clip_21
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/skill002.anim
+    clip: {fileID: 7400000, guid: 022c424caf58eb8468e767b92068166c, type: 2}
+    controllerClip: {fileID: 7400000, guid: 022c424caf58eb8468e767b92068166c, type: 2}
+  - label: skill003
+    state: clip_22
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/skill003.anim
+    clip: {fileID: 7400000, guid: 8fc0d8891c9ce9b438abbe617d92d60e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8fc0d8891c9ce9b438abbe617d92d60e, type: 2}
+  - label: skill004
+    state: clip_23
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/skill004.anim
+    clip: {fileID: 7400000, guid: fc5daf2fe785db745a4951142915fde5, type: 2}
+    controllerClip: {fileID: 7400000, guid: fc5daf2fe785db745a4951142915fde5, type: 2}
+  - label: stand
+    state: clip_24
+    source: Assets/AL04/Original/SourceResources/Animation/player/fashi/FS_W_01/stand.anim
+    clip: {fileID: 7400000, guid: 35d1c88bc20cd1547ae4392bf8a55253, type: 2}
+    controllerClip: {fileID: 7400000, guid: 35d1c88bc20cd1547ae4392bf8a55253, type: 2}
+  - label: attack001
+    state: clip_25
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@attack001.FBX
+    clip: {fileID: 7400000, guid: 1b4a60b648c2b9d4aaa4d246b1d7f9df, type: 2}
+    controllerClip: {fileID: 7400000, guid: 1b4a60b648c2b9d4aaa4d246b1d7f9df, type: 2}
+  - label: attack002
+    state: clip_26
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@attack002.FBX
+    clip: {fileID: 7400000, guid: 40e59c5de65d48d47a30ba7099a20a9e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 40e59c5de65d48d47a30ba7099a20a9e, type: 2}
+  - label: attack003
+    state: clip_27
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@attack003.FBX
+    clip: {fileID: 7400000, guid: 8247cc0590fc1164eb462468161e605e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 8247cc0590fc1164eb462468161e605e, type: 2}
+  - label: attack_run
+    state: clip_28
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@attack_run.FBX
+    clip: {fileID: 7400000, guid: 1a65ea881df37574c9eca669cc297129, type: 2}
+    controllerClip: {fileID: 7400000, guid: 1a65ea881df37574c9eca669cc297129, type: 2}
+  - label: attack_stand
+    state: clip_29
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@attack_stand.FBX
+    clip: {fileID: 7400000, guid: 229f6564405fa6245a60f2da8622bc3e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 229f6564405fa6245a60f2da8622bc3e, type: 2}
+  - label: die001
+    state: clip_30
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@die001.FBX
+    clip: {fileID: 7400000, guid: 1293030edcffaeb48ab22c7e39193ab4, type: 2}
+    controllerClip: {fileID: 7400000, guid: 1293030edcffaeb48ab22c7e39193ab4, type: 2}
+  - label: enter001
+    state: clip_31
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@enter001.FBX
+    clip: {fileID: 7400000, guid: fad6f88d5aa89d04ab245e122740f52d, type: 2}
+    controllerClip: {fileID: 7400000, guid: fad6f88d5aa89d04ab245e122740f52d, type: 2}
+  - label: enter001_standby
+    state: clip_32
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@enter001_standby.FBX
+    clip: {fileID: 7400000, guid: 57a44d91ce7cd2142868cb7303a88af4, type: 2}
+    controllerClip: {fileID: 7400000, guid: 57a44d91ce7cd2142868cb7303a88af4, type: 2}
+  - label: fly_run
+    state: clip_33
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@fly_run.FBX
+    clip: {fileID: 7400000, guid: f56e21abd65e3a441b3f73db4a88ac45, type: 2}
+    controllerClip: {fileID: 7400000, guid: f56e21abd65e3a441b3f73db4a88ac45, type: 2}
+  - label: fly_stand
+    state: clip_34
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@fly_stand.FBX
+    clip: {fileID: 7400000, guid: a320280eae9ddc944a29904b5fac0eb3, type: 2}
+    controllerClip: {fileID: 7400000, guid: a320280eae9ddc944a29904b5fac0eb3, type: 2}
+  - label: hit001
+    state: clip_35
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@hit001.FBX
+    clip: {fileID: 7400000, guid: e0202012a27158a4fb2cf95aca71f906, type: 2}
+    controllerClip: {fileID: 7400000, guid: e0202012a27158a4fb2cf95aca71f906, type: 2}
+  - label: hit014
+    state: clip_36
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@hit014.FBX
+    clip: {fileID: 7400000, guid: fd7b4a5344bb6b649a97d3393363c009, type: 2}
+    controllerClip: {fileID: 7400000, guid: fd7b4a5344bb6b649a97d3393363c009, type: 2}
+  - label: idle
+    state: clip_37
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@idle.FBX
+    clip: {fileID: 7400000, guid: 59f9fe7abfd1ca34b880fc8b1c65ac34, type: 2}
+    controllerClip: {fileID: 7400000, guid: 59f9fe7abfd1ca34b880fc8b1c65ac34, type: 2}
+  - label: mount_run
+    state: clip_38
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@mount_run.FBX
+    clip: {fileID: 7400000, guid: d94a715c4fcdc9d4e8e70abc0fe72734, type: 2}
+    controllerClip: {fileID: 7400000, guid: d94a715c4fcdc9d4e8e70abc0fe72734, type: 2}
+  - label: mount_stand
+    state: clip_39
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@mount_stand.FBX
+    clip: {fileID: 7400000, guid: 27bab2c627bd3c54aa29f3275d1f1404, type: 2}
+    controllerClip: {fileID: 7400000, guid: 27bab2c627bd3c54aa29f3275d1f1404, type: 2}
+  - label: open
+    state: clip_40
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@open.FBX
+    clip: {fileID: 7400000, guid: ecca1dbc73e70e147b13540117165007, type: 2}
+    controllerClip: {fileID: 7400000, guid: ecca1dbc73e70e147b13540117165007, type: 2}
+  - label: run
+    state: clip_41
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@run.FBX
+    clip: {fileID: 7400000, guid: 9751d161ff7aa5d44b2ab967cc10810b, type: 2}
+    controllerClip: {fileID: 7400000, guid: 9751d161ff7aa5d44b2ab967cc10810b, type: 2}
+  - label: show
+    state: clip_42
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@show.FBX
+    clip: {fileID: 7400000, guid: d6214a15aaeaa2a4fbf3642feeb56c7e, type: 2}
+    controllerClip: {fileID: 7400000, guid: d6214a15aaeaa2a4fbf3642feeb56c7e, type: 2}
+  - label: skill001
+    state: clip_43
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@skill001.FBX
+    clip: {fileID: 7400000, guid: 0944aa14872d1ac49917e6b0ee00681d, type: 2}
+    controllerClip: {fileID: 7400000, guid: 0944aa14872d1ac49917e6b0ee00681d, type: 2}
+  - label: skill002
+    state: clip_44
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@skill002.FBX
+    clip: {fileID: 7400000, guid: db8a71bfc4f3ace4780db33cddb58b3f, type: 2}
+    controllerClip: {fileID: 7400000, guid: db8a71bfc4f3ace4780db33cddb58b3f, type: 2}
+  - label: skill003
+    state: clip_45
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@skill003.FBX
+    clip: {fileID: 7400000, guid: 406e02bd5be7162439948861bddc9c64, type: 2}
+    controllerClip: {fileID: 7400000, guid: 406e02bd5be7162439948861bddc9c64, type: 2}
+  - label: skill004
+    state: clip_46
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@skill004.FBX
+    clip: {fileID: 7400000, guid: 90424e5429311484a8ad712c958512ca, type: 2}
+    controllerClip: {fileID: 7400000, guid: 90424e5429311484a8ad712c958512ca, type: 2}
+  - label: stand
+    state: clip_47
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01@stand.FBX
+    clip: {fileID: 7400000, guid: de9e49223e2504745ae28607915b4479, type: 2}
+    controllerClip: {fileID: 7400000, guid: de9e49223e2504745ae28607915b4479, type: 2}
+  - label: skill002_path
+    state: clip_48
+    source: Assets/AL04/Original/AssetsRaw/Animation/player/fashi/FS_W_01/path/FS_W_01@skill002_path.FBX
+    clip: {fileID: 7400000, guid: 598be594c0984484699dea5d4260237e, type: 2}
+    controllerClip: {fileID: 7400000, guid: 598be594c0984484699dea5d4260237e, type: 2}
+  skills:
+  - originalSkillId: 1000001
+    actionId: 101
+    skillId: darklord:a:1000001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: e8f18b3f2c200134c98c0a611f0a15ff, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0.4
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 1d30a42bdbd8d2c459bcb45174e3bad2, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000002
+    actionId: 102
+    skillId: darklord:a:1000002
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 557d0bad59db3624ab34cae2c4fdbe1b, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0.2
+    castDuration: 0.4
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: be1337f0ac7df504abba78f1fec301cf, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000003
+    actionId: 103
+    skillId: darklord:a:1000003
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 67e7577c3f2347740a972f40e9dcf926, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 3
+    castEffects:
+    - {fileID: 1934533889270676155, guid: 40471af0c4d50a641beb555dd0f89069, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 73251d807fd29d041aa0042f927c575a, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000004
+    actionId: 104
+    skillId: darklord:a:1000004
+    attachment: 
+    audioKey: 
+    clip: {fileID: 0}
+    bindCast: 1
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 1.15
+    castEffects:
+    - {fileID: 2577206933476822516, guid: aefd928c543a8b14888e5316d8174193, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9f24bc4515de6064e845ecb99d1a5d4d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000011
+    actionId: 125
+    skillId: darklord:a:1000011
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: e8f18b3f2c200134c98c0a611f0a15ff, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 1d30a42bdbd8d2c459bcb45174e3bad2, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000012
+    actionId: 126
+    skillId: darklord:a:1000012
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 557d0bad59db3624ab34cae2c4fdbe1b, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: be1337f0ac7df504abba78f1fec301cf, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000013
+    actionId: 127
+    skillId: darklord:a:1000013
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 67e7577c3f2347740a972f40e9dcf926, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects:
+    - {fileID: 4858647987364463466, guid: 78fa2876057d043488759b1dbe3eee7c, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 73251d807fd29d041aa0042f927c575a, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000014
+    actionId: 128
+    skillId: darklord:a:1000014
+    attachment: 
+    audioKey: 
+    clip: {fileID: 0}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects:
+    - {fileID: 2577206933476822516, guid: aefd928c543a8b14888e5316d8174193, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9f24bc4515de6064e845ecb99d1a5d4d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000021
+    actionId: 125
+    skillId: darklord:a:1000021
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: e8f18b3f2c200134c98c0a611f0a15ff, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 1d30a42bdbd8d2c459bcb45174e3bad2, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000022
+    actionId: 126
+    skillId: darklord:a:1000022
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 557d0bad59db3624ab34cae2c4fdbe1b, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects: []
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: be1337f0ac7df504abba78f1fec301cf, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000023
+    actionId: 127
+    skillId: darklord:a:1000023
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 67e7577c3f2347740a972f40e9dcf926, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects:
+    - {fileID: 4858647987364463466, guid: 78fa2876057d043488759b1dbe3eee7c, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 73251d807fd29d041aa0042f927c575a, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1000024
+    actionId: 128
+    skillId: darklord:a:1000024
+    attachment: 
+    audioKey: 
+    clip: {fileID: 0}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 0
+    castEffects:
+    - {fileID: 2577206933476822516, guid: aefd928c543a8b14888e5316d8174193, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 9f24bc4515de6064e845ecb99d1a5d4d, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1001001
+    actionId: 121
+    skillId: darklord:a:1001001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 1410471ae5db922458b8768a56f6dce3, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 3
+    castEffects:
+    - {fileID: 6885089711013518294, guid: 726b84cfcc4934a40a175ec522917bde, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 59f076886e511af4f959367324384b50, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1002001
+    actionId: 122
+    skillId: darklord:a:1002001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 022c424caf58eb8468e767b92068166c, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2
+    castEffects:
+    - {fileID: 4978429339031574807, guid: d74a21e6ba22b004a89c95bce4f0aff5, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 216550933cdf74946a87fa8b4616ca9f, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1003001
+    actionId: 123
+    skillId: darklord:a:1003001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: 8fc0d8891c9ce9b438abbe617d92d60e, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 2.5
+    castEffects:
+    - {fileID: 4184667399526433828, guid: 9925b0f63a3ad7f4f93462a593483aeb, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: f78985f4014f52b49ba7e4de7064182e, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []
+  - originalSkillId: 1004001
+    actionId: 124
+    skillId: darklord:a:1004001
+    attachment: 
+    audioKey: 
+    clip: {fileID: 7400000, guid: fc5daf2fe785db745a4951142915fde5, type: 2}
+    bindCast: 0
+    castAtTarget: 0
+    resetCastRotation: 0
+    castDelay: 0
+    castDuration: 5
+    castEffects:
+    - {fileID: 2417293139336932507, guid: 0e282852c455f3247bb766fe35560763, type: 3}
+    hurtEffects:
+    - {fileID: 2592339828249379416, guid: 527bd6a08a5f1774d994a3af121256e2, type: 3}
+    audio: []
+    castAudio:
+    - {fileID: 8300000, guid: 320c45d849f64854e8b641cba2c0d37e, type: 3}
+    impactAudio:
+    - {fileID: 8300000, guid: 41c64067bf84582468528002da540b7f, type: 3}
+    voiceAudio: []

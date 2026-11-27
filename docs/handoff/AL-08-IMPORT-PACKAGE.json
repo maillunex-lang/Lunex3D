@@ -1,0 +1,475 @@
+{
+  "schema": "AL-08-IMPORT-PACKAGE/v1",
+  "generated": "2026-11-27T17:58:12",
+  "mode": "prepared_for_unity_owner_no_asset_copy_this_cycle",
+  "project": "C:\\LunexMMORPG",
+  "target_folders": {
+    "original": "Assets/AL08/Original",
+    "generated": "Assets/AL08/Generated",
+    "scenes": "Assets/AL08/Scenes",
+    "editor": "Assets/AL08/Editor"
+  },
+  "source_scene": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity",
+  "inputs": {
+    "manifest": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-IMPORT-MANIFEST.csv",
+    "recovery": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-RECOVERY.json",
+    "render_spec": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-RENDER-SPEC.md",
+    "spawn_plan": "C:\\LunexMMORPG\\docs\\handoff\\AL-08-SPAWN-PLAN.json",
+    "navigation": "C:\\LunexMMORPG\\docs\\handoff\\AL-08-NAVIGATION-SPEC.md",
+    "entity_runtime": "C:\\LunexMMORPG\\docs\\handoff\\AL-08-ENTITY-RUNTIME.json",
+    "entity_manifest": "C:\\LunexMMORPG\\docs\\handoff\\AL-08-ENTITY-ASSET-MANIFEST.csv",
+    "chapter1": "C:\\LunexMMORPG\\docs\\handoff\\AL-08-CHAPTER1-DATA.json"
+  },
+  "coast": {
+    "manifest_rows": 225,
+    "ready_files": 203,
+    "ready_bytes": 55486840,
+    "ready_bytes_mb": 52.92,
+    "objects": 467,
+    "unresolved": 12,
+    "exclude": {
+      "legacy_scripts": true,
+      "service_do_not_port": true,
+      "fabricate_missing_guids_as_original": false
+    }
+  },
+  "import_steps": [
+    {
+      "step": 1,
+      "action": "Copy Tools/AL-08-Prep/Editor/*.cs → Assets/AL08/Editor"
+    },
+    {
+      "step": 2,
+      "action": "Menu Lunex/AL08/Coast Import Dry-Run"
+    },
+    {
+      "step": 3,
+      "action": "Review report; execute import copy"
+    },
+    {
+      "step": 4,
+      "action": "Import entity prefabs from AL-08-ENTITY-ASSET-MANIFEST.csv into Assets/AL08/Original/Entities"
+    },
+    {
+      "step": 5,
+      "action": "Create SaltyHarbor_Chapter1 scene; restore TRS from recovery"
+    },
+    {
+      "step": 6,
+      "action": "Assign water/terrain proposed shaders; URP sky + probes"
+    },
+    {
+      "step": 7,
+      "action": "Bake NavMesh; place chapter1 spawns from AL-08-CHAPTER1-DATA.json"
+    },
+    {
+      "step": 8,
+      "action": "Calibrate minimap using AL-08-MINIMAP-CALIBRATION.md"
+    }
+  ],
+  "meta_policy": {
+    "preserve_guid_when": "copy_source_meta_preserve_guid and no GUID conflict",
+    "on_conflict": "skip / refuse overwrite",
+    "never": "invent meta GUID for missing originals"
+  },
+  "render": {
+    "fog": {
+      "mode": "Linear",
+      "start": 15,
+      "end": 141.7,
+      "color": [
+        0.31061321,
+        0.2983348,
+        0.6544118,
+        1
+      ]
+    },
+    "ambient": {
+      "sky": [
+        0.2785467,
+        0.44594932,
+        0.6764706,
+        1
+      ],
+      "equator": [
+        0.37251297,
+        0.47634226,
+        0.7794118,
+        1
+      ],
+      "ground": [
+        0.13170415,
+        0.19888732,
+        0.30882353,
+        1
+      ]
+    },
+    "sun": {
+      "intensity": 1.8,
+      "color": [
+        1,
+        0.911883,
+        0.6986376,
+        1
+      ]
+    },
+    "water_original_params_file": "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Shaders\\LunexCoastWaterURP.shader",
+    "sky_reflection": {
+      "original_guids_absent": [
+        "da976b1a4f7ebb949b0f71341e4f1821",
+        "0fcdbb9fc363c444691c5a8e4c9b05bf"
+      ],
+      "reconstruction": "URP procedural/HDRI skybox + ReflectionProbe bake; label AL08_RECONSTRUCTED"
+    }
+  },
+  "editor_sources": [
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Editor\\CoastImportModels.cs",
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Editor\\CoastImportRunner.cs",
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Editor\\CoastImportWindow.cs",
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Editor\\CoastSceneBuilder.cs"
+  ],
+  "shaders": [
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Shaders\\LunexCoastTerrainBlendURP.shader",
+    "C:\\LunexMMORPG\\Tools\\AL-08-Prep\\Shaders\\LunexCoastWaterURP.shader"
+  ],
+  "dry_run": {
+    "generated": "2026-11-27T17:57:50",
+    "dry_run": true,
+    "manifest": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-IMPORT-MANIFEST.csv",
+    "ready_count": 203,
+    "missing_count": 0,
+    "skip_count": 22,
+    "ready_bytes": 55486840,
+    "ready_bytes_mb": 52.92,
+    "sha_mismatch": 0,
+    "missing": [],
+    "skip_sample": [
+      {
+        "guid": "00000000000000000000000000000000",
+        "reason": "status_unity_builtin",
+        "adaptation": "use_unity_builtin"
+      },
+      {
+        "guid": "0000000000000000e000000000000000",
+        "reason": "status_unity_builtin",
+        "adaptation": "use_unity_builtin"
+      },
+      {
+        "guid": "0000000000000000f000000000000000",
+        "reason": "status_unity_builtin",
+        "adaptation": "use_unity_builtin"
+      },
+      {
+        "guid": "03b2ea19180ae894b9d4760e90a0b60e",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scripts\\Core\\Camera\\CameraHeight.cs"
+      },
+      {
+        "guid": "47b734d6cf544e946a6217f77fe9aa3d",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\IGSoft_Resources\\Scripts\\NcEffect\\NcUvAnimation.cs"
+      },
+      {
+        "guid": "5c97a4d3916479c4ca10b27d1c91aae6",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scripts\\Core\\Camera\\CameraFollow.cs"
+      },
+      {
+        "guid": "7a40b483b59b7554db84773ca1c80a43",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scripts\\Core\\Scene\\SceneDetailObject.cs"
+      },
+      {
+        "guid": "9001c3384134bb74590539550e634511",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scripts\\Common\\Utility\\DeemoRadialBlur.cs"
+      },
+      {
+        "guid": "e14ef26472c34e444949c552b239800f",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Effect\\Scripts\\RendererQueueEdit.cs"
+      },
+      {
+        "guid": "fea7b13af3077854db9d7d5ea70ad5f6",
+        "reason": "do_not_import_or_empty_dest",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4M\\Scripts\\T4MObjSC.cs"
+      },
+      {
+        "guid": "06499db5a8fde4a48b7d6fbc1567faab",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "0fcdbb9fc363c444691c5a8e4c9b05bf",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "185c19517ce8ae14ea467be74a887439",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "33247af21940b2f41be4998e1e6be7ca",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "408d849c8667f82488b6dbd570cff3ed",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "55dd192813d15404ea07a9449a0530b2",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "76aed485a033cf74eb4e7354e9ad71d2",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "926ed8c81b10b4945a191c3408ee9f1a",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "92a6d0b4d3d251e4baa800ff336dfa22",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "c8ec32a81b1c30145acc9c42b292b2bb",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "da976b1a4f7ebb949b0f71341e4f1821",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      },
+      {
+        "guid": "edc90ff4acbbedf4387a7943e75d3bc7",
+        "reason": "status_unresolved",
+        "adaptation": "recovery_per_COAST_RECOVERY_json"
+      }
+    ],
+    "ready_sample": [
+      {
+        "guid": "198c20107a66fe7458f043394ce4f1af",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Meshes\\cs_yw_haitan_dixing_g.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Meshes\\cs_yw_haitan_dixing_g.FBX",
+        "bytes": 53968,
+        "sha256": "03f776e5a1368545da7e5c99364167014dd15f286f29363d7e86b7f01f326e6f",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "4ac429debc0fd0742b5d9866ab010631",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Texture\\cs_haitan_dm03.png",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Texture\\cs_haitan_dm03.png",
+        "bytes": 155071,
+        "sha256": "5c4e901b5a08f85c36b01d4208b95b996fc33c13124dee2409534e30b034ccf2",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "5ffefaa50f2fd7a439d6126dfeb21643",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Material\\cs_haitan_dm03.mat",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Material\\cs_haitan_dm03.mat",
+        "bytes": 1517,
+        "sha256": "061012d91b325333048e61b449f4cd1e62a59c21ff6bfb9a332cbca0a4366b89",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "a8328787d4decc34f810d0d3aa3d71cd",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Material\\cs_yw_haitan_dixing_g_a.mat",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Material\\cs_yw_haitan_dixing_g_a.mat",
+        "bytes": 1532,
+        "sha256": "251539081a366e898d8f3ce82311262a37e73cc3b445bd51f2b260a892a78918",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "ac32ad5268efbf946a44573de170b9b3",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Meshes\\cs_haitan_yiji02_dm.obj",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Meshes\\cs_haitan_yiji02_dm.obj",
+        "bytes": 3878,
+        "sha256": "e89ee8fcfe62956ff3ce847660378473ab17afbd645268fbb9754c743e6a102b",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "d28033b5bb36091499667abf4b755634",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Texture\\cs_yw_haitan_dixing_g_a.png",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Texture\\cs_yw_haitan_dixing_g_a.png",
+        "bytes": 148636,
+        "sha256": "cd305f19e56e1612c0abe4302abb153a84a678e2e4f2e028175e7c71302e1e58",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "eab05c0c12db02145813dd45984d502d",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\T4MOBJ\\Terrains\\Meshes\\cs_yw_haitan_dixing_g_a.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\T4MOBJ\\Terrains\\Meshes\\cs_yw_haitan_dixing_g_a.FBX",
+        "bytes": 44352,
+        "sha256": "04a2dff5f0c718b70aa93ff048a97f9fac9cc5cc1ff47c8c74f31590d6bdb6fc",
+        "sha_match": true,
+        "import_order": 10,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "0d7b730d711723c45aec4339ea0fa181",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haibian_matou02.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haibian_matou02.FBX",
+        "bytes": 81280,
+        "sha256": "60455d11ff6a5a6827c22dd7d2719d9d092b8ffca219ebe4a58cb481143e0952",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "1f52293094bb44547b72968a6e5771a6",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\st\\cs_haitan_shitou01.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\st\\cs_haitan_shitou01.FBX",
+        "bytes": 38976,
+        "sha256": "655a7d4fa2425f1ae22fbd5b19a907a64c68e04118e5e6c1e5379e28f1798d63",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "2797be455ad36ac449c99fcd1daf1087",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_zhucheng_zawu03.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_zhucheng_zawu03.FBX",
+        "bytes": 53424,
+        "sha256": "cd9729e66536ec3b1f7d56a468f18272194cd7d2cffc01bd5fced7033c37d792",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "323a82da0fd8a8342964597620a916ec",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\st\\cs_haitan_shitou02.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\st\\cs_haitan_shitou02.FBX",
+        "bytes": 79200,
+        "sha256": "1ec4f85d02b9e73b3ddb9a79d06b967846fcd0da08344545d23886a3560b4b0d",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "37d7f57a77e09994594647c088c4d21a",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_shu05.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_shu05.FBX",
+        "bytes": 49552,
+        "sha256": "e156daef935b175b55d31ec33fcd6b253ace14d06104b80020e31bf88fe397b2",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "37e806ffb20b286428d418e098401486",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_yuwang.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_yuwang.FBX",
+        "bytes": 42992,
+        "sha256": "2b0f21f815a62d75d7e1223476ab5a5cba97920823daeb51eef7a8a8cc0f53f5",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "38662b125853c1c4780eca1637db8e87",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe08.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe08.FBX",
+        "bytes": 50992,
+        "sha256": "e24f50e704bab9a70385cd6ca77fef7546c38c6f7c1e92b278ad0b8b7453a5b3",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "3e04a4b8402957c42bafb811c378a49d",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_shu04.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_shu04.FBX",
+        "bytes": 50240,
+        "sha256": "3b63a20537b315707f6a966d27e40a71d94cce317782343e85d075d0041e78e1",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "3f2b70b0e583e6a4984518fcc2285a79",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_zhiwu01.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_zhiwu01.FBX",
+        "bytes": 25328,
+        "sha256": "fcd015d9c5c8290d99411d57501a2f3f360ab11e0d19486aa844ddba072ec7e8",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "4561f9910b6c07a40b8efeef784baf9a",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe03.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe03.FBX",
+        "bytes": 66080,
+        "sha256": "9ae63b31ca7f96a36c29598453cc380793a716cc40d27b48208837c2c7c740c7",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "4722c46fe0dbcad46bafcc5265074263",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe01.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_zawujihe01.FBX",
+        "bytes": 47568,
+        "sha256": "a66e66d527c113ead65ba790ae605ccb4dcbb38131cd8fc51dd7fa365d573237",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "4d1b14ed610875e419cef8ff7163477b",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_ditan01.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\thing\\cs_haitan_ditan01.FBX",
+        "bytes": 27904,
+        "sha256": "f600b39280ef7f0b09d6b70c0d0990922553a372a578a20654aff42f0958c438",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      },
+      {
+        "guid": "52c091c029e6baf4aa2617551336ec92",
+        "source": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_guanmu01.FBX",
+        "dest": "C:\\LunexMMORPG\\Assets\\AL08\\Coast\\Original\\AssetsRaw\\Scene\\fbx\\zb\\cs_haitan_guanmu01.FBX",
+        "bytes": 62672,
+        "sha256": "8624dace6ad77275967f091d0324f3e41b4b61d5772d7a0b53c04e1ead3b78dd",
+        "sha_match": true,
+        "import_order": 20,
+        "meta_policy": "copy_source_meta_preserve_guid"
+      }
+    ]
+  },
+  "entity_counts": {
+    "manifest_rows": 199,
+    "chapter1_monsters": 2,
+    "chapter1_npcs": 6,
+    "manifest_bytes": 64697082,
+    "manifest_bytes_mb": 61.7
+  },
+  "requires_unity": [
+    "Compile Editor scripts after copy into Assets/AL08/Editor",
+    "Compile proposed URP shaders after copy into Assets",
+    "AssetDatabase import of Original meshes/materials",
+    "NavMesh bake",
+    "Play Mode visual QA"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+    "schema_version":  1,
+    "type":  "specification_only_no_Unity_or_CSharp_executed",
+    "inherits":  "AL-06-COMBAT-TEST-VECTORS.json",
+    "baseline_vector_count":  55,
+    "vectors":  [
+                    {
+                        "source":  "t_AudioDesc.lua.txt:41-43",
+                        "setup":  {
+                                      "skill_ids":  [
+                                                        2001001,
+                                                        2002001,
+                                                        2003001
+                                                    ]
+                                  },
+                        "id":  "C5-ARCHER-CAST-EMPTY",
+                        "expect":  {
+                                       "path":  "empty in original descriptors",
+                                       "fallback":  "unverified"
+                                   }
+                    },
+                    {
+                        "source":  "t_AudioDesc.lua.txt:44",
+                        "setup":  {
+                                      "skill_id":  2004001
+                                  },
+                        "id":  "C5-ARCHER-CAST-4",
+                        "expect":  {
+                                       "audio_id":  601004,
+                                       "path":  "Sound/skill/SS_Skill_04"
+                                   }
+                    },
+                    {
+                        "source":  "t_AudioDesc.lua.txt:38-40; AL-03-AUDIO-MAP.csv",
+                        "setup":  {
+                                      "skill_ids":  [
+                                                        2000001,
+                                                        2000002,
+                                                        2000003,
+                                                        2000004
+                                                    ]
+                                  },
+                        "id":  "C5-ARCHER-BASIC",
+                        "expect":  {
+                                       "cast_ids":  [
+                                                        600001,
+                                                        600002,
+                                                        600003,
+                                                        600003
+                                                    ]
+                                   }
+                    },
+                    {
+                        "source":  "AL-06-OPEN-QUESTIONS.md",
+                        "setup":  {
+                                      "target":  null,
+                                      "event":  "EPTS_Debuff"
+                                  },
+                        "id":  "C5-POWER-STRIKE",
+                        "expect":  {
+                                       "demonstrated_route":  "triggerBuffer cannot spawn aura without target",
+                                       "alternate":  "not proven"
+                                   }
+                    },
+                    {
+                        "source":  "AL-06-OPEN-QUESTIONS.md",
+                        "setup":  {
+                                      "movement":  true,
+                                      "target_changed":  true
+                                  },
+                        "id":  "C5-COMBO-RESET",
+                        "expect":  {
+                                       "original_reset":  "unknown",
+                                       "do_not_assert_reset":  true
+                                   }
+                    },
+                    {
+                        "source":  "AL-06-OPEN-QUESTIONS.md",
+                        "setup":  {
+                                      "save_has_aura":  true
+                                  },
+                        "id":  "C5-AURA-RELOAD",
+                        "expect":  {
+                                       "restore_original":  "not proven"
+                                   }
+                    },
+                    {
+                        "source":  "AL-06-OPEN-QUESTIONS.md",
+                        "setup":  {
+                                      "events_same_tick":  true
+                                  },
+                        "id":  "C5-SIMULTANEOUS",
+                        "expect":  {
+                                       "original_order":  "not proven"
+                                   }
+                    }
+                ]
+}

@@ -1,0 +1,45 @@
+{
+  "status": "READY",
+  "apk": "C:\\LunexMMORPG\\Builds\\AL-06-C6-STABLE\\Lunex-AL-06-C6-STABLE.apk",
+  "size_bytes": 61560984,
+  "sha256": "B3716F959CB77231D00B24D0F06535223AB5710D4967ED1782B4B5B99096CF5F",
+  "build_log": "C:\\LunexMMORPG\\Builds\\AL-06-C6-STABLE\\build.log",
+  "exit_code": 0,
+  "editor": "6000.3.27f1",
+  "abi": [
+    "arm64-v8a"
+  ],
+  "elf_machine": 183,
+  "backend": "IL2CPP",
+  "il2cpp_metadata": "assets/bin/Data/Managed/Metadata/global-metadata.dat",
+  "native_libraries": [
+    "lib/arm64-v8a/lib_burst_generated.so",
+    "lib/arm64-v8a/libc++_shared.so",
+    "lib/arm64-v8a/libgame.so",
+    "lib/arm64-v8a/libil2cpp.so",
+    "lib/arm64-v8a/libmain.so",
+    "lib/arm64-v8a/libswappywrapper.so",
+    "lib/arm64-v8a/libunity.so"
+  ],
+  "orientation": "userLandscape (0xb)",
+  "signature": {
+    "verified": true,
+    "scheme_v2": true,
+    "certificate_sha256": "68D2D8E7EA76C53B010F5F9E8E9C58EFA83202625F1ED05A6E732288B52E9A50",
+    "evidence": "C:\\LunexMMORPG\\Builds\\AL-06-C6-STABLE\\signature.txt"
+  },
+  "upm": {
+    "com.unity.render-pipelines.universal": "17.3.0",
+    "com.unity.render-pipelines.core": "17.3.0",
+    "com.unity.shadergraph": "17.3.0",
+    "com.unity.render-pipelines.universal-config": "17.0.3"
+  },
+  "previous_apks": {
+    "Builds/AL-01/Lunex-AL-01.apk": "1A03A9234260D7386B02BCCCEB37E46F281CDA65A261FB78080080CC61208FAE",
+    "Builds/AL-04/Lunex-AL-04.apk": "E0C979879F91AAB4035E0FAD5846D1CA2C3B10C07E9144BC94902DAACC500EDE",
+    "Builds/AL-04-C4/Lunex-AL-04-C4.apk": "99267CCCB33CD6E62CC54290A8373DEE9044E72D923D7B9E770E2731567BCE68",
+    "Builds/AL-05/Lunex-AL-05.apk": "B21ACD62E502F95ACB94C31454C431F8A98A9644697540549483172EFF2C3BA6",
+    "Builds/AL-06-C5/Lunex-AL-06-C5.apk": "E1DB9F18260D4256F4480FCDE2B28B9EC00238910F80313D7CA9E1D6DAE1234B"
+  },
+  "physical_test": "NOT_RUN"
+}

@@ -1,0 +1,887 @@
+{
+  "schema": "AL-03-COAST-IMPORT-PLAN/v1",
+  "generated": "2026-11-27",
+  "mode": "static_plan_only_no_asset_copy",
+  "target": {
+    "project": "C:\\LunexMMORPG",
+    "pipeline": "URP",
+    "scene_name": "SaltyHarbor_Chapter1",
+    "source_scene": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity",
+    "map_id": 110200011
+  },
+  "graph": {
+    "root_guids": 98,
+    "graph_nodes": 225,
+    "resolved": 210,
+    "unresolved": 12,
+    "builtin": 3,
+    "max_depth": 2,
+    "edges_seen": 440,
+    "cycle_protection": "visited_expand set; depth assigned once (BFS)",
+    "note": "Natural graph depth for YAML deps tops near materials->textures/shaders; unlimited BFS used."
+  },
+  "object_count": 467,
+  "spawn": {
+    "map_id": 110200011,
+    "scene": "cs_yw_haitan01",
+    "player_birth": {
+      "map": 110200011,
+      "point": [
+        10,
+        56
+      ],
+      "dir": 4.32,
+      "source": "C:\\Source\\Darklord-Final\\Server-Windows\\data\\config\\PlayerinfoConfig.lua"
+    },
+    "monster_spawn_count": 103,
+    "npc_spawn_count": 338,
+    "named_spider_spawns": [
+      {
+        "id": 100101005,
+        "x": 85.51936,
+        "y": 77.6898,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 83.32491,
+        "y": 75.54788,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 84.26,
+        "y": 74.23,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 76.8318,
+        "y": 74.26981,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 81.04116,
+        "y": 76.85129,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 82.0818,
+        "y": 73.0798,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 88.30633,
+        "y": 77.31631,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 86.94872,
+        "y": 73.55946,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 84.99021,
+        "y": 72.01559,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      },
+      {
+        "id": 100101005,
+        "x": 79.81403,
+        "y": 74.09557,
+        "dir": 0.0,
+        "name": "遺跡蜘蛛",
+        "is_spider": true
+      }
+    ],
+    "monsters_near_birth_40u": [
+      {
+        "id": 100101001,
+        "x": 42.78302,
+        "y": 33.86,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.61149,
+        "y": 36.28944,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.61042,
+        "y": 34.01,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 48.99203,
+        "y": 36.38,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 43.54958,
+        "y": 31.9011,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 40.72,
+        "y": 31.98,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 43.85,
+        "y": 29.45,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.53726,
+        "y": 32.12054,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 45.89205,
+        "y": 27.9749,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 49.59974,
+        "y": 33.21716,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      }
+    ],
+    "chapter1_alignment": {
+      "gdd_requirement": "Pier spider group for chapter 1 Salty Harbor; do not change approved plot.",
+      "evidence": "MapPoint 110200011 packs + doc name 遺跡蜘蛛 (100101005). Early packs 100101001+ near birth need visual mesh verify (monster_001/013/014).",
+      "action": "Use birth (10,56) as Lunex spawn. Place spider encounter on pier path toward beacon using approved GDD chapter 1; MapPoint coords are Darklord reference only."
+    },
+    "sample_monsters": [
+      {
+        "id": 100101001,
+        "x": 42.78302,
+        "y": 33.86,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.61149,
+        "y": 36.28944,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.61042,
+        "y": 34.01,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 48.99203,
+        "y": 36.38,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 43.54958,
+        "y": 31.9011,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 40.72,
+        "y": 31.98,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 43.85,
+        "y": 29.45,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 46.53726,
+        "y": 32.12054,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 45.89205,
+        "y": 27.9749,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101001,
+        "x": 49.59974,
+        "y": 33.21716,
+        "dir": 0.0,
+        "name": "Взрослая морская черепаха",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 63.93185,
+        "y": 29.82301,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 65.37428,
+        "y": 28.36172,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 63.17757,
+        "y": 26.85074,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 66.50845,
+        "y": 23.78726,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 63.63132,
+        "y": 22.91235,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 67.15,
+        "y": 27.1,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 60.78233,
+        "y": 28.90361,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 61.88314,
+        "y": 25.25342,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 66.97144,
+        "y": 25.76796,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      },
+      {
+        "id": 100101002,
+        "x": 64.64913,
+        "y": 25.71351,
+        "dir": 0.0,
+        "name": "Прибрежная ящерица",
+        "is_spider": false
+      }
+    ],
+    "sample_npcs": [
+      {
+        "id": 201001001,
+        "x": 16.0,
+        "y": 44.0,
+        "dir": 3.46200741803326
+      },
+      {
+        "id": 201001002,
+        "x": 57.374,
+        "y": 46.74,
+        "dir": 3.61486886986217
+      },
+      {
+        "id": 201001003,
+        "x": 73.25,
+        "y": 37.1,
+        "dir": 3.50000007414433
+      },
+      {
+        "id": 201001004,
+        "x": 92.0,
+        "y": 13.0,
+        "dir": 3.96955505542554
+      },
+      {
+        "id": 201001005,
+        "x": 97.0,
+        "y": 35.0,
+        "dir": 3.6764882922161
+      },
+      {
+        "id": 201001006,
+        "x": 137.0,
+        "y": 33.0,
+        "dir": 4.99999972546889
+      },
+      {
+        "id": 201001007,
+        "x": 117.0,
+        "y": 47.0,
+        "dir": 3.13170566804287
+      },
+      {
+        "id": 201001008,
+        "x": 93.0,
+        "y": 64.0,
+        "dir": 0.0
+      },
+      {
+        "id": 201001009,
+        "x": 95.0,
+        "y": 79.0,
+        "dir": 3.39999997310851
+      },
+      {
+        "id": 201001010,
+        "x": 116.6918,
+        "y": 77.14275,
+        "dir": 3.82329078624897
+      },
+      {
+        "id": 201001011,
+        "x": 120.74,
+        "y": 103.71,
+        "dir": 4.70376992583276
+      },
+      {
+        "id": 201001012,
+        "x": 104.0,
+        "y": 121.0,
+        "dir": 3.11093008206306
+      },
+      {
+        "id": 201001013,
+        "x": 119.79,
+        "y": 157.17,
+        "dir": 3.44801250650489
+      },
+      {
+        "id": 201001014,
+        "x": 115.38,
+        "y": 184.61,
+        "dir": 5.30461688464211
+      },
+      {
+        "id": 201001015,
+        "x": 108.0,
+        "y": 196.0,
+        "dir": 3.19218419218581
+      }
+    ],
+    "sources": [
+      "C:\\Source\\Darklord-Final\\Server-Windows\\data\\config\\MapPoint.lua#[110200011]",
+      "C:\\Source\\Darklord-Final\\Server-Windows\\data\\config\\PlayerinfoConfig.lua",
+      "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Lua\\Doc\\t_doc_monster.lua.txt",
+      "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Lua\\Data\\t_model.lua.txt"
+    ]
+  },
+  "unresolved_investigations": [
+    {
+      "guid": "06499db5a8fde4a48b7d6fbc1567faab",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\mapPlugin\\HT1RsPlugin.prefab",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=9dfcc151204a1014ab13f4d671cb3a81 (Scene/mapPlugin/HT1RsPlugin.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "0fcdbb9fc363c444691c5a8e4c9b05bf",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_jzyd\\cs_hd_jzyd.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_rongyan01\\cs_yw_rongyan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_shamo02\\cs_yw_shamo02.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_xingkong\\cs_yw_xingkong.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_36\\FB_36.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_37\\FB_37.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_38\\FB_38.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_39\\FB_39.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\mh_scene_16\\mh_scene_16.unity",
+      "scene_context": "e: 1   m_DefaultReflectionResolution: 256   m_ReflectionBounces: 1   m_ReflectionIntensity: 1   m_CustomReflection: {fileID: 8900000, guid: 0fcdbb9fc363c444691c5a8e4c9b05bf, type: 3}   m_Sun: {fileID: 657849706}   m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1} --- !u!157 &3 Li",
+      "purpose": "RenderSettings.m_CustomReflection",
+      "visual_impact": "missing custom reflection cubemap",
+      "recovery": "bake URP reflection probes or leave null",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "185c19517ce8ae14ea467be74a887439",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water_1.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water_night.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_hd_ryzc_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_jingling_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_senlin_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_zhaoze_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\Water\\cs_yw_dm_bing_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\Water\\cs_yw_dm_kuafu_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\Water\\cs_yw_dm_shamo_water.mat",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=e733a796601e9814fb9edbabb3c2fa74 (AssetsRaw/Scene/material/cs_haitan_water.mat)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "33247af21940b2f41be4998e1e6be7ca",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\thing\\cs_zhucheng_sky.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_rongyan_sky01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_tiankonghe_sky.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_tiankonghe_sky01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_zhucheng_sky.prefab",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=d28ab190020f5974981e602232778c49 (AssetsRaw/Scene/scene_prefab/thing/cs_zhucheng_sky.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "408d849c8667f82488b6dbd570cff3ed",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity",
+      "scene_context": "ae54f45ccd27a4,         type: 2}       propertyPath: m_Materials.Array.data[0]       value:        objectReference: {fileID: 2100000, guid: 408d849c8667f82488b6dbd570cff3ed, type: 2}     m_RemovedComponents: []   m_ParentPrefab: {fileID: 100100000, guid: e2a0b551dfd7c424d9ae54f45",
+      "purpose": "PrefabInstance material override",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "47b734d6cf544e946a6217f77fe9aa3d",
+      "meta_found": true,
+      "meta_paths": "C:\\Source\\Darklord-Final\\Client\\Assets\\IGSoft_Resources\\Scripts\\NcEffect\\NcUvAnimation.cs.meta",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\thing\\cs_fb_nycx_xue.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\thing\\cs_yw_shamo_xuanwo.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\water\\cs_fb_boss_yanjiangpubu01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\water\\cs_yw_pubu01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\xingkong\\xx_yw_xingkong_cloud01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_senlin_yun01 1.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_senlin_yun01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\water\\cs_senlin_pubu01.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_rongyan01\\cs_yw_rongyan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_xinzhaoze\\cs_yw_xinzhaoze.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_07\\FB_07.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_11\\FB_11.unity",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=0c8e53c18c4441d4c916bddc02ec9491 (AssetsRaw/Scene/prefab/thing/cs_senlin_yun01.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "544943c602e5a9b4086feb806aab2a56",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\FS_W_wuqi_01\\Materials\\FS_W_wuqi_01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\FS_W_wuqi_01\\Materials\\FS_W_wuqi_01_pvp.mat",
+      "scene_context": "",
+      "purpose": "FS_W_wuqi_01.mat _SpecTex orphan",
+      "visual_impact": "missing specular map on mage starter weapon; MainTex still present",
+      "recovery": "clear _SpecTex to fileID:0 after visual compare; restore only if identical GUID archive found",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "55dd192813d15404ea07a9449a0530b2",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\thing\\cs_zhucheng_sky.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_zhucheng_sky.prefab",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=d28ab190020f5974981e602232778c49 (AssetsRaw/Scene/scene_prefab/thing/cs_zhucheng_sky.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "69751f9cdc208f9428dfa889d9f8e7c2",
+      "meta_found": true,
+      "meta_paths": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Shaders\\Normal-Diffuse.shader.meta",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_bingshan01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_chuan01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_dm01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_dm04.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_dm06.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_jianzhu01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_jianzhu02.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_shanshi01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_shanshi02.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_zawu01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_zawu02.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_boss_dm05.mat",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=785bcece212935346848e47ae6769680 (AssetsRaw/Scene/material/cs_senlin_zhibei03.mat)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "76aed485a033cf74eb4e7354e9ad71d2",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity",
+      "scene_context": "1   m_DynamicOccludee: 1   m_MotionVectors: 1   m_LightProbeUsage: 1   m_ReflectionProbeUsage: 1   m_Materials:   - {fileID: 2100000, guid: 76aed485a033cf74eb4e7354e9ad71d2, type: 2}   m_StaticBatchInfo:     firstSubMesh: 0     subMeshCount: 0   m_StaticBatchRoot: {fileID: 0}   m",
+      "purpose": "MeshRenderer.m_Materials[0] (scene mesh)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "926ed8c81b10b4945a191c3408ee9f1a",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\scene_prefab\\thing\\cs_zhucheng_sky.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\prefab\\thing\\cs_zhucheng_sky.prefab;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_bianjing\\cs_yw_bianjing01.unity",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=d28ab190020f5974981e602232778c49 (AssetsRaw/Scene/scene_prefab/thing/cs_zhucheng_sky.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "92a6d0b4d3d251e4baa800ff336dfa22",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water_1.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water_night.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_hd_ryzc_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_jingling_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_senlin_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_yw_shamo02_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_zhaoze_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_zhucheng_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_zhucheng_water_a.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\Water\\cs_yw_dm_bing_water.mat",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=e733a796601e9814fb9edbabb3c2fa74 (AssetsRaw/Scene/material/cs_haitan_water.mat)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "c8ec32a81b1c30145acc9c42b292b2bb",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_jzyd\\cs_hd_jzyd.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_rongyan01\\cs_yw_rongyan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_senlin01\\cs_yw_senlin01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_shamo02\\cs_yw_shamo02.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_xingkong\\cs_yw_xingkong.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_36\\FB_36.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_37\\FB_37.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_38\\FB_38.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_39\\FB_39.unity",
+      "scene_context": "efabInternal: {fileID: 0}   m_GameObject: {fileID: 1773709694}   m_Enabled: 1   m_EditorHideFlags: 0   m_Script: {fileID: 1074409957, guid: c8ec32a81b1c30145acc9c42b292b2bb, type: 3}   m_Name:    m_EditorClassIdentifier:  --- !u!4 &1773709697 Transform:   m_ObjectHideFlags: 1   m",
+      "purpose": "MonoBehaviour.m_Script (legacy component)",
+      "visual_impact": "missing legacy MonoBehaviour (Missing Script)",
+      "recovery": "strip component; replace with Lunex system — do not port Darklord script",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "da976b1a4f7ebb949b0f71341e4f1821",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_24\\FB_24.unity",
+      "scene_context": " m_AmbientMode: 1   m_SubtractiveShadowColor: {r: 0.56228375, g: 0.6190011, b: 0.7647059, a: 1}   m_SkyboxMaterial: {fileID: 2100000, guid: da976b1a4f7ebb949b0f71341e4f1821, type: 2}   m_HaloStrength: 0.5   m_FlareStrength: 1   m_FlareFadeSpeed: 3   m_HaloTexture: {fileID: 0}   m",
+      "purpose": "RenderSettings.m_SkyboxMaterial",
+      "visual_impact": "missing skybox material; default/empty sky",
+      "recovery": "assign new URP/HDRI skybox in Lunex scene; do NOT invent Darklord GUID as original",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "dcedba1ed17598d4687eb1eed29047a5",
+      "meta_found": true,
+      "meta_paths": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Shaders\\LD_water.shader.meta",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_binghu_water_1.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_haitan_water_night.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_hd_ryzc_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_jingling_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_rongyan_dm05.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_senlin_water.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\material\\cs_zhaoze_water.mat",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=e733a796601e9814fb9edbabb3c2fa74 (AssetsRaw/Scene/material/cs_haitan_water.mat)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "e0af72a8c3d908a4f968c63bc5d00b86",
+      "meta_found": true,
+      "meta_paths": "C:\\Source\\Darklord-Final\\Client\\Assets\\Resources\\Shaders\\LD_add_uv.shader.meta;C:\\Source\\Resources\\91_ValidationProject\\AdaptationProbe\\Assets\\LegacyAssets\\Resources\\Shaders\\LD_add_uv.shader.meta;C:\\Source\\Resources\\12_Shaders\\LegacyOfEternityAdapted\\LD_add_uv.shader.meta;C:\\Source\\Resources\\09_VFX\\03_ClassSkills\\LegacyOfEternity\\LegacyAssets\\Resources\\Shaders\\LD_add_uv.shader.meta;C:\\Source\\Resources\\09_VFX\\03_ClassSkills\\Darklord\\Resources\\Shaders\\LD_add_uv.shader.meta;C:\\Source\\Resources\\08_UI\\HUD\\Resources\\Shaders\\LD_add_uv.shader.meta",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\texture\\thing\\Materials\\FB_06_guang01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Scene\\texture\\thing\\Materials\\FB_18_fengsha.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\XN_FS_L_03_wuqi\\Materials\\XN_FS_L_03_wuqi 1.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\XN_FS_L_01_wuqi\\Materials\\XN_FS_L_01_wuqi 1.mat",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=c53d1e6131ce55e488316fbf40379d13 (AssetsRaw/Effect/Textures/wenli/Materials/Tex_0075.mat)",
+      "visual_impact": "pink/missing material on renderer",
+      "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+      "is_original_substitute": false
+    },
+    {
+      "guid": "edc90ff4acbbedf4387a7943e75d3bc7",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_chengzhudao\\cs_hd_chengzhudao.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_chengzhudao_1\\cs_hd_chengzhudao_1.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_gonghuihezuo\\cs_hd_gonghuihezuo.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_shenqiwar\\cs_hd_shenqiwar.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_bianjing\\cs_yw_bianjing01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_07\\FB_07.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_12\\FB_12.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_13\\FB_13.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_18\\FB_18.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_19\\FB_19.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\mh_scene_07\\mh_scene_07.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\mh_scene_08\\mh_scene_08.unity",
+      "scene_context": "",
+      "purpose": "child_dependency_unresolved; parent=57d4cabfb40364e4d83bb9d6e068c2ca (Resources/Scene/Camera/FBCamera.prefab)",
+      "visual_impact": "broken reference in dependency chain",
+      "recovery": "trace parent in COAST-CLOSURE; drop if only in missing chain",
+      "is_original_substitute": false
+    }
+  ],
+  "import_order": [
+    {
+      "step": 1,
+      "name": "terrain_and_ground",
+      "include_categories": [
+        "terrain",
+        "geometry"
+      ],
+      "notes": "Import terrain/ground meshes; replace T4M scripts with URP workflow; preserve TRS from OBJECTS csv"
+    },
+    {
+      "step": 2,
+      "name": "water",
+      "include_categories": [
+        "water"
+      ],
+      "notes": "Recreate water with URP-compatible shader; keep transforms"
+    },
+    {
+      "step": 3,
+      "name": "buildings_ruins_props",
+      "include_categories": [
+        "building_or_ruin",
+        "decoration",
+        "prefab"
+      ],
+      "notes": "Preserve local TRS; strip legacy MonoBehaviours"
+    },
+    {
+      "step": 4,
+      "name": "vegetation",
+      "include_categories": [
+        "vegetation"
+      ],
+      "notes": "Exact prefabs first; LOD later"
+    },
+    {
+      "step": 5,
+      "name": "navigation_collision",
+      "include_categories": [
+        "navigation",
+        "collision"
+      ],
+      "notes": "Bake NavMesh in Lunex using walksurface as authoring reference"
+    },
+    {
+      "step": 6,
+      "name": "lighting_sky_audio",
+      "include_categories": [
+        "lighting",
+        "skybox_or_reflection",
+        "audio"
+      ],
+      "notes": "Do not reuse missing skybox/reflection GUIDs; place ambient cs_haitan audio"
+    },
+    {
+      "step": 7,
+      "name": "chapter_entities",
+      "include_categories": [
+        "npc_or_monster",
+        "chapter_entity"
+      ],
+      "notes": "Birth (10,56); pier spiders per GDD chapter 1; MapPoint NPC coords optional reference only"
+    }
+  ],
+  "acceptance_criteria": [
+    "URP scene loads essential ground/water/buildings near birth without missing critical meshes",
+    "Player spawn equivalent of (10,56) facing ~4.32 rad",
+    "Spider encounter pack on pier path toward beacon (chapter 1)",
+    "No Darklord gameplay scripts required for visual load",
+    "Missing sky/reflection replaced with new URP assets and documented as non-original",
+    "Ambient coast audio audible",
+    "Original object TRS structure preserved from AL-03-COAST-OBJECTS.csv"
+  ],
+  "do_not_port": [
+    "Scripts/Core/Camera/CameraHeight.cs",
+    "Scripts/Core/Camera/CameraFollow.cs",
+    "Scripts/Core/Scene/SceneDetailObject.cs",
+    "Scripts/Common/Utility/DeemoRadialBlur.cs",
+    "Resources/Effect/Scripts/RendererQueueEdit.cs",
+    "T4M/Scripts/T4MObjSC.cs",
+    "IGSoft_Resources/Scripts/NcEffect/NcUvAnimation.cs"
+  ],
+  "required_asset_count": 200,
+  "normalization": {
+    "normalized_rows": 245,
+    "cursor_map_rows": 245,
+    "visual_key_rows": 4056,
+    "mismatch_counts": {
+      "numeric_vs_namespaced": 245,
+      "hurt_effect_in_projectile_field": 245,
+      "family_mismatch": 65
+    },
+    "mismatch_reasons": {
+      "numeric_vs_namespaced": "Cursor map skill_id is numeric original; FINAL/ChatGPT use darklord:a:<id>. Join original_skill_id+action_id matches director finding.",
+      "hurt_effect_in_projectile_field": "Cursor projectile_key contains hurt VFX path; not proven projectile.",
+      "family_mismatch": "family_id differs between Cursor map and SKILLS-FINAL."
+    },
+    "id_match_status_counts": {
+      "reconciled_numeric_to_namespaced": 245
+    },
+    "note": "Canonical skill_id from AL-03-SKILLS-FINAL.csv. Source AL-03-SKILL-ASSET-MAP.csv untouched. Base rows = 245 Cursor map.",
+    "family_mismatch_samples": [
+      {
+        "skill_id": "darklord:a:1001001",
+        "notes": "linked_via_action_clip; duration=3; hit_time=0; family_cursor=1:1001 family_FINAL=1:active:1001001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1001"
+      },
+      {
+        "skill_id": "darklord:a:1001001",
+        "notes": "linked_via_action_clip; duration=3; hit_time=0; family_cursor=1:1001 family_FINAL=1:active:1001001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1001"
+      },
+      {
+        "skill_id": "darklord:a:1001001",
+        "notes": "prefab_found_not_proof_of_urp_compat; family_cursor=1:1001 family_FINAL=1:active:1001001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1001"
+      },
+      {
+        "skill_id": "darklord:a:1001001",
+        "notes": "family_cursor=1:1001 family_FINAL=1:active:1001001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1001"
+      },
+      {
+        "skill_id": "darklord:a:1002001",
+        "notes": "linked_via_action_clip; duration=2; hit_time=0; family_cursor=1:1002 family_FINAL=1:active:1002001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1002"
+      },
+      {
+        "skill_id": "darklord:a:1002001",
+        "notes": "linked_via_action_clip; duration=2; hit_time=0; family_cursor=1:1002 family_FINAL=1:active:1002001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1002"
+      },
+      {
+        "skill_id": "darklord:a:1002001",
+        "notes": "prefab_found_not_proof_of_urp_compat; family_cursor=1:1002 family_FINAL=1:active:1002001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1002"
+      },
+      {
+        "skill_id": "darklord:a:1002001",
+        "notes": "family_cursor=1:1002 family_FINAL=1:active:1002001; cursor_projectile_key_looks_like_hurt_vfx_not_proven_projectile",
+        "family_id": "1:1002"
+      }
+    ]
+  },
+  "audio_counts": {
+    "rows": 242,
+    "existing_files": 172,
+    "roles": {
+      "cast_or_weapon_swing": 64,
+      "hit_impact_sound": 64,
+      "hit_vfx_not_projectile": 64,
+      "hero_voice": 48,
+      "environment": 2
+    },
+    "confirmed_static": 236
+  },
+  "unresolved_summary": {
+    "count": 17,
+    "meta_found": 4,
+    "meta_missing": 13,
+    "spectex": {
+      "guid": "544943c602e5a9b4086feb806aab2a56",
+      "meta_found": false,
+      "meta_paths": "",
+      "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\FS_W_wuqi_01\\Materials\\FS_W_wuqi_01.mat;C:\\Source\\Darklord-Final\\Client\\Assets\\AssetsRaw\\Animation\\player\\fashi\\FS_W_wuqi\\FS_W_wuqi_01\\Materials\\FS_W_wuqi_01_pvp.mat",
+      "scene_context": "",
+      "purpose": "FS_W_wuqi_01.mat _SpecTex orphan",
+      "visual_impact": "missing specular map on mage starter weapon; MainTex still present",
+      "recovery": "clear _SpecTex to fileID:0 after visual compare; restore only if identical GUID archive found",
+      "is_original_substitute": false
+    },
+    "five_root": [
+      {
+        "guid": "0fcdbb9fc363c444691c5a8e4c9b05bf",
+        "meta_found": false,
+        "meta_paths": "",
+        "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_jzyd\\cs_hd_jzyd.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_rongyan01\\cs_yw_rongyan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_shamo02\\cs_yw_shamo02.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_xingkong\\cs_yw_xingkong.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_36\\FB_36.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_37\\FB_37.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_38\\FB_38.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_39\\FB_39.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\mh_scene_16\\mh_scene_16.unity",
+        "scene_context": "e: 1   m_DefaultReflectionResolution: 256   m_ReflectionBounces: 1   m_ReflectionIntensity: 1   m_CustomReflection: {fileID: 8900000, guid: 0fcdbb9fc363c444691c5a8e4c9b05bf, type: 3}   m_Sun: {fileID: 657849706}   m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1} --- !u!157 &3 Li",
+        "purpose": "RenderSettings.m_CustomReflection",
+        "visual_impact": "missing custom reflection cubemap",
+        "recovery": "bake URP reflection probes or leave null",
+        "is_original_substitute": false
+      },
+      {
+        "guid": "408d849c8667f82488b6dbd570cff3ed",
+        "meta_found": false,
+        "meta_paths": "",
+        "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity",
+        "scene_context": "ae54f45ccd27a4,         type: 2}       propertyPath: m_Materials.Array.data[0]       value:        objectReference: {fileID: 2100000, guid: 408d849c8667f82488b6dbd570cff3ed, type: 2}     m_RemovedComponents: []   m_ParentPrefab: {fileID: 100100000, guid: e2a0b551dfd7c424d9ae54f45",
+        "purpose": "PrefabInstance material override",
+        "visual_impact": "pink/missing material on renderer",
+        "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+        "is_original_substitute": false
+      },
+      {
+        "guid": "76aed485a033cf74eb4e7354e9ad71d2",
+        "meta_found": false,
+        "meta_paths": "",
+        "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity",
+        "scene_context": "1   m_DynamicOccludee: 1   m_MotionVectors: 1   m_LightProbeUsage: 1   m_ReflectionProbeUsage: 1   m_Materials:   - {fileID: 2100000, guid: 76aed485a033cf74eb4e7354e9ad71d2, type: 2}   m_StaticBatchInfo:     firstSubMesh: 0     subMeshCount: 0   m_StaticBatchRoot: {fileID: 0}   m",
+        "purpose": "MeshRenderer.m_Materials[0] (scene mesh)",
+        "visual_impact": "pink/missing material on renderer",
+        "recovery": "identify parent mesh via PrefabInstance; assign URP analogue after visual ID",
+        "is_original_substitute": false
+      },
+      {
+        "guid": "c8ec32a81b1c30145acc9c42b292b2bb",
+        "meta_found": false,
+        "meta_paths": "",
+        "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_hd_jzyd\\cs_hd_jzyd.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_rongyan01\\cs_yw_rongyan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_senlin01\\cs_yw_senlin01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_shamo02\\cs_yw_shamo02.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_xingkong\\cs_yw_xingkong.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_36\\FB_36.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_37\\FB_37.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_38\\FB_38.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_39\\FB_39.unity",
+        "scene_context": "efabInternal: {fileID: 0}   m_GameObject: {fileID: 1773709694}   m_Enabled: 1   m_EditorHideFlags: 0   m_Script: {fileID: 1074409957, guid: c8ec32a81b1c30145acc9c42b292b2bb, type: 3}   m_Name:    m_EditorClassIdentifier:  --- !u!4 &1773709697 Transform:   m_ObjectHideFlags: 1   m",
+        "purpose": "MonoBehaviour.m_Script (legacy component)",
+        "visual_impact": "missing legacy MonoBehaviour (Missing Script)",
+        "recovery": "strip component; replace with Lunex system — do not port Darklord script",
+        "is_original_substitute": false
+      },
+      {
+        "guid": "da976b1a4f7ebb949b0f71341e4f1821",
+        "meta_found": false,
+        "meta_paths": "",
+        "reference_hits": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_08\\FB_08.unity;C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\FB_24\\FB_24.unity",
+        "scene_context": " m_AmbientMode: 1   m_SubtractiveShadowColor: {r: 0.56228375, g: 0.6190011, b: 0.7647059, a: 1}   m_SkyboxMaterial: {fileID: 2100000, guid: da976b1a4f7ebb949b0f71341e4f1821, type: 2}   m_HaloStrength: 0.5   m_FlareStrength: 1   m_FlareFadeSpeed: 3   m_HaloTexture: {fileID: 0}   m",
+        "purpose": "RenderSettings.m_SkyboxMaterial",
+        "visual_impact": "missing skybox material; default/empty sky",
+        "recovery": "assign new URP/HDRI skybox in Lunex scene; do NOT invent Darklord GUID as original",
+        "is_original_substitute": false
+      }
+    ]
+  }
+}

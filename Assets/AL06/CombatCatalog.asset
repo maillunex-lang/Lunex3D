@@ -1,0 +1,6010 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba17a95e562abaf46895475ffa845f8e, type: 3}
+  m_Name: CombatCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Lunex.AL06.CombatCatalog
+  rules:
+    skills:
+    - key: darklord:a:1000001
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 1:basic_attack
+      kind: basic
+      id: 1000001
+      classId: 1
+      phase: 1
+      rank: 1
+      actionId: 101
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10017
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 550
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 40
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000002
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 1:basic_attack
+      kind: basic
+      id: 1000002
+      classId: 1
+      phase: 2
+      rank: 1
+      actionId: 102
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10018
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 400
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000003
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 1:basic_attack
+      kind: basic
+      id: 1000003
+      classId: 1
+      phase: 3
+      rank: 1
+      actionId: 103
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 800
+      groupId: 0
+      groupCooldown: 0
+      stiff: 800
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10019
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 700
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 4
+        percent: 92
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:1000004
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 1:basic_attack
+      kind: basic
+      id: 1000004
+      classId: 1
+      phase: 4
+      rank: 1
+      actionId: 104
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 1600
+      groupId: 0
+      groupCooldown: 0
+      stiff: 1600
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 55
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:1000011
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 1:basic_attack
+      kind: level
+      id: 1000011
+      classId: 1
+      phase: 1
+      rank: 2
+      actionId: 125
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10117
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 550
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 40
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000012
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 1:basic_attack
+      kind: level
+      id: 1000012
+      classId: 1
+      phase: 2
+      rank: 2
+      actionId: 126
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10118
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 400
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000013
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 1:basic_attack
+      kind: level
+      id: 1000013
+      classId: 1
+      phase: 3
+      rank: 2
+      actionId: 127
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 800
+      groupId: 0
+      groupCooldown: 0
+      stiff: 800
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10119
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 700
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 4
+        percent: 92
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:1000014
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 1:basic_attack
+      kind: level
+      id: 1000014
+      classId: 1
+      phase: 4
+      rank: 2
+      actionId: 128
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 1600
+      groupId: 0
+      groupCooldown: 0
+      stiff: 1600
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 55
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:1000021
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 1:basic_attack
+      kind: level
+      id: 1000021
+      classId: 1
+      phase: 1
+      rank: 3
+      actionId: 125
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10217
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 550
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 48
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000022
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 1:basic_attack
+      kind: level
+      id: 1000022
+      classId: 1
+      phase: 2
+      rank: 3
+      actionId: 126
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 400
+      groupId: 0
+      groupCooldown: 0
+      stiff: 400
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10218
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 400
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 2
+        percent: 54
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:1000023
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 1:basic_attack
+      kind: level
+      id: 1000023
+      classId: 1
+      phase: 3
+      rank: 3
+      actionId: 127
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 800
+      groupId: 0
+      groupCooldown: 0
+      stiff: 800
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10219
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 700
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 4
+        percent: 110
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 10021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:1000024
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 1:basic_attack
+      kind: level
+      id: 1000024
+      classId: 1
+      phase: 4
+      rank: 3
+      actionId: 128
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 1600
+      groupId: 0
+      groupCooldown: 0
+      stiff: 1600
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 10020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 10
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 55
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:1001001
+      name: "\u041B\u0435\u0434\u044F\u043D\u043E\u0435 \u043A\u043E\u043F\u044C\u0451"
+      family: 1:active:1001001
+      kind: active
+      id: 1001001
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 121
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 6000
+      groupId: 101
+      groupCooldown: 0
+      stiff: 1000
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 11001
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 8
+        minimum: 0
+        angle: 3
+        percent: 162
+        flat: 40
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+      - id: 11000
+        slot: 2
+        type: 1
+        shape: 2
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:1002001
+      name: "\u041B\u0435\u0434\u044F\u043D\u043E\u0439 \u0440\u0430\u0437\u043B\u043E\u043C"
+      family: 1:active:1002001
+      kind: active
+      id: 1002001
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 122
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 10000
+      groupId: 102
+      groupCooldown: 0
+      stiff: 800
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 6
+      clientRange: 6
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 12001
+        slot: 1
+        type: 1
+        shape: 2
+        limit: 10
+        delay: 600
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 360
+        percent: 140
+        flat: 34
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 13000
+        slot: 2
+        type: 3
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 1
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 6,350
+      - id: 12000
+        slot: 3
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:1003001
+      name: "\u041A\u043E\u043B\u044C\u0446\u043E \u043C\u043E\u043B\u043D\u0438\u0439"
+      family: 1:active:1003001
+      kind: active
+      id: 1003001
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 123
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 9000
+      groupId: 103
+      groupCooldown: 0
+      stiff: 1500
+      prep: 0
+      interval: 270
+      channel: 810
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 1
+      requireTarget: 0
+      effects:
+      - id: 15001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 300
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 0
+        percent: 63
+        flat: 14
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,250,250
+    - key: darklord:a:1004001
+      name: "\u0422\u0430\u043D\u0435\u0446 \u0438\u043D\u0435\u044F"
+      family: 1:active:1004001
+      kind: active
+      id: 1004001
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 124
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 20000
+      groupId: 104
+      groupCooldown: 0
+      stiff: 1800
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 14001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 450
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 40.4
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 16001
+        slot: 2
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 800
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 40.4
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 18001
+        slot: 3
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 1400
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 0
+        percent: 188.3
+        flat: 27
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:2000001
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 2:basic_attack
+      kind: basic
+      id: 2000001
+      classId: 2
+      phase: 1
+      rank: 1
+      actionId: 201
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40001
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 53
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000002
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 2:basic_attack
+      kind: basic
+      id: 2000002
+      classId: 2
+      phase: 2
+      rank: 1
+      actionId: 202
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40002
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000003
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 2:basic_attack
+      kind: basic
+      id: 2000003
+      classId: 2
+      phase: 3
+      rank: 1
+      actionId: 203
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40003
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 88
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000004
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 2:basic_attack
+      kind: basic
+      id: 2000004
+      classId: 2
+      phase: 4
+      rank: 1
+      actionId: 204
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:2000011
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 2:basic_attack
+      kind: level
+      id: 2000011
+      classId: 2
+      phase: 1
+      rank: 2
+      actionId: 221
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40011
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 53
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000012
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 2:basic_attack
+      kind: level
+      id: 2000012
+      classId: 2
+      phase: 2
+      rank: 2
+      actionId: 222
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40012
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000013
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 2:basic_attack
+      kind: level
+      id: 2000013
+      classId: 2
+      phase: 3
+      rank: 2
+      actionId: 223
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40013
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 88
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000014
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 2:basic_attack
+      kind: level
+      id: 2000014
+      classId: 2
+      phase: 4
+      rank: 2
+      actionId: 224
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:2000021
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 2:basic_attack
+      kind: level
+      id: 2000021
+      classId: 2
+      phase: 1
+      rank: 3
+      actionId: 221
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40021
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 63.6
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000022
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 2:basic_attack
+      kind: level
+      id: 2000022
+      classId: 2
+      phase: 2
+      rank: 3
+      actionId: 222
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40022
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 54
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000023
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 2:basic_attack
+      kind: level
+      id: 2000023
+      classId: 2
+      phase: 3
+      rank: 3
+      actionId: 223
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40023
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 105.6
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2000024
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 2:basic_attack
+      kind: level
+      id: 2000024
+      classId: 2
+      phase: 4
+      rank: 3
+      actionId: 224
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 7
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:2001001
+      name: "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+      family: 2:active:2001001
+      kind: active
+      id: 2001001
+      classId: 2
+      phase: 0
+      rank: 1
+      actionId: 211
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 6000
+      groupId: 401
+      groupCooldown: 0
+      stiff: 900
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 9
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 41001
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 154
+        flat: 40
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 31000
+        slot: 2
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:2002001
+      name: "\u041C\u043E\u043B\u043D\u0438\u0435\u043D\u043E\u0441\u043D\u044B\u0439
+        \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+      family: 2:active:2002001
+      kind: active
+      id: 2002001
+      classId: 2
+      phase: 0
+      rank: 1
+      actionId: 212
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 10000
+      groupId: 402
+      groupCooldown: 0
+      stiff: 900
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 5
+      clientRange: 6
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 42001
+        slot: 1
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 400
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 166
+        flat: 35
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32000
+        slot: 2
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+      - id: 33000
+        slot: 3
+        type: 3
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 1
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 6,350
+    - key: darklord:a:2003001
+      name: "\u0412\u0440\u0430\u0449\u0430\u044E\u0449\u0438\u0439\u0441\u044F \u0432\u044B\u0441\u0442\u0440\u0435\u043B"
+      family: 2:active:2003001
+      kind: active
+      id: 2003001
+      classId: 2
+      phase: 0
+      rank: 1
+      actionId: 213
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 9000
+      groupId: 403
+      groupCooldown: 0
+      stiff: 1000
+      prep: 0
+      interval: 200
+      channel: 800
+      costType: 2
+      range: 3
+      clientRange: 8
+      cost: 0
+      cdAtStart: 1
+      requireTarget: 0
+      effects:
+      - id: 43001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 200
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 0
+        percent: 41
+        flat: 13
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:2004001
+      name: "\u0428\u043A\u0432\u0430\u043B \u0441\u0442\u0440\u0435\u043B"
+      family: 2:active:2004001
+      kind: active
+      id: 2004001
+      classId: 2
+      phase: 0
+      rank: 1
+      actionId: 214
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 20000
+      groupId: 404
+      groupCooldown: 0
+      stiff: 1700
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 8
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 44001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 100
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 43.5
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 45001
+        slot: 2
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 730
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 43.5
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 46001
+        slot: 3
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 1440
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 203
+        flat: 28
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:3000001
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 3:basic_attack
+      kind: basic
+      id: 3000001
+      classId: 3
+      phase: 1
+      rank: 1
+      actionId: 307
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30017
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 50
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 30
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000002
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 3:basic_attack
+      kind: basic
+      id: 3000002
+      classId: 3
+      phase: 2
+      rank: 1
+      actionId: 314
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30018
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 200
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 35
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000003
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 3:basic_attack
+      kind: basic
+      id: 3000003
+      classId: 3
+      phase: 3
+      rank: 1
+      actionId: 315
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 700
+      groupId: 0
+      groupCooldown: 0
+      stiff: 700
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30019
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 360
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 108
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:3000004
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 3:basic_attack
+      kind: basic
+      id: 3000004
+      classId: 3
+      phase: 4
+      rank: 1
+      actionId: 344
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:3000011
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 3:basic_attack
+      kind: level
+      id: 3000011
+      classId: 3
+      phase: 1
+      rank: 2
+      actionId: 3071
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30117
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 50
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 30
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000012
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 3:basic_attack
+      kind: level
+      id: 3000012
+      classId: 3
+      phase: 2
+      rank: 2
+      actionId: 3141
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30118
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 200
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 35
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000013
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 3:basic_attack
+      kind: level
+      id: 3000013
+      classId: 3
+      phase: 3
+      rank: 2
+      actionId: 3151
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 700
+      groupId: 0
+      groupCooldown: 0
+      stiff: 700
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30119
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 360
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 108
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:3000014
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 3:basic_attack
+      kind: level
+      id: 3000014
+      classId: 3
+      phase: 4
+      rank: 2
+      actionId: 3441
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:3000021
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 3:basic_attack
+      kind: level
+      id: 3000021
+      classId: 3
+      phase: 1
+      rank: 3
+      actionId: 3071
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30217
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 50
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 36
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30022
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 50
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000022
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 3:basic_attack
+      kind: level
+      id: 3000022
+      classId: 3
+      phase: 2
+      rank: 3
+      actionId: 3141
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30218
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 200
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 42
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30023
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,100,101
+    - key: darklord:a:3000023
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 3:basic_attack
+      kind: level
+      id: 3000023
+      classId: 3
+      phase: 3
+      rank: 3
+      actionId: 3151
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 700
+      groupId: 0
+      groupCooldown: 0
+      stiff: 700
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30219
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 360
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 130
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 30021
+        slot: 2
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 360
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 135
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,800,801
+    - key: darklord:a:3000024
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 3:basic_attack
+      kind: level
+      id: 3000024
+      classId: 3
+      phase: 4
+      rank: 3
+      actionId: 3441
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:3001001
+      name: "\u041F\u043B\u0430\u043C\u0435\u043D\u043D\u044B\u0439 \u0440\u0430\u0437\u0440\u0435\u0437"
+      family: 3:active:3001001
+      kind: active
+      id: 3001001
+      classId: 3
+      phase: 0
+      rank: 1
+      actionId: 301
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 6000
+      groupId: 301
+      groupCooldown: 0
+      stiff: 900
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 31001
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 145
+        flat: 34
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+      - id: 31000
+        slot: 2
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:3002001
+      name: "\u0421\u0442\u0440\u0435\u043C\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+        \u0432\u044B\u043F\u0430\u0434"
+      family: 3:active:3002001
+      kind: active
+      id: 3002001
+      classId: 3
+      phase: 0
+      rank: 1
+      actionId: 302
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 10000
+      groupId: 302
+      groupCooldown: 0
+      stiff: 1200
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 6
+      clientRange: 6
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 32001
+        slot: 1
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 360
+        percent: 194
+        flat: 46
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32000
+        slot: 2
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+      - id: 33000
+        slot: 3
+        type: 3
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 1
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 6,350
+    - key: darklord:a:3005001
+      name: "\u0412\u0438\u0445\u0440\u044C \u0441\u043E\u043B\u043D\u0435\u0447\u043D\u043E\u0433\u043E
+        \u043A\u043B\u0438\u043D\u043A\u0430"
+      family: 3:active:3005001
+      kind: active
+      id: 3005001
+      classId: 3
+      phase: 0
+      rank: 1
+      actionId: 305
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 9000
+      groupId: 304
+      groupCooldown: 0
+      stiff: 1400
+      prep: 0
+      interval: 250
+      channel: 1000
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 1
+      requireTarget: 0
+      effects:
+      - id: 35001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 200
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 0
+        percent: 46
+        flat: 11
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,250,250
+    - key: darklord:a:3006001
+      name: "\u041E\u0433\u043D\u0435\u043D\u043D\u0430\u044F \u0442\u044E\u0440\u044C\u043C\u0430
+        \u043C\u0435\u0447\u0435\u0439"
+      family: 3:active:3006001
+      kind: active
+      id: 3006001
+      classId: 3
+      phase: 0
+      rank: 1
+      actionId: 308
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 20000
+      groupId: 303
+      groupCooldown: 0
+      stiff: 2100
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 34001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 46.8
+        flat: 20
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 36001
+        slot: 2
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 726
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 46.8
+        flat: 20
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 38001
+        slot: 3
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 1770
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 218.4
+        flat: 33
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:4000001
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 4:basic_attack
+      kind: basic
+      id: 4000001
+      classId: 4
+      phase: 1
+      rank: 1
+      actionId: 401
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40001
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 53
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000002
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 4:basic_attack
+      kind: basic
+      id: 4000002
+      classId: 4
+      phase: 2
+      rank: 1
+      actionId: 402
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40002
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 3
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000003
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 4:basic_attack
+      kind: basic
+      id: 4000003
+      classId: 4
+      phase: 3
+      rank: 1
+      actionId: 403
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40003
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 3
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 88
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000004
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 4:basic_attack
+      kind: basic
+      id: 4000004
+      classId: 4
+      phase: 4
+      rank: 1
+      actionId: 404
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:4000011
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 4:basic_attack
+      kind: level
+      id: 4000011
+      classId: 4
+      phase: 1
+      rank: 2
+      actionId: 421
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40011
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 53
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000012
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 4:basic_attack
+      kind: level
+      id: 4000012
+      classId: 4
+      phase: 2
+      rank: 2
+      actionId: 422
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40012
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 45
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000013
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 4:basic_attack
+      kind: level
+      id: 4000013
+      classId: 4
+      phase: 3
+      rank: 2
+      actionId: 423
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40013
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 88
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000014
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 4:basic_attack
+      kind: level
+      id: 4000014
+      classId: 4
+      phase: 4
+      rank: 2
+      actionId: 424
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:4000021
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 1"
+      family: 4:basic_attack
+      kind: level
+      id: 4000021
+      classId: 4
+      phase: 1
+      rank: 3
+      actionId: 421
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 300
+      groupId: 0
+      groupCooldown: 0
+      stiff: 300
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40021
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 63.6
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000022
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 2"
+      family: 4:basic_attack
+      kind: level
+      id: 4000022
+      classId: 4
+      phase: 2
+      rank: 3
+      actionId: 422
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 250
+      groupId: 0
+      groupCooldown: 0
+      stiff: 250
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40022
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 5
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 120
+        percent: 54
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000023
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 3"
+      family: 4:basic_attack
+      kind: level
+      id: 4000023
+      classId: 4
+      phase: 3
+      rank: 3
+      actionId: 423
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 750
+      groupId: 0
+      groupCooldown: 0
+      stiff: 750
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 4
+      clientRange: 4
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 40023
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 5
+        delay: 330
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 2
+        percent: 105.6
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4000024
+      name: "\u041E\u0431\u044B\u0447\u043D\u0430\u044F \u0430\u0442\u0430\u043A\u0430,
+        \u0443\u0434\u0430\u0440 4"
+      family: 4:basic_attack
+      kind: level
+      id: 4000024
+      classId: 4
+      phase: 4
+      rank: 3
+      actionId: 424
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 500
+      groupId: 0
+      groupCooldown: 0
+      stiff: 500
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 30020
+        slot: 1
+        type: 1
+        shape: 3
+        limit: 4
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 6
+        minimum: 0
+        angle: 135
+        percent: 60
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32999
+        slot: 2
+        type: 3
+        shape: 0
+        limit: 0
+        delay: 0
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 0
+        mode: 
+        parameters: 
+    - key: darklord:a:4001001
+      name: "\u041F\u0440\u0438\u0437\u0440\u0430\u0447\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+      family: 4:active:4001001
+      kind: active
+      id: 4001001
+      classId: 4
+      phase: 0
+      rank: 1
+      actionId: 411
+      targetCode: 5
+      noTargetCode: 2
+      faction: 4
+      cooldown: 6000
+      groupId: 401
+      groupCooldown: 0
+      stiff: 900
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 41001
+        slot: 1
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 300
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 154
+        flat: 40
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 31000
+        slot: 2
+        type: 1
+        shape: 4
+        limit: 10
+        delay: 627
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 4
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+    - key: darklord:a:4002001
+      name: "\u041C\u043E\u043B\u043D\u0438\u0435\u043D\u043E\u0441\u043D\u044B\u0439
+        \u0443\u0434\u0430\u0440"
+      family: 4:active:4002001
+      kind: active
+      id: 4002001
+      classId: 4
+      phase: 0
+      rank: 1
+      actionId: 412
+      targetCode: 5
+      noTargetCode: 1
+      faction: 4
+      cooldown: 10000
+      groupId: 402
+      groupCooldown: 0
+      stiff: 900
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 5
+      clientRange: 5
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 42001
+        slot: 1
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 400
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 166
+        flat: 35
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 32000
+        slot: 2
+        type: 1
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 3
+        minimum: 0
+        angle: 360
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 100,1000,1000
+      - id: 33000
+        slot: 3
+        type: 3
+        shape: 2
+        limit: 4
+        delay: 600
+        operation: 1
+        repeat: 0
+        repeatTime: 0
+        distance: 0
+        minimum: 0
+        angle: 0
+        percent: 0
+        flat: 0
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: nodamage
+        parameters: 6,350
+    - key: darklord:a:4003001
+      name: "\u0423\u0434\u0430\u0440 \u043B\u0435\u0442\u044F\u0449\u0438\u043C
+        \u0434\u0438\u0441\u043A\u043E\u043C"
+      family: 4:active:4003001
+      kind: active
+      id: 4003001
+      classId: 4
+      phase: 0
+      rank: 1
+      actionId: 413
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 9000
+      groupId: 403
+      groupCooldown: 0
+      stiff: 1000
+      prep: 0
+      interval: 200
+      channel: 800
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 1
+      requireTarget: 0
+      effects:
+      - id: 43001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 200
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 4
+        minimum: 0
+        angle: 0
+        percent: 41
+        flat: 13
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+    - key: darklord:a:4004001
+      name: "\u0422\u044B\u0441\u044F\u0447\u0430 \u043A\u043B\u0438\u043D\u043A\u043E\u0432"
+      family: 4:active:4004001
+      kind: active
+      id: 4004001
+      classId: 4
+      phase: 0
+      rank: 1
+      actionId: 414
+      targetCode: 4
+      noTargetCode: 4
+      faction: 4
+      cooldown: 20000
+      groupId: 404
+      groupCooldown: 0
+      stiff: 1700
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 2
+      range: 3
+      clientRange: 3
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 1
+      effects:
+      - id: 44001
+        slot: 1
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 100
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 43.5
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 45001
+        slot: 2
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 730
+        operation: 0
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 43.5
+        flat: 18
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 
+      - id: 46001
+        slot: 3
+        type: 1
+        shape: 5
+        limit: 10
+        delay: 1440
+        operation: 4
+        repeat: 0
+        repeatTime: 0
+        distance: 5
+        minimum: 0
+        angle: 0
+        percent: 203
+        flat: 28
+        hit: 0
+        crit: 0
+        resolved: 1
+        mode: prodamage
+        parameters: 100,1000,1000
+    - key: darklord:p:1024260001
+      name: "\u041C\u043E\u0449\u043D\u044B\u0439 \u0443\u0434\u0430\u0440"
+      family: passive:1024260001
+      kind: class_passive
+      id: 1024260001
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 0
+      targetCode: 0
+      noTargetCode: 0
+      faction: 0
+      cooldown: 0
+      groupId: 0
+      groupCooldown: 0
+      stiff: 0
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 0
+      clientRange: 0
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 0
+      effects: []
+    - key: darklord:p:1024260002
+      name: "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u043D\u044B\u0439 \u0443\u0440\u043E\u043D"
+      family: passive:1024260002
+      kind: class_passive
+      id: 1024260002
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 0
+      targetCode: 0
+      noTargetCode: 0
+      faction: 0
+      cooldown: 0
+      groupId: 0
+      groupCooldown: 0
+      stiff: 0
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 0
+      clientRange: 0
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 0
+      effects: []
+    - key: darklord:p:1024260003
+      name: "\u0417\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u0449\u0438\u0442"
+      family: passive:1024260003
+      kind: class_passive
+      id: 1024260003
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 0
+      targetCode: 0
+      noTargetCode: 0
+      faction: 0
+      cooldown: 90000
+      groupId: 0
+      groupCooldown: 0
+      stiff: 0
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 0
+      clientRange: 0
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 0
+      effects: []
+    - key: darklord:p:1024260004
+      name: "\u0414\u043E\u043F\u043E\u043B\u043D\u0438\u0442\u0435\u043B\u044C\u043D\u044B\u0439
+        \u0443\u0440\u043E\u043D"
+      family: passive:1024260004
+      kind: class_passive
+      id: 1024260004
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 0
+      targetCode: 0
+      noTargetCode: 0
+      faction: 0
+      cooldown: 0
+      groupId: 0
+      groupCooldown: 0
+      stiff: 0
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 0
+      clientRange: 0
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 0
+      effects: []
+    - key: darklord:p:1024260005
+      name: "\u0421\u0432\u0435\u0442\u043E\u0432\u043E\u0439 \u043E\u0440\u0435\u043E\u043B"
+      family: passive:1024260005
+      kind: class_passive
+      id: 1024260005
+      classId: 1
+      phase: 0
+      rank: 1
+      actionId: 0
+      targetCode: 0
+      noTargetCode: 0
+      faction: 0
+      cooldown: 0
+      groupId: 0
+      groupCooldown: 0
+      stiff: 0
+      prep: 0
+      interval: 0
+      channel: 0
+      costType: 0
+      range: 0
+      clientRange: 0
+      cost: 0
+      cdAtStart: 0
+      requireTarget: 0
+      effects: []
+    transitions:
+    - previous: 1000001
+      requested: 1000001
+      result: 1000002
+      window: 500
+    - previous: 1000002
+      requested: 1000001
+      result: 1000003
+      window: 500
+    - previous: 1000003
+      requested: 1000001
+      result: 1000001
+      window: 1000
+    - previous: 1000011
+      requested: 1000011
+      result: 1000012
+      window: 500
+    - previous: 1000012
+      requested: 1000011
+      result: 1000013
+      window: 500
+    - previous: 1000013
+      requested: 1000011
+      result: 1000011
+      window: 1000
+    - previous: 1000021
+      requested: 1000021
+      result: 1000022
+      window: 500
+    - previous: 1000022
+      requested: 1000021
+      result: 1000023
+      window: 500
+    - previous: 1000023
+      requested: 1000021
+      result: 1000021
+      window: 1000
+    - previous: 2000001
+      requested: 2000001
+      result: 2000002
+      window: 330
+    - previous: 2000002
+      requested: 2000001
+      result: 2000003
+      window: 410
+    - previous: 2000003
+      requested: 2000001
+      result: 2000001
+      window: 670
+    - previous: 2000011
+      requested: 2000011
+      result: 2000012
+      window: 330
+    - previous: 2000012
+      requested: 2000011
+      result: 2000013
+      window: 410
+    - previous: 2000013
+      requested: 2000011
+      result: 2000011
+      window: 670
+    - previous: 2000021
+      requested: 2000021
+      result: 2000022
+      window: 330
+    - previous: 2000022
+      requested: 2000021
+      result: 2000023
+      window: 410
+    - previous: 2000023
+      requested: 2000021
+      result: 2000021
+      window: 670
+    - previous: 3000001
+      requested: 3000001
+      result: 3000002
+      window: 300
+    - previous: 3000002
+      requested: 3000001
+      result: 3000003
+      window: 350
+    - previous: 3000003
+      requested: 3000001
+      result: 3000001
+      window: 900
+    - previous: 3000004
+      requested: 3000001
+      result: 3000002
+      window: 400
+    - previous: 3000011
+      requested: 3000011
+      result: 3000012
+      window: 300
+    - previous: 3000012
+      requested: 3000011
+      result: 3000013
+      window: 350
+    - previous: 3000013
+      requested: 3000011
+      result: 3000011
+      window: 900
+    - previous: 3000014
+      requested: 3000011
+      result: 3000012
+      window: 400
+    - previous: 3000021
+      requested: 3000021
+      result: 3000022
+      window: 300
+    - previous: 3000022
+      requested: 3000021
+      result: 3000023
+      window: 350
+    - previous: 3000023
+      requested: 3000021
+      result: 3000021
+      window: 900
+    - previous: 3000024
+      requested: 3000021
+      result: 3000022
+      window: 400
+    - previous: 4000001
+      requested: 4000001
+      result: 4000002
+      window: 300
+    - previous: 4000002
+      requested: 4000001
+      result: 4000003
+      window: 350
+    - previous: 4000003
+      requested: 4000001
+      result: 4000001
+      window: 900
+    - previous: 4000004
+      requested: 4000001
+      result: 4000002
+      window: 400
+    - previous: 4000011
+      requested: 4000011
+      result: 4000012
+      window: 300
+    - previous: 4000012
+      requested: 4000011
+      result: 4000013
+      window: 350
+    - previous: 4000013
+      requested: 4000011
+      result: 4000011
+      window: 900
+    - previous: 4000014
+      requested: 4000011
+      result: 4000012
+      window: 400
+    - previous: 4000021
+      requested: 4000021
+      result: 4000022
+      window: 300
+    - previous: 4000022
+      requested: 4000021
+      result: 4000023
+      window: 350
+    - previous: 4000023
+      requested: 4000021
+      result: 4000021
+      window: 900
+    - previous: 4000024
+      requested: 4000021
+      result: 4000022
+      window: 400
+    variants:
+    - requested: 3000001
+      result: 3000004
+    - requested: 4000001
+      result: 4000004
+    levels:
+    - level: 1
+      pve: 50
+      pvp: 50
+    - level: 2
+      pve: 50
+      pvp: 50
+    - level: 3
+      pve: 50
+      pvp: 50
+    - level: 4
+      pve: 50
+      pvp: 50
+    - level: 5
+      pve: 50
+      pvp: 50
+    - level: 6
+      pve: 50
+      pvp: 50
+    - level: 7
+      pve: 50
+      pvp: 50
+    - level: 8
+      pve: 50
+      pvp: 50
+    - level: 9
+      pve: 50
+      pvp: 50
+    - level: 10
+      pve: 50
+      pvp: 50
+    - level: 11
+      pve: 50
+      pvp: 50
+    - level: 12
+      pve: 50
+      pvp: 50
+    - level: 13
+      pve: 50
+      pvp: 50
+    - level: 14
+      pve: 50
+      pvp: 50
+    - level: 15
+      pve: 50
+      pvp: 50
+    - level: 16
+      pve: 50
+      pvp: 50
+    - level: 17
+      pve: 50
+      pvp: 50
+    - level: 18
+      pve: 50
+      pvp: 50
+    - level: 19
+      pve: 50
+      pvp: 50
+    - level: 20
+      pve: 50
+      pvp: 50
+    - level: 21
+      pve: 50
+      pvp: 50
+    - level: 22
+      pve: 50
+      pvp: 50
+    - level: 23
+      pve: 50
+      pvp: 50
+    - level: 24
+      pve: 50
+      pvp: 50
+    - level: 25
+      pve: 50
+      pvp: 50
+    - level: 26
+      pve: 50
+      pvp: 50
+    - level: 27
+      pve: 50
+      pvp: 50
+    - level: 28
+      pve: 50
+      pvp: 50
+    - level: 29
+      pve: 50
+      pvp: 50
+    - level: 30
+      pve: 50
+      pvp: 50
+    - level: 31
+      pve: 50
+      pvp: 50
+    - level: 32
+      pve: 50
+      pvp: 50
+    - level: 33
+      pve: 50
+      pvp: 50
+    - level: 34
+      pve: 50
+      pvp: 50
+    - level: 35
+      pve: 50
+      pvp: 50
+    - level: 36
+      pve: 50
+      pvp: 50
+    - level: 37
+      pve: 50
+      pvp: 50
+    - level: 38
+      pve: 50
+      pvp: 50
+    - level: 39
+      pve: 50
+      pvp: 50
+    - level: 40
+      pve: 50
+      pvp: 50
+    - level: 41
+      pve: 50
+      pvp: 50
+    - level: 42
+      pve: 50
+      pvp: 50
+    - level: 43
+      pve: 50
+      pvp: 50
+    - level: 44
+      pve: 50
+      pvp: 50
+    - level: 45
+      pve: 50
+      pvp: 50
+    - level: 46
+      pve: 50
+      pvp: 50
+    - level: 47
+      pve: 50
+      pvp: 50
+    - level: 48
+      pve: 50
+      pvp: 50
+    - level: 49
+      pve: 50
+      pvp: 50
+    - level: 50
+      pve: 50
+      pvp: 50
+    - level: 51
+      pve: 50
+      pvp: 50
+    - level: 52
+      pve: 50
+      pvp: 50
+    - level: 53
+      pve: 50
+      pvp: 50
+    - level: 54
+      pve: 50
+      pvp: 50
+    - level: 55
+      pve: 50
+      pvp: 50
+    - level: 56
+      pve: 50
+      pvp: 50
+    - level: 57
+      pve: 50
+      pvp: 50
+    - level: 58
+      pve: 50
+      pvp: 50
+    - level: 59
+      pve: 50
+      pvp: 50
+    - level: 60
+      pve: 50
+      pvp: 50
+    - level: 61
+      pve: 50
+      pvp: 50
+    - level: 62
+      pve: 50
+      pvp: 50
+    - level: 63
+      pve: 50
+      pvp: 50
+    - level: 64
+      pve: 50
+      pvp: 50
+    - level: 65
+      pve: 50
+      pvp: 50
+    - level: 66
+      pve: 50
+      pvp: 50
+    - level: 67
+      pve: 50
+      pvp: 50
+    - level: 68
+      pve: 50
+      pvp: 50
+    - level: 69
+      pve: 50
+      pvp: 50
+    - level: 70
+      pve: 50
+      pvp: 50
+    - level: 71
+      pve: 50
+      pvp: 50
+    - level: 72
+      pve: 50
+      pvp: 50
+    - level: 73
+      pve: 50
+      pvp: 50
+    - level: 74
+      pve: 50
+      pvp: 50
+    - level: 75
+      pve: 50
+      pvp: 50
+    - level: 76
+      pve: 50
+      pvp: 50
+    - level: 77
+      pve: 50
+      pvp: 50
+    - level: 78
+      pve: 50
+      pvp: 50
+    - level: 79
+      pve: 50
+      pvp: 50
+    - level: 80
+      pve: 50
+      pvp: 50
+    - level: 81
+      pve: 50
+      pvp: 50
+    - level: 82
+      pve: 50
+      pvp: 50
+    - level: 83
+      pve: 50
+      pvp: 50
+    - level: 84
+      pve: 50
+      pvp: 50
+    - level: 85
+      pve: 50
+      pvp: 50
+    - level: 86
+      pve: 50
+      pvp: 50
+    - level: 87
+      pve: 50
+      pvp: 50
+    - level: 88
+      pve: 50
+      pvp: 50
+    - level: 89
+      pve: 50
+      pvp: 50
+    - level: 90
+      pve: 50
+      pvp: 50
+    - level: 91
+      pve: 50
+      pvp: 50
+    - level: 92
+      pve: 50
+      pvp: 50
+    - level: 93
+      pve: 50
+      pvp: 50
+    - level: 94
+      pve: 50
+      pvp: 50
+    - level: 95
+      pve: 50
+      pvp: 50
+    - level: 96
+      pve: 50
+      pvp: 50
+    - level: 97
+      pve: 50
+      pvp: 50
+    - level: 98
+      pve: 50
+      pvp: 50
+    - level: 99
+      pve: 50
+      pvp: 50
+    - level: 100
+      pve: 50
+      pvp: 50
+    - level: 101
+      pve: 50
+      pvp: 50
+    - level: 102
+      pve: 50
+      pvp: 50
+    - level: 103
+      pve: 50
+      pvp: 50
+    - level: 104
+      pve: 50
+      pvp: 50
+    - level: 105
+      pve: 50
+      pvp: 50
+    - level: 106
+      pve: 50
+      pvp: 50
+    - level: 107
+      pve: 50
+      pvp: 50
+    - level: 108
+      pve: 50
+      pvp: 50
+    - level: 109
+      pve: 50
+      pvp: 50
+    - level: 110
+      pve: 50
+      pvp: 50
+    - level: 111
+      pve: 50
+      pvp: 50
+    - level: 112
+      pve: 50
+      pvp: 50
+    - level: 113
+      pve: 50
+      pvp: 50
+    - level: 114
+      pve: 50
+      pvp: 50
+    - level: 115
+      pve: 50
+      pvp: 50
+    - level: 116
+      pve: 50
+      pvp: 50
+    - level: 117
+      pve: 50
+      pvp: 50
+    - level: 118
+      pve: 50
+      pvp: 50
+    - level: 119
+      pve: 50
+      pvp: 50
+    - level: 120
+      pve: 50
+      pvp: 50
+    - level: 121
+      pve: 50
+      pvp: 50
+    - level: 122
+      pve: 50
+      pvp: 50
+    - level: 123
+      pve: 50
+      pvp: 50
+    - level: 124
+      pve: 50
+      pvp: 50
+    - level: 125
+      pve: 50
+      pvp: 50
+    - level: 126
+      pve: 50
+      pvp: 50
+    - level: 127
+      pve: 50
+      pvp: 50
+    - level: 128
+      pve: 50
+      pvp: 50
+    - level: 129
+      pve: 50
+      pvp: 50
+    - level: 130
+      pve: 50
+      pvp: 50
+    - level: 131
+      pve: 50
+      pvp: 50
+    - level: 132
+      pve: 50
+      pvp: 50
+    - level: 133
+      pve: 50
+      pvp: 50
+    - level: 134
+      pve: 50
+      pvp: 50
+    - level: 135
+      pve: 50
+      pvp: 50
+    - level: 136
+      pve: 50
+      pvp: 50
+    - level: 137
+      pve: 50
+      pvp: 50
+    - level: 138
+      pve: 50
+      pvp: 50
+    - level: 139
+      pve: 50
+      pvp: 50
+    - level: 140
+      pve: 50
+      pvp: 50
+    - level: 141
+      pve: 50
+      pvp: 50
+    - level: 142
+      pve: 50
+      pvp: 50
+    - level: 143
+      pve: 50
+      pvp: 50
+    - level: 144
+      pve: 50
+      pvp: 50
+    - level: 145
+      pve: 50
+      pvp: 50
+    - level: 146
+      pve: 50
+      pvp: 50
+    - level: 147
+      pve: 50
+      pvp: 50
+    - level: 148
+      pve: 50
+      pvp: 50
+    - level: 149
+      pve: 50
+      pvp: 50
+    - level: 150
+      pve: 50
+      pvp: 50
+    - level: 151
+      pve: 50
+      pvp: 50
+    - level: 152
+      pve: 50
+      pvp: 50
+    - level: 153
+      pve: 50
+      pvp: 50
+    - level: 154
+      pve: 50
+      pvp: 50
+    - level: 155
+      pve: 50
+      pvp: 50
+    - level: 156
+      pve: 50
+      pvp: 50
+    - level: 157
+      pve: 50
+      pvp: 50
+    - level: 158
+      pve: 50
+      pvp: 50
+    - level: 159
+      pve: 50
+      pvp: 50
+    - level: 160
+      pve: 50
+      pvp: 50
+    - level: 161
+      pve: 50
+      pvp: 50
+    - level: 162
+      pve: 50
+      pvp: 50
+    - level: 163
+      pve: 50
+      pvp: 50
+    - level: 164
+      pve: 50
+      pvp: 50
+    - level: 165
+      pve: 50
+      pvp: 50
+    - level: 166
+      pve: 50
+      pvp: 50
+    - level: 167
+      pve: 50
+      pvp: 50
+    - level: 168
+      pve: 50
+      pvp: 50
+    - level: 169
+      pve: 50
+      pvp: 50
+    - level: 170
+      pve: 50
+      pvp: 50
+    - level: 171
+      pve: 50
+      pvp: 50
+    - level: 172
+      pve: 50
+      pvp: 50
+    - level: 173
+      pve: 50
+      pvp: 50
+    - level: 174
+      pve: 50
+      pvp: 50
+    - level: 175
+      pve: 50
+      pvp: 50
+    - level: 176
+      pve: 50
+      pvp: 50
+    - level: 177
+      pve: 50
+      pvp: 50
+    - level: 178
+      pve: 50
+      pvp: 50
+    - level: 179
+      pve: 50
+      pvp: 50
+    - level: 180
+      pve: 50
+      pvp: 50
+    - level: 181
+      pve: 50
+      pvp: 50
+    - level: 182
+      pve: 50
+      pvp: 50
+    - level: 183
+      pve: 50
+      pvp: 50
+    - level: 184
+      pve: 50
+      pvp: 50
+    - level: 185
+      pve: 50
+      pvp: 50
+    - level: 186
+      pve: 50
+      pvp: 50
+    - level: 187
+      pve: 50
+      pvp: 50
+    - level: 188
+      pve: 50
+      pvp: 50
+    - level: 189
+      pve: 50
+      pvp: 50
+    - level: 190
+      pve: 50
+      pvp: 50
+    - level: 191
+      pve: 50
+      pvp: 50
+    - level: 192
+      pve: 50
+      pvp: 50
+    - level: 193
+      pve: 50
+      pvp: 50
+    - level: 194
+      pve: 50
+      pvp: 50
+    - level: 195
+      pve: 50
+      pvp: 50
+    - level: 196
+      pve: 50
+      pvp: 50
+    - level: 197
+      pve: 50
+      pvp: 50
+    - level: 198
+      pve: 50
+      pvp: 50
+    - level: 199
+      pve: 50
+      pvp: 50
+    - level: 200
+      pve: 50
+      pvp: 50
+    - level: 201
+      pve: 50
+      pvp: 50
+    - level: 202
+      pve: 50
+      pvp: 50
+    - level: 203
+      pve: 50
+      pvp: 50
+    - level: 204
+      pve: 50
+      pvp: 50
+    - level: 205
+      pve: 50
+      pvp: 50
+    - level: 206
+      pve: 50
+      pvp: 50
+    - level: 207
+      pve: 50
+      pvp: 50
+    - level: 208
+      pve: 50
+      pvp: 50
+    - level: 209
+      pve: 50
+      pvp: 50
+    - level: 210
+      pve: 50
+      pvp: 50
+    - level: 211
+      pve: 50
+      pvp: 50
+    - level: 212
+      pve: 50
+      pvp: 50
+    - level: 213
+      pve: 50
+      pvp: 50
+    - level: 214
+      pve: 50
+      pvp: 50
+    - level: 215
+      pve: 50
+      pvp: 50
+    - level: 216
+      pve: 50
+      pvp: 50
+    - level: 217
+      pve: 50
+      pvp: 50
+    - level: 218
+      pve: 50
+      pvp: 50
+    - level: 219
+      pve: 50
+      pvp: 50
+    - level: 220
+      pve: 50
+      pvp: 50
+    - level: 221
+      pve: 50
+      pvp: 50
+    - level: 222
+      pve: 50
+      pvp: 50
+    - level: 223
+      pve: 50
+      pvp: 50
+    - level: 224
+      pve: 50
+      pvp: 50
+    - level: 225
+      pve: 50
+      pvp: 50
+    - level: 226
+      pve: 50
+      pvp: 50
+    - level: 227
+      pve: 50
+      pvp: 50
+    - level: 228
+      pve: 50
+      pvp: 50
+    - level: 229
+      pve: 50
+      pvp: 50
+    - level: 230
+      pve: 50
+      pvp: 50
+    - level: 231
+      pve: 50
+      pvp: 50
+    - level: 232
+      pve: 50
+      pvp: 50
+    - level: 233
+      pve: 50
+      pvp: 50
+    - level: 234
+      pve: 50
+      pvp: 50
+    - level: 235
+      pve: 50
+      pvp: 50
+    - level: 236
+      pve: 50
+      pvp: 50
+    - level: 237
+      pve: 50
+      pvp: 50
+    - level: 238
+      pve: 50
+      pvp: 50
+    - level: 239
+      pve: 50
+      pvp: 50
+    - level: 240
+      pve: 50
+      pvp: 50
+    - level: 241
+      pve: 50
+      pvp: 50
+    - level: 242
+      pve: 50
+      pvp: 50
+    - level: 243
+      pve: 50
+      pvp: 50
+    - level: 244
+      pve: 50
+      pvp: 50
+    - level: 245
+      pve: 50
+      pvp: 50
+    - level: 246
+      pve: 50
+      pvp: 50
+    - level: 247
+      pve: 50
+      pvp: 50
+    - level: 248
+      pve: 50
+      pvp: 50
+    - level: 249
+      pve: 50
+      pvp: 50
+    - level: 250
+      pve: 50
+      pvp: 50
+    - level: 251
+      pve: 50
+      pvp: 50
+    - level: 252
+      pve: 50
+      pvp: 50
+    - level: 253
+      pve: 50
+      pvp: 50
+    - level: 254
+      pve: 50
+      pvp: 50
+    - level: 255
+      pve: 50
+      pvp: 50
+    - level: 256
+      pve: 50
+      pvp: 50
+    - level: 257
+      pve: 50
+      pvp: 50
+    - level: 258
+      pve: 50
+      pvp: 50
+    - level: 259
+      pve: 50
+      pvp: 50
+    - level: 260
+      pve: 50
+      pvp: 50
+    - level: 261
+      pve: 50
+      pvp: 50
+    - level: 262
+      pve: 50
+      pvp: 50
+    - level: 263
+      pve: 50
+      pvp: 50
+    - level: 264
+      pve: 50
+      pvp: 50
+    - level: 265
+      pve: 50
+      pvp: 50
+    - level: 266
+      pve: 50
+      pvp: 50
+    - level: 267
+      pve: 50
+      pvp: 50
+    - level: 268
+      pve: 50
+      pvp: 50
+    - level: 269
+      pve: 50
+      pvp: 50
+    - level: 270
+      pve: 50
+      pvp: 50
+    - level: 271
+      pve: 50
+      pvp: 50
+    - level: 272
+      pve: 50
+      pvp: 50
+    - level: 273
+      pve: 50
+      pvp: 50
+    - level: 274
+      pve: 50
+      pvp: 50
+    - level: 275
+      pve: 50
+      pvp: 50
+    - level: 276
+      pve: 50
+      pvp: 50
+    - level: 277
+      pve: 50
+      pvp: 50
+    - level: 278
+      pve: 50
+      pvp: 50
+    - level: 279
+      pve: 50
+      pvp: 50
+    - level: 280
+      pve: 50
+      pvp: 50
+    - level: 281
+      pve: 50
+      pvp: 50
+    - level: 282
+      pve: 50
+      pvp: 50
+    - level: 283
+      pve: 50
+      pvp: 50
+    - level: 284
+      pve: 50
+      pvp: 50
+    - level: 285
+      pve: 50
+      pvp: 50
+    - level: 286
+      pve: 50
+      pvp: 50
+    - level: 287
+      pve: 50
+      pvp: 50
+    - level: 288
+      pve: 50
+      pvp: 50
+    - level: 289
+      pve: 50
+      pvp: 50
+    - level: 290
+      pve: 50
+      pvp: 50
+    - level: 291
+      pve: 50
+      pvp: 50
+    - level: 292
+      pve: 50
+      pvp: 50
+    - level: 293
+      pve: 50
+      pvp: 50
+    - level: 294
+      pve: 50
+      pvp: 50
+    - level: 295
+      pve: 50
+      pvp: 50
+    - level: 296
+      pve: 50
+      pvp: 50
+    - level: 297
+      pve: 50
+      pvp: 50
+    - level: 298
+      pve: 50
+      pvp: 50
+    - level: 299
+      pve: 50
+      pvp: 50
+    - level: 300
+      pve: 50
+      pvp: 50
+    - level: 301
+      pve: 50
+      pvp: 50
+    - level: 302
+      pve: 50
+      pvp: 50
+    - level: 303
+      pve: 50
+      pvp: 50
+    - level: 304
+      pve: 50
+      pvp: 50
+    - level: 305
+      pve: 50
+      pvp: 50
+    - level: 306
+      pve: 50
+      pvp: 50
+    - level: 307
+      pve: 50
+      pvp: 50
+    - level: 308
+      pve: 50
+      pvp: 50
+    - level: 309
+      pve: 50
+      pvp: 50
+    - level: 310
+      pve: 50
+      pvp: 50
+    - level: 311
+      pve: 50
+      pvp: 50
+    - level: 312
+      pve: 50
+      pvp: 50
+    - level: 313
+      pve: 50
+      pvp: 50
+    - level: 314
+      pve: 50
+      pvp: 50
+    - level: 315
+      pve: 50
+      pvp: 50
+    - level: 316
+      pve: 50
+      pvp: 50
+    - level: 317
+      pve: 50
+      pvp: 50
+    - level: 318
+      pve: 50
+      pvp: 50
+    - level: 319
+      pve: 50
+      pvp: 50
+    - level: 320
+      pve: 50
+      pvp: 50
+    - level: 321
+      pve: 50
+      pvp: 50
+    - level: 322
+      pve: 50
+      pvp: 50
+    - level: 323
+      pve: 50
+      pvp: 50
+    - level: 324
+      pve: 50
+      pvp: 50
+    - level: 325
+      pve: 50
+      pvp: 50
+    - level: 326
+      pve: 50
+      pvp: 50
+    - level: 327
+      pve: 50
+      pvp: 50
+    - level: 328
+      pve: 50
+      pvp: 50
+    - level: 329
+      pve: 50
+      pvp: 50
+    - level: 330
+      pve: 50
+      pvp: 50
+    - level: 331
+      pve: 50
+      pvp: 50
+    - level: 332
+      pve: 50
+      pvp: 50
+    - level: 333
+      pve: 50
+      pvp: 50
+    - level: 334
+      pve: 50
+      pvp: 50
+    - level: 335
+      pve: 50
+      pvp: 50
+    - level: 336
+      pve: 50
+      pvp: 50
+    - level: 337
+      pve: 50
+      pvp: 50
+    - level: 338
+      pve: 50
+      pvp: 50
+    - level: 339
+      pve: 50
+      pvp: 50
+    - level: 340
+      pve: 50
+      pvp: 50
+    - level: 341
+      pve: 50
+      pvp: 50
+    - level: 342
+      pve: 50
+      pvp: 50
+    - level: 343
+      pve: 50
+      pvp: 50
+    - level: 344
+      pve: 50
+      pvp: 50
+    - level: 345
+      pve: 50
+      pvp: 50
+    - level: 346
+      pve: 50
+      pvp: 50
+    - level: 347
+      pve: 50
+      pvp: 50
+    - level: 348
+      pve: 50
+      pvp: 50
+    - level: 349
+      pve: 50
+      pvp: 50
+    - level: 350
+      pve: 50
+      pvp: 50
+    - level: 351
+      pve: 50
+      pvp: 50
+    - level: 352
+      pve: 50
+      pvp: 50
+    - level: 353
+      pve: 50
+      pvp: 50
+    - level: 354
+      pve: 50
+      pvp: 50
+    - level: 355
+      pve: 50
+      pvp: 50
+    - level: 356
+      pve: 50
+      pvp: 50
+    - level: 357
+      pve: 50
+      pvp: 50
+    - level: 358
+      pve: 50
+      pvp: 50
+    - level: 359
+      pve: 50
+      pvp: 50
+    - level: 360
+      pve: 50
+      pvp: 50
+    - level: 361
+      pve: 50
+      pvp: 50
+    - level: 362
+      pve: 50
+      pvp: 50
+    - level: 363
+      pve: 50
+      pvp: 50
+    - level: 364
+      pve: 50
+      pvp: 50
+    - level: 365
+      pve: 50
+      pvp: 50
+    - level: 366
+      pve: 50
+      pvp: 50
+    - level: 367
+      pve: 50
+      pvp: 50
+    - level: 368
+      pve: 50
+      pvp: 50
+    - level: 369
+      pve: 50
+      pvp: 50
+    - level: 370
+      pve: 50
+      pvp: 50
+    - level: 371
+      pve: 50
+      pvp: 50
+    - level: 372
+      pve: 50
+      pvp: 50
+    - level: 373
+      pve: 50
+      pvp: 50
+    - level: 374
+      pve: 50
+      pvp: 50
+    - level: 375
+      pve: 50
+      pvp: 50
+    - level: 376
+      pve: 50
+      pvp: 50
+    - level: 377
+      pve: 50
+      pvp: 50
+    - level: 378
+      pve: 50
+      pvp: 50
+    - level: 379
+      pve: 50
+      pvp: 50
+    - level: 380
+      pve: 50
+      pvp: 50
+    - level: 381
+      pve: 50
+      pvp: 50
+    - level: 382
+      pve: 50
+      pvp: 50
+    - level: 383
+      pve: 50
+      pvp: 50
+    - level: 384
+      pve: 50
+      pvp: 50
+    - level: 385
+      pve: 50
+      pvp: 50
+    - level: 386
+      pve: 50
+      pvp: 50
+    - level: 387
+      pve: 50
+      pvp: 50
+    - level: 388
+      pve: 50
+      pvp: 50
+    - level: 389
+      pve: 50
+      pvp: 50
+    - level: 390
+      pve: 50
+      pvp: 50
+    - level: 391
+      pve: 50
+      pvp: 50
+    - level: 392
+      pve: 50
+      pvp: 50
+    - level: 393
+      pve: 50
+      pvp: 50
+    - level: 394
+      pve: 50
+      pvp: 50
+    - level: 395
+      pve: 50
+      pvp: 50
+    - level: 396
+      pve: 50
+      pvp: 50
+    - level: 397
+      pve: 50
+      pvp: 50
+    - level: 398
+      pve: 50
+      pvp: 50
+    - level: 399
+      pve: 50
+      pvp: 50
+    - level: 400
+      pve: 50
+      pvp: 50
+    - level: 401
+      pve: 50
+      pvp: 50
+    - level: 402
+      pve: 50
+      pvp: 50
+    - level: 403
+      pve: 50
+      pvp: 50
+    - level: 404
+      pve: 50
+      pvp: 50
+    - level: 405
+      pve: 50
+      pvp: 50
+    - level: 406
+      pve: 50
+      pvp: 50
+    - level: 407
+      pve: 50
+      pvp: 50
+    - level: 408
+      pve: 50
+      pvp: 50
+    - level: 409
+      pve: 50
+      pvp: 50
+    - level: 410
+      pve: 50
+      pvp: 50
+    - level: 411
+      pve: 50
+      pvp: 50
+    - level: 412
+      pve: 50
+      pvp: 50
+    - level: 413
+      pve: 50
+      pvp: 50
+    - level: 414
+      pve: 50
+      pvp: 50
+    - level: 415
+      pve: 50
+      pvp: 50
+    - level: 416
+      pve: 50
+      pvp: 50
+    - level: 417
+      pve: 50
+      pvp: 50
+    - level: 418
+      pve: 50
+      pvp: 50
+    - level: 419
+      pve: 50
+      pvp: 50
+    - level: 420
+      pve: 50
+      pvp: 50
+    - level: 421
+      pve: 50
+      pvp: 50
+    - level: 422
+      pve: 50
+      pvp: 50
+    - level: 423
+      pve: 50
+      pvp: 50
+    - level: 424
+      pve: 50
+      pvp: 50
+    - level: 425
+      pve: 50
+      pvp: 50
+    - level: 426
+      pve: 50
+      pvp: 50
+    - level: 427
+      pve: 50
+      pvp: 50
+    - level: 428
+      pve: 50
+      pvp: 50
+    - level: 429
+      pve: 50
+      pvp: 50
+    - level: 430
+      pve: 50
+      pvp: 50
+    - level: 431
+      pve: 50
+      pvp: 50
+    - level: 432
+      pve: 50
+      pvp: 50
+    - level: 433
+      pve: 50
+      pvp: 50
+    - level: 434
+      pve: 50
+      pvp: 50
+    - level: 435
+      pve: 50
+      pvp: 50
+    - level: 436
+      pve: 50
+      pvp: 50
+    - level: 437
+      pve: 50
+      pvp: 50
+    - level: 438
+      pve: 50
+      pvp: 50
+    - level: 439
+      pve: 50
+      pvp: 50
+    - level: 440
+      pve: 50
+      pvp: 50
+    - level: 441
+      pve: 50
+      pvp: 50
+    - level: 442
+      pve: 50
+      pvp: 50
+    - level: 443
+      pve: 50
+      pvp: 50
+    - level: 444
+      pve: 50
+      pvp: 50
+    - level: 445
+      pve: 50
+      pvp: 50
+    - level: 446
+      pve: 50
+      pvp: 50
+    - level: 447
+      pve: 50
+      pvp: 50
+    - level: 448
+      pve: 50
+      pvp: 50
+    - level: 449
+      pve: 50
+      pvp: 50
+    - level: 450
+      pve: 50
+      pvp: 50
+    - level: 451
+      pve: 50
+      pvp: 50
+    - level: 452
+      pve: 50
+      pvp: 50
+    - level: 453
+      pve: 50
+      pvp: 50
+    - level: 454
+      pve: 50
+      pvp: 50
+    - level: 455
+      pve: 50
+      pvp: 50
+    - level: 456
+      pve: 50
+      pvp: 50
+    - level: 457
+      pve: 50
+      pvp: 50
+    - level: 458
+      pve: 50
+      pvp: 50
+    - level: 459
+      pve: 50
+      pvp: 50
+    - level: 460
+      pve: 50
+      pvp: 50
+    - level: 461
+      pve: 50
+      pvp: 50
+    - level: 462
+      pve: 50
+      pvp: 50
+    - level: 463
+      pve: 50
+      pvp: 50
+    - level: 464
+      pve: 50
+      pvp: 50
+    - level: 465
+      pve: 50
+      pvp: 50
+    - level: 466
+      pve: 50
+      pvp: 50
+    - level: 467
+      pve: 50
+      pvp: 50
+    - level: 468
+      pve: 50
+      pvp: 50
+    - level: 469
+      pve: 50
+      pvp: 50
+    - level: 470
+      pve: 50
+      pvp: 50
+    - level: 471
+      pve: 50
+      pvp: 50
+    - level: 472
+      pve: 50
+      pvp: 50
+    - level: 473
+      pve: 50
+      pvp: 50
+    - level: 474
+      pve: 50
+      pvp: 50
+    - level: 475
+      pve: 50
+      pvp: 50
+    - level: 476
+      pve: 50
+      pvp: 50
+    - level: 477
+      pve: 50
+      pvp: 50
+    - level: 478
+      pve: 50
+      pvp: 50
+    - level: 479
+      pve: 50
+      pvp: 50
+    - level: 480
+      pve: 50
+      pvp: 50
+    - level: 481
+      pve: 50
+      pvp: 50
+    - level: 482
+      pve: 50
+      pvp: 50
+    - level: 483
+      pve: 50
+      pvp: 50
+    - level: 484
+      pve: 50
+      pvp: 50
+    - level: 485
+      pve: 50
+      pvp: 50
+    - level: 486
+      pve: 50
+      pvp: 50
+    - level: 487
+      pve: 50
+      pvp: 50
+    - level: 488
+      pve: 50
+      pvp: 50
+    - level: 489
+      pve: 50
+      pvp: 50
+    - level: 490
+      pve: 50
+      pvp: 50
+    - level: 491
+      pve: 50
+      pvp: 50
+    - level: 492
+      pve: 50
+      pvp: 50
+    - level: 493
+      pve: 50
+      pvp: 50
+    - level: 494
+      pve: 50
+      pvp: 50
+    - level: 495
+      pve: 50
+      pvp: 50
+    - level: 496
+      pve: 50
+      pvp: 50
+    - level: 497
+      pve: 50
+      pvp: 50
+    - level: 498
+      pve: 50
+      pvp: 50
+    - level: 499
+      pve: 50
+      pvp: 50
+    - level: 500
+      pve: 50
+      pvp: 50
+    - level: 501
+      pve: 50
+      pvp: 50
+    - level: 502
+      pve: 50
+      pvp: 50
+    - level: 503
+      pve: 50
+      pvp: 50
+    - level: 504
+      pve: 50
+      pvp: 50
+    - level: 505
+      pve: 50
+      pvp: 50
+    - level: 506
+      pve: 50
+      pvp: 50
+    - level: 507
+      pve: 50
+      pvp: 50
+    - level: 508
+      pve: 50
+      pvp: 50
+    - level: 509
+      pve: 50
+      pvp: 50
+    - level: 510
+      pve: 50
+      pvp: 50
+    - level: 511
+      pve: 50
+      pvp: 50
+    - level: 512
+      pve: 50
+      pvp: 50
+    - level: 513
+      pve: 50
+      pvp: 50
+    - level: 514
+      pve: 50
+      pvp: 50
+    - level: 515
+      pve: 50
+      pvp: 50
+    - level: 516
+      pve: 50
+      pvp: 50
+    - level: 517
+      pve: 50
+      pvp: 50
+    - level: 518
+      pve: 50
+      pvp: 50
+    - level: 519
+      pve: 50
+      pvp: 50
+    - level: 520
+      pve: 50
+      pvp: 50
+    - level: 521
+      pve: 50
+      pvp: 50
+    - level: 522
+      pve: 50
+      pvp: 50
+    - level: 523
+      pve: 50
+      pvp: 50
+    - level: 524
+      pve: 50
+      pvp: 50
+    - level: 525
+      pve: 50
+      pvp: 50
+    - level: 526
+      pve: 50
+      pvp: 50
+    - level: 527
+      pve: 50
+      pvp: 50
+    - level: 528
+      pve: 50
+      pvp: 50
+    - level: 529
+      pve: 50
+      pvp: 50
+    - level: 530
+      pve: 50
+      pvp: 50
+    - level: 531
+      pve: 50
+      pvp: 50
+    - level: 532
+      pve: 50
+      pvp: 50
+    - level: 533
+      pve: 50
+      pvp: 50
+    - level: 534
+      pve: 50
+      pvp: 50
+    - level: 535
+      pve: 50
+      pvp: 50
+    - level: 536
+      pve: 50
+      pvp: 50
+    - level: 537
+      pve: 50
+      pvp: 50
+    - level: 538
+      pve: 50
+      pvp: 50
+    - level: 539
+      pve: 50
+      pvp: 50
+    - level: 540
+      pve: 50
+      pvp: 50
+    - level: 541
+      pve: 50
+      pvp: 50
+    - level: 542
+      pve: 50
+      pvp: 50
+    - level: 543
+      pve: 50
+      pvp: 50
+    - level: 544
+      pve: 50
+      pvp: 50
+    - level: 545
+      pve: 50
+      pvp: 50
+    - level: 546
+      pve: 50
+      pvp: 50
+    - level: 547
+      pve: 50
+      pvp: 50
+    - level: 548
+      pve: 50
+      pvp: 50
+    - level: 549
+      pve: 50
+      pvp: 50
+    - level: 550
+      pve: 50
+      pvp: 50
+    - level: 551
+      pve: 50
+      pvp: 50
+    - level: 552
+      pve: 50
+      pvp: 50
+    - level: 553
+      pve: 50
+      pvp: 50
+    - level: 554
+      pve: 50
+      pvp: 50
+    - level: 555
+      pve: 50
+      pvp: 50
+    - level: 556
+      pve: 50
+      pvp: 50
+    - level: 557
+      pve: 50
+      pvp: 50
+    - level: 558
+      pve: 50
+      pvp: 50
+    - level: 559
+      pve: 50
+      pvp: 50
+    - level: 560
+      pve: 50
+      pvp: 50
+    - level: 561
+      pve: 50
+      pvp: 50
+    - level: 562
+      pve: 50
+      pvp: 50
+    - level: 563
+      pve: 50
+      pvp: 50
+    - level: 564
+      pve: 50
+      pvp: 50
+    - level: 565
+      pve: 50
+      pvp: 50
+    - level: 566
+      pve: 50
+      pvp: 50
+    - level: 567
+      pve: 50
+      pvp: 50
+    - level: 568
+      pve: 50
+      pvp: 50
+    - level: 569
+      pve: 50
+      pvp: 50
+    - level: 570
+      pve: 50
+      pvp: 50
+    - level: 571
+      pve: 50
+      pvp: 50
+    - level: 572
+      pve: 50
+      pvp: 50
+    - level: 573
+      pve: 50
+      pvp: 50
+    - level: 574
+      pve: 50
+      pvp: 50
+    - level: 575
+      pve: 50
+      pvp: 50
+    - level: 576
+      pve: 50
+      pvp: 50
+    - level: 577
+      pve: 50
+      pvp: 50
+    - level: 578
+      pve: 50
+      pvp: 50
+    - level: 579
+      pve: 50
+      pvp: 50
+    - level: 580
+      pve: 50
+      pvp: 50
+    - level: 581
+      pve: 50
+      pvp: 50
+    - level: 582
+      pve: 50
+      pvp: 50
+    - level: 583
+      pve: 50
+      pvp: 50
+    - level: 584
+      pve: 50
+      pvp: 50
+    - level: 585
+      pve: 50
+      pvp: 50
+    - level: 586
+      pve: 50
+      pvp: 50
+    - level: 587
+      pve: 50
+      pvp: 50
+    - level: 588
+      pve: 50
+      pvp: 50
+    - level: 589
+      pve: 50
+      pvp: 50
+    - level: 590
+      pve: 50
+      pvp: 50
+    - level: 591
+      pve: 50
+      pvp: 50
+    - level: 592
+      pve: 50
+      pvp: 50
+    - level: 593
+      pve: 50
+      pvp: 50
+    - level: 594
+      pve: 50
+      pvp: 50
+    - level: 595
+      pve: 50
+      pvp: 50
+    - level: 596
+      pve: 50
+      pvp: 50
+    - level: 597
+      pve: 50
+      pvp: 50
+    - level: 598
+      pve: 50
+      pvp: 50
+    - level: 599
+      pve: 50
+      pvp: 50
+    - level: 600
+      pve: 50
+      pvp: 50
+    comboResetMs: 3500
+    initialChannelTickMs: 10
+    castStepMs: 10
+    resetComboOnMove: 0

@@ -1,0 +1,240 @@
+{
+  "schema": "AL-04-IMPORT-PLAN/v1",
+  "generated": "2026-11-27",
+  "mode": "static_plan_only",
+  "unity_target": "Unity 6000.3.x + URP (LunexMMORPG)",
+  "do_not_start_until": "Director accepts AL-03B",
+  "sources": {
+    "darklord_assets": "C:\\Source\\Darklord-Final\\Client\\Assets",
+    "library": "C:\\Source\\Resources",
+    "catalogs": {
+      "assets_final": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-ASSETS-FINAL.csv",
+      "skill_map": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-SKILL-ASSET-MAP.csv",
+      "coast": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-MANIFEST.csv"
+    }
+  },
+  "class_profiles": [
+    {
+      "class_id": 1,
+      "family": "mage",
+      "body_model": "AssetsRaw/Animation/player/fashi/FS_W_01/FS_W_01.FBX",
+      "prefab": "Resources/Animation/player/fashi/FS_W_01/FS_W_01_pre.prefab",
+      "animation_system": "Legacy Animation component on prefab (clip GUID list); not Mecanim AnimatorController for starters",
+      "sockets": [
+        "DM_R_Hand"
+      ],
+      "weapon_attach": {
+        "code": "Scripts/Core/Actor/CActorObject.cs ChangeWeapon",
+        "local_position": "0,0,0",
+        "local_rotation": "identity",
+        "local_scale": "morphScale or 1",
+        "assassin_nodes": []
+      },
+      "import_order": [
+        "model_fbx + materials/textures",
+        "weapon_fbx/prefab",
+        "animation clips (.anim from Resources + FBX@clips)",
+        "character prefab (strip legacy scripts)",
+        "class skill VFX prefabs + deps",
+        "bind VisualProfile / AnimationProfile"
+      ]
+    },
+    {
+      "class_id": 2,
+      "family": "archer",
+      "body_model": "AssetsRaw/Animation/player/GJS/GJS_M_01/GJS_M_01.FBX",
+      "prefab": "Resources/Animation/player/GJS/GJS_M_01/GJS_M_01_pre.prefab",
+      "animation_system": "Legacy Animation component on prefab (clip GUID list); not Mecanim AnimatorController for starters",
+      "sockets": [
+        "DM_R_Hand"
+      ],
+      "weapon_attach": {
+        "code": "Scripts/Core/Actor/CActorObject.cs ChangeWeapon",
+        "local_position": "0,0,0",
+        "local_rotation": "identity",
+        "local_scale": "morphScale or 1",
+        "assassin_nodes": []
+      },
+      "import_order": [
+        "model_fbx + materials/textures",
+        "weapon_fbx/prefab",
+        "animation clips (.anim from Resources + FBX@clips)",
+        "character prefab (strip legacy scripts)",
+        "class skill VFX prefabs + deps",
+        "bind VisualProfile / AnimationProfile"
+      ]
+    },
+    {
+      "class_id": 3,
+      "family": "warrior",
+      "body_model": "AssetsRaw/Animation/player/zhanshi/ZS_M_01/ZS_M_01.FBX",
+      "prefab": "Resources/Animation/player/zhanshi/ZS_M_01/ZS_M_01_pre.prefab",
+      "animation_system": "Legacy Animation component on prefab (clip GUID list); not Mecanim AnimatorController for starters",
+      "sockets": [
+        "DM_R_Hand"
+      ],
+      "weapon_attach": {
+        "code": "Scripts/Core/Actor/CActorObject.cs ChangeWeapon",
+        "local_position": "0,0,0",
+        "local_rotation": "identity",
+        "local_scale": "morphScale or 1",
+        "assassin_nodes": []
+      },
+      "import_order": [
+        "model_fbx + materials/textures",
+        "weapon_fbx/prefab",
+        "animation clips (.anim from Resources + FBX@clips)",
+        "character prefab (strip legacy scripts)",
+        "class skill VFX prefabs + deps",
+        "bind VisualProfile / AnimationProfile"
+      ]
+    },
+    {
+      "class_id": 4,
+      "family": "assassin",
+      "body_model": "AssetsRaw/Animation/player/cike/CK_W_01/CK_W_01.FBX",
+      "prefab": "Resources/Animation/player/cike/CK_W_01/CK_W_01_pre.prefab",
+      "animation_system": "Legacy Animation component on prefab (clip GUID list); not Mecanim AnimatorController for starters",
+      "sockets": [
+        "DM_R_Hand",
+        "DM_L_Hand"
+      ],
+      "weapon_attach": {
+        "code": "Scripts/Core/Actor/CActorObject.cs ChangeWeapon",
+        "local_position": "0,0,0",
+        "local_rotation": "identity",
+        "local_scale": "morphScale or 1",
+        "assassin_nodes": [
+          "DM_R_wuqi01",
+          "DM_L_wuqi01"
+        ]
+      },
+      "import_order": [
+        "model_fbx + materials/textures",
+        "weapon_fbx/prefab",
+        "animation clips (.anim from Resources + FBX@clips)",
+        "character prefab (strip legacy scripts)",
+        "class skill VFX prefabs + deps",
+        "bind VisualProfile / AnimationProfile"
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "B1_heroes_core",
+      "priority": 1,
+      "include": "starter model, prefab, weapon, materials, combat/skill/idle/run clips already in library + missing die/hit/idle/enter/mount/fly from source",
+      "exclude": "fashion L_* skins, XN_ variants"
+    },
+    {
+      "id": "B2_class_vfx",
+      "priority": 2,
+      "include": "Resources/Effect/skill/player/{FS_W,GJS_M,ZS_M,CK_W} + deps from 09_VFX catalog",
+      "urp": "mandatory visual QA; do not mark URP-ok by prefab presence alone"
+    },
+    {
+      "id": "B3_coast_visual",
+      "priority": 3,
+      "include": "required rows from AL-03-COAST-MANIFEST.csv",
+      "exclude": "legacy_script service_do_not_port; broken_reference GUIDs until replaced",
+      "notes": "Rebuild scene in Lunex without Darklord gameplay architecture; keep visuals/terrain/nav/audio"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "mage_spectex",
+      "guid": "544943c602e5a9b4086feb806aab2a56",
+      "action": "clear _SpecTex or restore only if GUID-bearing asset recovered"
+    },
+    {
+      "id": "haitan_five_guids",
+      "guids": [
+        "0fcdbb9fc363c444691c5a8e4c9b05bf",
+        "da976b1a4f7ebb949b0f71341e4f1821",
+        "76aed485a033cf74eb4e7354e9ad71d2",
+        "408d849c8667f82488b6dbd570cff3ed",
+        "c8ec32a81b1c30145acc9c42b292b2bb"
+      ],
+      "action": "replace skybox/reflection/materials/script or accept null refs in rebuilt scene"
+    },
+    {
+      "id": "urp_materials",
+      "action": "migrate Custom-Character and IceFire/T4M/VFX shaders under URP; Android validate"
+    }
+  ],
+  "verification_gates": [
+    "Humanoid/Generic import settings documented per FBX",
+    "Weapon sockets DM_R_Hand (+ DM_L_Hand assassin) with identity bind match code",
+    "Each starter skill_id maps to clip + vfx in AL-03-SKILL-ASSET-MAP.csv",
+    "Coast required assets imported; unresolved GUIDs addressed",
+    "URP visual QA matrix for characters and skill VFX"
+  ],
+  "counts": {
+    "assets_final_rows": 339,
+    "skill_map_rows": 245,
+    "coast_rows": 225,
+    "scene_meta": {
+      "scene": "C:\\Source\\Darklord-Final\\Client\\Assets\\Scene\\allMap\\cs_yw_haitan01\\cs_yw_haitan01.unity",
+      "root_guid_count": 98,
+      "resolved": 206,
+      "unresolved": 16,
+      "builtin": 3,
+      "total_rows": 225,
+      "five_unresolved": {
+        "0fcdbb9fc363c444691c5a8e4c9b05bf": "m_CustomReflection cubemap/type3 — asset absent from project; scene lighting probe custom reflection broken",
+        "da976b1a4f7ebb949b0f71341e4f1821": "m_SkyboxMaterial — material absent; RenderSettings skybox broken",
+        "76aed485a033cf74eb4e7354e9ad71d2": "MeshRenderer m_Materials[0] — material absent on scene object",
+        "408d849c8667f82488b6dbd570cff3ed": "PrefabInstance material override; parent prefab guid e2a0b551dfd7c424d9ae54f45ccd27a4",
+        "c8ec32a81b1c30145acc9c42b292b2bb": "MonoBehaviour m_Script — missing script/DLL (legacy client component)"
+      }
+    },
+    "classes": {
+      "mage": {
+        "models": 1,
+        "prefabs": 5,
+        "clips": 49,
+        "materials": 2,
+        "textures": 2,
+        "weapons": 6,
+        "sockets": 3,
+        "effects_linked": 10
+      },
+      "archer": {
+        "models": 1,
+        "prefabs": 5,
+        "clips": 65,
+        "materials": 1,
+        "textures": 3,
+        "weapons": 7,
+        "sockets": 3,
+        "effects_linked": 13
+      },
+      "warrior": {
+        "models": 1,
+        "prefabs": 5,
+        "clips": 55,
+        "materials": 2,
+        "textures": 2,
+        "weapons": 6,
+        "sockets": 3,
+        "effects_linked": 16
+      },
+      "assassin": {
+        "models": 1,
+        "prefabs": 11,
+        "clips": 70,
+        "materials": 4,
+        "textures": 3,
+        "weapons": 14,
+        "sockets": 4,
+        "effects_linked": 16
+      }
+    },
+    "skill_ids_per_class": {
+      "1": 16,
+      "2": 16,
+      "3": 16,
+      "4": 16
+    }
+  }
+}

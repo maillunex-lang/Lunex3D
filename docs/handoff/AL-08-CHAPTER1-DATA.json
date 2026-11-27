@@ -1,0 +1,262 @@
+{
+  "schema": "AL-08-CHAPTER1-DATA/v1",
+  "title": "Солёная гавань — глава 1",
+  "plot_locked": true,
+  "plot_beats": [
+    "Прибытие в Солёную гавань",
+    "Погасший защитный маяк",
+    "Пропавший смотритель",
+    "Пауки на дороге",
+    "Башня",
+    "Приказ о снятии охраны с печатью столицы"
+  ],
+  "map_id": 110200011,
+  "player_spawn": {
+    "x": 10,
+    "y": 56,
+    "dir_raw": 4.32,
+    "dir_unit": "radians",
+    "unity_y_degrees": 247.518
+  },
+  "safe_zone": {
+    "center": {
+      "x": 10,
+      "y": 56
+    },
+    "half_extents": {
+      "x": 12,
+      "y": 12
+    },
+    "note": "Authoring safe pocket at spawn; tune after geometry import"
+  },
+  "dialogue_points": [
+    {
+      "npc_id": 201001001,
+      "name": "Тиас",
+      "x": 16.0,
+      "y": 44.0,
+      "role": "harbor_greeting_near_birth",
+      "talk_id_original": "1001",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    },
+    {
+      "npc_id": 201001002,
+      "name": "Грейт",
+      "x": 57.374,
+      "y": 46.74,
+      "role": "harbor_mid_path",
+      "talk_id_original": "1002",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    },
+    {
+      "npc_id": 201001003,
+      "name": "Прадо",
+      "x": 73.25,
+      "y": 37.1,
+      "role": "harbor_toward_pier_route",
+      "talk_id_original": "1003",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    },
+    {
+      "npc_id": 201001008,
+      "name": "Элвин",
+      "x": 93.0,
+      "y": 64.0,
+      "role": "near_spider_path",
+      "talk_id_original": "1008",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    },
+    {
+      "npc_id": 201001009,
+      "name": "Фермер",
+      "x": 95.0,
+      "y": 79.0,
+      "role": "near_spider_path_alt",
+      "talk_id_original": "1009",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    },
+    {
+      "npc_id": 201001014,
+      "name": "Пророчица Анджела",
+      "x": 115.38,
+      "y": 184.61,
+      "role": "inland_tower_approach",
+      "talk_id_original": "1014",
+      "dialogue_rewrite": "required_for_ashes_plot"
+    }
+  ],
+  "quest_triggers": [
+    {
+      "id": "q1_arrival",
+      "beat": "Прибытие в Солёную гавань",
+      "type": "zone_enter",
+      "center": {
+        "x": 10,
+        "y": 56
+      },
+      "radius": 8
+    },
+    {
+      "id": "q1_beacon_sight",
+      "beat": "Погасший защитный маяк",
+      "type": "lookat_or_zone",
+      "center": {
+        "x": 115,
+        "y": 185
+      },
+      "radius": 20,
+      "note": "Inland tower approach near NPC 201001014; author may snap to tower mesh after import"
+    },
+    {
+      "id": "q1_keeper_missing",
+      "beat": "Пропавший смотритель",
+      "type": "dialogue",
+      "npc_id": 201001001,
+      "center": {
+        "x": 16,
+        "y": 44
+      }
+    },
+    {
+      "id": "q1_spider_road",
+      "beat": "Пауки на дороге",
+      "type": "combat_wave",
+      "centers": [
+        {
+          "x": 85.51936,
+          "y": 77.6898,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 83.32491,
+          "y": 75.54788,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 84.26,
+          "y": 74.23,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 76.8318,
+          "y": 74.26981,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 81.04116,
+          "y": 76.85129,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        }
+      ],
+      "monster_id": 100101005
+    },
+    {
+      "id": "q1_tower",
+      "beat": "Башня",
+      "type": "zone_enter",
+      "center": {
+        "x": 115,
+        "y": 185
+      },
+      "radius": 12
+    },
+    {
+      "id": "q1_capital_seal_order",
+      "beat": "Приказ о снятии охраны с печатью столицы",
+      "type": "interact_prop_or_dialogue",
+      "center": {
+        "x": 115,
+        "y": 185
+      },
+      "radius": 6,
+      "note": "Prop/interactable placed at tower; dialogue may involve inland NPC"
+    }
+  ],
+  "enemy_groups": {
+    "spiders": {
+      "monster_id": 100101005,
+      "points": [
+        {
+          "x": 85.51936,
+          "y": 77.6898,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 83.32491,
+          "y": 75.54788,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 84.26,
+          "y": 74.23,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 76.8318,
+          "y": 74.26981,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 81.04116,
+          "y": 76.85129,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 82.0818,
+          "y": 73.0798,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 88.30633,
+          "y": 77.31631,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 86.94872,
+          "y": 73.55946,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 84.99021,
+          "y": 72.01559,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        },
+        {
+          "x": 79.81403,
+          "y": 74.09557,
+          "dir_raw": 0.0,
+          "role": "pier_spider_pack"
+        }
+      ]
+    },
+    "near_birth_trash": {
+      "monster_ids": [
+        "100101001"
+      ],
+      "note": "chapter1_required non-spider packs"
+    }
+  },
+  "npc_roles": {
+    "201001001": "harbor_greeting_near_birth / keeper-missing hook",
+    "201001002": "harbor_mid_path",
+    "201001003": "harbor_toward_pier_route",
+    "201001008": "near_spider_path",
+    "201001009": "near_spider_path_alt",
+    "201001014": "inland_tower_approach / seal-order hook"
+  },
+  "source": "GDD approved plot; spawn coords from MapPoint/PlayerinfoConfig; dialogues to be rewritten later"
+}

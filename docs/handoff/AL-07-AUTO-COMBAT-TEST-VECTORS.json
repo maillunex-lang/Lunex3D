@@ -1,0 +1,66 @@
+{
+    "schema_version":  1,
+    "type":  "specification_fixtures_not_executed",
+    "vectors":  [
+                    {
+                        "scenario":  "Find one valid monster",
+                        "source":  "AutoFightAITarget.cs:195-345",
+                        "id":  "AC01",
+                        "expected":  "Screen or map target chosen using configured radius"
+                    },
+                    {
+                        "scenario":  "No target",
+                        "source":  "AutoFightAITarget.cs:154-264",
+                        "id":  "AC02",
+                        "expected":  "FindTarget remains running; retry at FindGap=1 and map query if eligible"
+                    },
+                    {
+                        "scenario":  "Move to target",
+                        "source":  "AutoFightAIAction.cs:592-686",
+                        "id":  "AC03",
+                        "expected":  "MoveNode ends within m_ErrorRange=3; navigation failures reported"
+                    },
+                    {
+                        "scenario":  "Use abilities",
+                        "source":  "AutoFightAITarget.cs:687-743",
+                        "id":  "AC04",
+                        "expected":  "Check both cooldown clocks, skill lock, level, morph, special; choose highest priority"
+                    },
+                    {
+                        "scenario":  "Equal skill priority",
+                        "source":  "AutoFightAITarget.cs:698-742",
+                        "id":  "AC05",
+                        "expected":  "First encountered binding survives; collection order not specified"
+                    },
+                    {
+                        "scenario":  "Quest area exceeded",
+                        "source":  "AutoFightAITarget.cs:369-384",
+                        "id":  "AC06",
+                        "expected":  "Return to TaskMgr.goPos if RunTaskType and monster ID set, distance \u003e= 5"
+                    },
+                    {
+                        "scenario":  "Manual input",
+                        "source":  "Common/TouchMgr.cs:293,418,430,667,765,777",
+                        "id":  "AC07",
+                        "expected":  "Some TouchMgr paths disable auto; full gesture taxonomy unverified"
+                    },
+                    {
+                        "scenario":  "Task concludes",
+                        "source":  "UI/Task/TaskMgr.cs:947,1103-1105,1227-1229",
+                        "id":  "AC08",
+                        "expected":  "TaskMgr disables AutoFight on indicated paths outside dungeon"
+                    },
+                    {
+                        "scenario":  "Death and auto revive",
+                        "source":  "Core/Scene/GameObject/ActorMsgMgr.cs:1009,1171",
+                        "id":  "AC09",
+                        "expected":  "Relive only when AutoFight and Config.Relive; timing/cost/mode open"
+                    },
+                    {
+                        "scenario":  "Temporary suspension",
+                        "source":  "AutoFightAIMgr.cs:105-179",
+                        "id":  "AC10",
+                        "expected":  "AutoFightAIMgr suspension and 1-second suspend delay before resuming"
+                    }
+                ]
+}

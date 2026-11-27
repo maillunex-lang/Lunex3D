@@ -1,0 +1,7 @@
+{
+  "manifest_csv": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-IMPORT-MANIFEST.csv",
+  "objects_csv": "C:\\LunexMMORPG\\docs\\handoff\\AL-03-COAST-OBJECTS.csv",
+  "dest_root": "Assets/AL08/Coast/Original",
+  "source_root": "C:\\Source\\Darklord-Final\\Client\\Assets",
+  "project": "C:\\LunexMMORPG"
+}

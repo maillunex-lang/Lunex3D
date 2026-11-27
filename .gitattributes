@@ -1,0 +1,17 @@
+* text=auto
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+/Assets/** -text
+*.meta diff
+*.unity diff
+*.prefab diff
+*.fbx binary
+*.FBX binary
+*.png binary
+*.jpg binary
+*.ogg binary
+*.wav binary
+*.dll binary
+*.aar binary

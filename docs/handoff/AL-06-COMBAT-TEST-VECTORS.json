@@ -1,0 +1,3209 @@
+{
+  "schema_version": 1,
+  "status": "specification_fixtures_not_executed_in_CSharp",
+  "vectors": [
+    {
+      "id": "darklord:a:1001001",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:1001001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 11001,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 11000,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1002001",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:1002001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 12001,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 13000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          },
+          {
+            "effect_id": 12000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1003001",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:1003001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 15001,
+            "anchor": "channel_tick",
+            "delay_ms": 300,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 900,
+          "interval_ms": 270,
+          "loader_quotient": 3,
+          "effective_state_duration_ms": 810,
+          "first_tick": "first channel update",
+          "includes_terminal_tick": true,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1004001",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:1004001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 14001,
+            "anchor": "cast_end",
+            "delay_ms": 450,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 16001,
+            "anchor": "cast_end",
+            "delay_ms": 800,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 18001,
+            "anchor": "cast_end",
+            "delay_ms": 1400,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1000001",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:1000001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 10017,
+            "anchor": "cast_end",
+            "delay_ms": 550,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 10022,
+            "anchor": "cast_end",
+            "delay_ms": 50,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1000002",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:1000002",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 10018,
+            "anchor": "cast_end",
+            "delay_ms": 400,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 10023,
+            "anchor": "cast_end",
+            "delay_ms": 200,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1000003",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:1000003",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 10019,
+            "anchor": "cast_end",
+            "delay_ms": 700,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 10021,
+            "anchor": "cast_end",
+            "delay_ms": 360,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:1000004",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:1000004",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 10020,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32999,
+            "anchor": "cast_end",
+            "delay_ms": null,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "FPS-1",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "repeat_skill_id": "darklord:a:1004001",
+        "render_fps": [
+          30,
+          60,
+          144
+        ],
+        "swap_model": true,
+        "animator_enabled": [
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "equal": [
+          "CombatEvent stream",
+          "final simulation state",
+          "RNG draw log"
+        ],
+        "numeric_damage": null
+      }
+    },
+    {
+      "id": "TARGET-1",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Attack",
+        "target_id": 2,
+        "cases": [
+          "dead",
+          "friendly",
+          "selected_out_of_range"
+        ]
+      },
+      "expected": {
+        "sequence": [
+          "CommandRejected"
+        ],
+        "no_effect": true,
+        "no_resource_spent": true
+      }
+    },
+    {
+      "id": "darklord:a:2001001",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:2001001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 41001,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 31000,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2002001",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:2002001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 42001,
+            "anchor": "cast_end",
+            "delay_ms": 400,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          },
+          {
+            "effect_id": 33000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2003001",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:2003001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 43001,
+            "anchor": "channel_tick",
+            "delay_ms": 200,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 800,
+          "interval_ms": 200,
+          "loader_quotient": 4,
+          "effective_state_duration_ms": 800,
+          "first_tick": "first channel update",
+          "includes_terminal_tick": true,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2004001",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:2004001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 44001,
+            "anchor": "cast_end",
+            "delay_ms": 100,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 45001,
+            "anchor": "cast_end",
+            "delay_ms": 730,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 46001,
+            "anchor": "cast_end",
+            "delay_ms": 1440,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2000001",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:2000001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40001,
+            "anchor": "cast_end",
+            "delay_ms": 330,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2000002",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:2000002",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40002,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2000003",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:2000003",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40003,
+            "anchor": "cast_end",
+            "delay_ms": 330,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:2000004",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:2000004",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30020,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32999,
+            "anchor": "cast_end",
+            "delay_ms": null,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "FPS-2",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "repeat_skill_id": "darklord:a:2004001",
+        "render_fps": [
+          30,
+          60,
+          144
+        ],
+        "swap_model": true,
+        "animator_enabled": [
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "equal": [
+          "CombatEvent stream",
+          "final simulation state",
+          "RNG draw log"
+        ],
+        "numeric_damage": null
+      }
+    },
+    {
+      "id": "TARGET-2",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Attack",
+        "target_id": 2,
+        "cases": [
+          "dead",
+          "friendly",
+          "selected_out_of_range"
+        ]
+      },
+      "expected": {
+        "sequence": [
+          "CommandRejected"
+        ],
+        "no_effect": true,
+        "no_resource_spent": true
+      }
+    },
+    {
+      "id": "darklord:a:3001001",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:3001001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 31001,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 31000,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3002001",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:3002001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 32001,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          },
+          {
+            "effect_id": 33000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3005001",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:3005001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 35001,
+            "anchor": "channel_tick",
+            "delay_ms": 200,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 1100,
+          "interval_ms": 250,
+          "loader_quotient": 4,
+          "effective_state_duration_ms": 1000,
+          "first_tick": "first channel update",
+          "includes_terminal_tick": true,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3006001",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:3006001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 34001,
+            "anchor": "cast_end",
+            "delay_ms": 330,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 36001,
+            "anchor": "cast_end",
+            "delay_ms": 726,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 38001,
+            "anchor": "cast_end",
+            "delay_ms": 1770,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3000001",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:3000001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30017,
+            "anchor": "cast_end",
+            "delay_ms": 50,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 30022,
+            "anchor": "cast_end",
+            "delay_ms": 50,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3000002",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:3000002",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30018,
+            "anchor": "cast_end",
+            "delay_ms": 200,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 30023,
+            "anchor": "cast_end",
+            "delay_ms": 200,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3000003",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:3000003",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30019,
+            "anchor": "cast_end",
+            "delay_ms": 360,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 30021,
+            "anchor": "cast_end",
+            "delay_ms": 360,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:3000004",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:3000004",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30020,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32999,
+            "anchor": "cast_end",
+            "delay_ms": null,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "FPS-3",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "repeat_skill_id": "darklord:a:3006001",
+        "render_fps": [
+          30,
+          60,
+          144
+        ],
+        "swap_model": true,
+        "animator_enabled": [
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "equal": [
+          "CombatEvent stream",
+          "final simulation state",
+          "RNG draw log"
+        ],
+        "numeric_damage": null
+      }
+    },
+    {
+      "id": "TARGET-3",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Attack",
+        "target_id": 2,
+        "cases": [
+          "dead",
+          "friendly",
+          "selected_out_of_range"
+        ]
+      },
+      "expected": {
+        "sequence": [
+          "CommandRejected"
+        ],
+        "no_effect": true,
+        "no_resource_spent": true
+      }
+    },
+    {
+      "id": "darklord:a:4001001",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:4001001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 41001,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 31000,
+            "anchor": "cast_end",
+            "delay_ms": 627,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4002001",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:4002001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 42001,
+            "anchor": "cast_end",
+            "delay_ms": 400,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          },
+          {
+            "effect_id": 33000,
+            "anchor": "cast_end",
+            "delay_ms": 600,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4003001",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:4003001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 43001,
+            "anchor": "channel_tick",
+            "delay_ms": 200,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 800,
+          "interval_ms": 200,
+          "loader_quotient": 4,
+          "effective_state_duration_ms": 800,
+          "first_tick": "first channel update",
+          "includes_terminal_tick": true,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4004001",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Skill",
+        "skill_id": "darklord:a:4004001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 44001,
+            "anchor": "cast_end",
+            "delay_ms": 100,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 45001,
+            "anchor": "cast_end",
+            "delay_ms": 730,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 46001,
+            "anchor": "cast_end",
+            "delay_ms": 1440,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4000001",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:4000001",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40001,
+            "anchor": "cast_end",
+            "delay_ms": 330,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4000002",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:4000002",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40002,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4000003",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:4000003",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 40003,
+            "anchor": "cast_end",
+            "delay_ms": 330,
+            "damage_candidate": true
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "darklord:a:4000004",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "AttackPhaseFixture",
+        "skill_id": "darklord:a:4000004",
+        "target_id": 2
+      },
+      "expected": {
+        "sequence": [
+          "CommandAccepted",
+          "CastStarted",
+          "EffectScheduled",
+          "ResolveEligibleTargets",
+          "EffectResolved"
+        ],
+        "configured_slots": [
+          {
+            "effect_id": 30020,
+            "anchor": "cast_end",
+            "delay_ms": 300,
+            "damage_candidate": true
+          },
+          {
+            "effect_id": 32999,
+            "anchor": "cast_end",
+            "delay_ms": null,
+            "damage_candidate": false
+          }
+        ],
+        "channel": {
+          "duration_raw_ms": 0,
+          "interval_ms": 0,
+          "loader_quotient": 0,
+          "effective_state_duration_ms": 0,
+          "first_tick": null,
+          "includes_terminal_tick": false,
+          "observed_hit_count": null
+        },
+        "numeric_damage": null,
+        "check": "Сопоставить порядок и due_ms слотов от соответствующей серверной фазы; количество успешных попаданий определяется целью."
+      }
+    },
+    {
+      "id": "FPS-4",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "repeat_skill_id": "darklord:a:4004001",
+        "render_fps": [
+          30,
+          60,
+          144
+        ],
+        "swap_model": true,
+        "animator_enabled": [
+          true,
+          false
+        ]
+      },
+      "expected": {
+        "equal": [
+          "CombatEvent stream",
+          "final simulation state",
+          "RNG draw log"
+        ],
+        "numeric_damage": null
+      }
+    },
+    {
+      "id": "TARGET-4",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "command": "Attack",
+        "target_id": 2,
+        "cases": [
+          "dead",
+          "friendly",
+          "selected_out_of_range"
+        ]
+      },
+      "expected": {
+        "sequence": [
+          "CommandRejected"
+        ],
+        "no_effect": true,
+        "no_resource_spent": true
+      }
+    },
+    {
+      "id": "ARCHER-TRANSFER",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "attack": 100,
+          "attack_per_level": 0,
+          "hit_rating": 100,
+          "position": [
+            0,
+            0
+          ]
+        },
+        "enemy": {
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "position": [
+            1,
+            0
+          ]
+        },
+        "active_auras": [],
+        "cooldowns": {},
+        "seed": 4217
+      },
+      "action": {
+        "apply_stages": [
+          2007,
+          3001,
+          3007
+        ]
+      },
+      "expected": {
+        "new_grants": [
+          [
+            "darklord:p:1024260001",
+            "darklord:p:1024260002"
+          ],
+          [],
+          [
+            "darklord:p:1024260003",
+            "darklord:p:1024260004",
+            "darklord:p:1024260005"
+          ]
+        ],
+        "no_duplicate_grants": true
+      }
+    },
+    {
+      "id": "SHIELD-THRESHOLD",
+      "class_id": 2,
+      "initial_state": {
+        "class_id": 2,
+        "hp": 1000,
+        "max_hp": 1000,
+        "learned": [
+          "darklord:p:1024260003"
+        ],
+        "aura": null,
+        "position": [
+          0,
+          0
+        ],
+        "forced_passive_roll": 0
+      },
+      "action": {
+        "publish_hp": [
+          301,
+          300
+        ],
+        "max_hp": 1000
+      },
+      "expected": {
+        "first_no_shield": false,
+        "second_no_new_shield": true,
+        "second_shield": 200,
+        "duration_ms": 7000,
+        "cooldown_ms": 90000
+      }
+    },
+    {
+      "id": "LETHAL",
+      "class_id": 3,
+      "initial_state": {
+        "target_hp": 200,
+        "max_hp": 1000,
+        "shields": [],
+        "immune": false,
+        "gather_object": false,
+        "special_mode": false
+      },
+      "action": {
+        "inject_resolved_damage": 300
+      },
+      "expected": {
+        "sequence": [
+          "DamageApplied",
+          "Death"
+        ],
+        "remaining_hp": 0,
+        "death_count": 1
+      }
+    },
+    {
+      "id": "ROUNDING-HEAL",
+      "class_id": 1,
+      "initial_state": {
+        "target_hp": 100,
+        "max_hp": 555,
+        "force_hit": true,
+        "immune": false
+      },
+      "action": {
+        "evaluate_signed_damage": "ADDHP with percent=10 and max_hp=555"
+      },
+      "expected": {
+        "context_damage": -55
+      }
+    },
+    {
+      "id": "CHAIN-1",
+      "class_id": 1,
+      "initial_state": {
+        "current_skill": "darklord:a:1000001",
+        "selected_target_distance": 1,
+        "learned_phases": [
+          "darklord:a:1000001",
+          "darklord:a:1000002",
+          "darklord:a:1000003",
+          "darklord:a:1000004"
+        ],
+        "cooldowns": {},
+        "active_auras": [],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "Attack",
+        "same_repeated_button": "darklord:a:1000001",
+        "advance_at_compose_threshold": true,
+        "skip_recovery_bypass": true
+      },
+      "expected": {
+        "sequence": [
+          "InputAccepted",
+          "PhaseChanged"
+        ],
+        "phase_results": [
+          "darklord:a:1000002",
+          "darklord:a:1000003",
+          "darklord:a:1000001"
+        ],
+        "client_min_action_time_ms": [
+          500,
+          500,
+          1000
+        ],
+        "check": "While in compose-eligible attack state. Compare event sequence at same simulation time with and without Animator."
+      }
+    },
+    {
+      "id": "CHAIN-2",
+      "class_id": 2,
+      "initial_state": {
+        "current_skill": "darklord:a:2000001",
+        "selected_target_distance": 1,
+        "learned_phases": [
+          "darklord:a:2000001",
+          "darklord:a:2000002",
+          "darklord:a:2000003",
+          "darklord:a:2000004"
+        ],
+        "cooldowns": {},
+        "active_auras": [],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "Attack",
+        "same_repeated_button": "darklord:a:2000001",
+        "advance_at_compose_threshold": true,
+        "skip_recovery_bypass": true
+      },
+      "expected": {
+        "sequence": [
+          "InputAccepted",
+          "PhaseChanged"
+        ],
+        "phase_results": [
+          "darklord:a:2000002",
+          "darklord:a:2000003",
+          "darklord:a:2000001"
+        ],
+        "client_min_action_time_ms": [
+          330,
+          410,
+          670
+        ],
+        "check": "While in compose-eligible attack state. Compare event sequence at same simulation time with and without Animator."
+      }
+    },
+    {
+      "id": "CHAIN-3",
+      "class_id": 3,
+      "initial_state": {
+        "current_skill": "darklord:a:3000001",
+        "selected_target_distance": 1,
+        "learned_phases": [
+          "darklord:a:3000001",
+          "darklord:a:3000002",
+          "darklord:a:3000003",
+          "darklord:a:3000004"
+        ],
+        "cooldowns": {},
+        "active_auras": [],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "Attack",
+        "same_repeated_button": "darklord:a:3000001",
+        "advance_at_compose_threshold": true,
+        "skip_recovery_bypass": true
+      },
+      "expected": {
+        "sequence": [
+          "InputAccepted",
+          "PhaseChanged"
+        ],
+        "phase_results": [
+          "darklord:a:3000002",
+          "darklord:a:3000003",
+          "darklord:a:3000001"
+        ],
+        "client_min_action_time_ms": [
+          300,
+          350,
+          900
+        ],
+        "check": "While in compose-eligible attack state. Compare event sequence at same simulation time with and without Animator."
+      }
+    },
+    {
+      "id": "CHAIN-4",
+      "class_id": 4,
+      "initial_state": {
+        "current_skill": "darklord:a:4000001",
+        "selected_target_distance": 1,
+        "learned_phases": [
+          "darklord:a:4000001",
+          "darklord:a:4000002",
+          "darklord:a:4000003",
+          "darklord:a:4000004"
+        ],
+        "cooldowns": {},
+        "active_auras": [],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "Attack",
+        "same_repeated_button": "darklord:a:4000001",
+        "advance_at_compose_threshold": true,
+        "skip_recovery_bypass": true
+      },
+      "expected": {
+        "sequence": [
+          "InputAccepted",
+          "PhaseChanged"
+        ],
+        "phase_results": [
+          "darklord:a:4000002",
+          "darklord:a:4000003",
+          "darklord:a:4000001"
+        ],
+        "client_min_action_time_ms": [
+          300,
+          350,
+          900
+        ],
+        "check": "While in compose-eligible attack state. Compare event sequence at same simulation time with and without Animator."
+      }
+    },
+    {
+      "id": "DISTANCE-REPLACEMENT-darklord:a:3000001",
+      "class_id": 3,
+      "initial_state": {
+        "target_distance": 3.1,
+        "previous_replacement_age_ms": 5000,
+        "learned": [
+          "darklord:a:3000001",
+          "darklord:a:3000004"
+        ],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "ResolveAttackVariant",
+        "requested": "darklord:a:3000001"
+      },
+      "expected": {
+        "result": "darklord:a:3000004",
+        "sequence": [
+          "DistanceVariantSelected"
+        ],
+        "check": "Then check replacement cast independently against server range and target rules."
+      }
+    },
+    {
+      "id": "DISTANCE-REPLACEMENT-darklord:a:4000001",
+      "class_id": 4,
+      "initial_state": {
+        "target_distance": 3.1,
+        "previous_replacement_age_ms": 5000,
+        "learned": [
+          "darklord:a:4000001",
+          "darklord:a:4000004"
+        ],
+        "hp": 1000,
+        "max_hp": 1000
+      },
+      "action": {
+        "command": "ResolveAttackVariant",
+        "requested": "darklord:a:4000001"
+      },
+      "expected": {
+        "result": "darklord:a:4000004",
+        "sequence": [
+          "DistanceVariantSelected"
+        ],
+        "check": "Then check replacement cast independently against server range and target rules."
+      }
+    },
+    {
+      "id": "CONTEXT-DAMAGE-1",
+      "class_id": 1,
+      "initial_state": {
+        "attacker": {
+          "kind": "human",
+          "level": 20,
+          "attack": 100,
+          "hit_rating": 100,
+          "other_damage_modifiers": 0
+        },
+        "target": {
+          "kind": "normal_monster",
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "special_flags": []
+        },
+        "forced_draws": {
+          "ignore": 0.5,
+          "hit": 0.25,
+          "variance": 1.0,
+          "crit_draw": 0.5,
+          "block": 0.5
+        }
+      },
+      "action": {
+        "operation": "CombatContext.Calc",
+        "skill_id": "darklord:a:1001001",
+        "effect_id": 11001
+      },
+      "expected": {
+        "sequence": [
+          "Hit",
+          "DamageCalculated"
+        ],
+        "context_signed_damage": 199,
+        "target_defence_coefficient": 50.0,
+        "scope": "Before TitanMagicEffect.Execute modifiers"
+      }
+    },
+    {
+      "id": "CONTEXT-DAMAGE-2",
+      "class_id": 2,
+      "initial_state": {
+        "attacker": {
+          "kind": "human",
+          "level": 20,
+          "attack": 100,
+          "hit_rating": 100,
+          "other_damage_modifiers": 0
+        },
+        "target": {
+          "kind": "normal_monster",
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "special_flags": []
+        },
+        "forced_draws": {
+          "ignore": 0.5,
+          "hit": 0.25,
+          "variance": 1.0,
+          "crit_draw": 0.5,
+          "block": 0.5
+        }
+      },
+      "action": {
+        "operation": "CombatContext.Calc",
+        "skill_id": "darklord:a:2001001",
+        "effect_id": 41001
+      },
+      "expected": {
+        "sequence": [
+          "Hit",
+          "DamageCalculated"
+        ],
+        "context_signed_damage": 191,
+        "target_defence_coefficient": 50.0,
+        "scope": "Before TitanMagicEffect.Execute modifiers"
+      }
+    },
+    {
+      "id": "CONTEXT-DAMAGE-3",
+      "class_id": 3,
+      "initial_state": {
+        "attacker": {
+          "kind": "human",
+          "level": 20,
+          "attack": 100,
+          "hit_rating": 100,
+          "other_damage_modifiers": 0
+        },
+        "target": {
+          "kind": "normal_monster",
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "special_flags": []
+        },
+        "forced_draws": {
+          "ignore": 0.5,
+          "hit": 0.25,
+          "variance": 1.0,
+          "crit_draw": 0.5,
+          "block": 0.5
+        }
+      },
+      "action": {
+        "operation": "CombatContext.Calc",
+        "skill_id": "darklord:a:3001001",
+        "effect_id": 31001
+      },
+      "expected": {
+        "sequence": [
+          "Hit",
+          "DamageCalculated"
+        ],
+        "context_signed_damage": 177,
+        "target_defence_coefficient": 50.0,
+        "scope": "Before TitanMagicEffect.Execute modifiers"
+      }
+    },
+    {
+      "id": "CONTEXT-DAMAGE-4",
+      "class_id": 4,
+      "initial_state": {
+        "attacker": {
+          "kind": "human",
+          "level": 20,
+          "attack": 100,
+          "hit_rating": 100,
+          "other_damage_modifiers": 0
+        },
+        "target": {
+          "kind": "normal_monster",
+          "level": 20,
+          "hp": 1000,
+          "max_hp": 1000,
+          "defence": 20,
+          "dodge_rating": 10,
+          "special_flags": []
+        },
+        "forced_draws": {
+          "ignore": 0.5,
+          "hit": 0.25,
+          "variance": 1.0,
+          "crit_draw": 0.5,
+          "block": 0.5
+        }
+      },
+      "action": {
+        "operation": "CombatContext.Calc",
+        "skill_id": "darklord:a:4001001",
+        "effect_id": 41001
+      },
+      "expected": {
+        "sequence": [
+          "Hit",
+          "DamageCalculated"
+        ],
+        "context_signed_damage": 191,
+        "target_defence_coefficient": 50.0,
+        "scope": "Before TitanMagicEffect.Execute modifiers"
+      }
+    },
+    {
+      "id": "AURA-STUDY",
+      "class_id": 2,
+      "initial_state": {
+        "hp": 1000,
+        "max_hp": 1000,
+        "learned": [],
+        "aura": null,
+        "forced_passive_roll": 0
+      },
+      "action": {
+        "add_skill": "darklord:p:1024260005",
+        "learn_flag": "LEARN",
+        "then_remove": true
+      },
+      "expected": {
+        "sequence": [
+          "SkillGranted",
+          "AuraApplied",
+          "SkillRemoved",
+          "AuraRemoved"
+        ],
+        "base_aura_modifiers": {
+          "adddamage": 0.1,
+          "subdamage": 0.1
+        }
+      }
+    }
+  ]
+}
